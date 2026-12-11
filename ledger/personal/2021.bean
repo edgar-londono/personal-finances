@@ -1,0 +1,833 @@
+; ============================================================
+; 2021.bean - Transactions for 2021
+;
+; Nequi bank-statement activity, classified from statement
+; descriptions. Unknown items remain explicitly unclassified.
+; Statement metadata records the source period, row, and label.
+; ============================================================
+
+2021-01-09 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-01"
+  statement_row: 2
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           0.19 COP
+  Income:Interest                             -0.19 COP
+
+2021-01-14 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-01"
+  statement_row: 1
+  bank_description: "Cobro por no uso Tarjeta, ENERO"
+  Expenses:Unknown                            1000.00 COP
+  Assets:Bank:Nequi                           -1000.00 COP
+
+2021-02-02 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-02"
+  statement_row: 9
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           50000.00 COP
+  Income:Unclassified                         -50000.00 COP
+
+2021-02-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-02"
+  statement_row: 8
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           0.14 COP
+  Income:Interest                             -0.14 COP
+
+2021-02-10 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-02"
+  statement_row: 7
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           10000.00 COP
+  Income:Unclassified                         -10000.00 COP
+
+2021-02-13 * "Dlocal" "Nequi statement transaction"
+  source_statement: "Nequi 2021-02"
+  statement_row: 5
+  bank_description: "COMPRA EN DLOCAL"
+  Expenses:Unknown                            42575.00 COP
+  Assets:Bank:Nequi                           -42575.00 COP
+
+2021-02-13 * "Fanatical" "Nequi statement transaction"
+  source_statement: "Nequi 2021-02"
+  statement_row: 6
+  bank_description: "COMPRA EN FANATICAL"
+  Expenses:Unknown                            3525.45 COP
+  Assets:Bank:Nequi                           -3525.45 COP
+
+2021-02-19 * "Fanatical" "Nequi statement transaction"
+  source_statement: "Nequi 2021-02"
+  statement_row: 4
+  bank_description: "COMPRA EN FANATICAL"
+  Expenses:Unknown                            7056.22 COP
+  Assets:Bank:Nequi                           -7056.22 COP
+
+2021-02-20 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-02"
+  statement_row: 3
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           20000.00 COP
+  Income:Unclassified                         -20000.00 COP
+
+2021-02-22 * "Fanatical" "Nequi statement transaction"
+  source_statement: "Nequi 2021-02"
+  statement_row: 2
+  bank_description: "COMPRA EN FANATICAL"
+  Expenses:Unknown                            3545.84 COP
+  Assets:Bank:Nequi                           -3545.84 COP
+
+2021-02-25 * "Fanatical" "Nequi statement transaction"
+  source_statement: "Nequi 2021-02"
+  statement_row: 1
+  bank_description: "COMPRA EN FANATICAL"
+  Expenses:Unknown                            10602.06 COP
+  Assets:Bank:Nequi                           -10602.06 COP
+
+2021-03-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-03"
+  statement_row: 3
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           2.41 COP
+  Income:Interest                             -2.41 COP
+
+2021-03-16 * "Erika Brigitte Vela" "Nequi statement transaction"
+  source_statement: "Nequi 2021-03"
+  statement_row: 2
+  bank_description: "De ERIKA BRIGITTE VELA"
+  Assets:Bank:Nequi                           35000.00 COP
+  Income:Unclassified                         -35000.00 COP
+
+2021-03-17 * "Mercadopagoi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-03"
+  statement_row: 1
+  bank_description: "COMPRA EN MERCADOPAGOI"
+  Expenses:Unknown                            32100.00 COP
+  Assets:Bank:Nequi                           -32100.00 COP
+
+2021-04-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-04"
+  statement_row: 2
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           1.40 COP
+  Income:Interest                             -1.40 COP
+
+2021-04-04 * "G2A.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2021-04"
+  statement_row: 1
+  bank_description: "COMPRA EN G2A.COM"
+  Expenses:Unknown                            6539.59 COP
+  Assets:Bank:Nequi                           -6539.59 COP
+
+2021-05-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-05"
+  statement_row: 1
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           0.91 COP
+  Income:Interest                             -0.91 COP
+
+2021-06-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-06"
+  statement_row: 14
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           0.87 COP
+  Income:Interest                             -0.87 COP
+
+2021-06-09 * "Dlocal" "Nequi statement transaction"
+  source_statement: "Nequi 2021-06"
+  statement_row: 10
+  bank_description: "COMPRA EN DLOCAL"
+  Expenses:Unknown                            16500.00 COP
+  Assets:Bank:Nequi                           -16500.00 COP
+
+2021-06-09 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-06"
+  statement_row: 11
+  bank_description: "Tarjeta digital"
+  Expenses:Unknown                            2521.00 COP
+  Assets:Bank:Nequi                           -2521.00 COP
+
+2021-06-09 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-06"
+  statement_row: 12
+  bank_description: "IVA Sobre Comision"
+  Expenses:Unknown                            478.99 COP
+  Assets:Bank:Nequi                           -478.99 COP
+
+2021-06-09 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-06"
+  statement_row: 13
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           10000.00 COP
+  Income:Unclassified                         -10000.00 COP
+
+2021-06-11 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-06"
+  statement_row: 9
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           500.00 COP
+  Income:Unclassified                         -500.00 COP
+
+2021-06-14 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-06"
+  statement_row: 8
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           1000.00 COP
+  Income:Unclassified                         -1000.00 COP
+
+2021-06-15 * "Dlocal" "Nequi statement transaction"
+  source_statement: "Nequi 2021-06"
+  statement_row: 6
+  bank_description: "COMPRA EN DLOCAL"
+  Expenses:Unknown                            4000.00 COP
+  Assets:Bank:Nequi                           -4000.00 COP
+
+2021-06-15 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-06"
+  statement_row: 7
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           4000.00 COP
+  Income:Unclassified                         -4000.00 COP
+
+2021-06-16 * "Eneba.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2021-06"
+  statement_row: 3
+  bank_description: "COMPRA EN ENEBA.COM"
+  Expenses:Unknown                            45922.66 COP
+  Assets:Bank:Nequi                           -45922.66 COP
+
+2021-06-16 * "Eneba.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2021-06"
+  statement_row: 4
+  bank_description: "COMPRA EN ENEBA.COM"
+  Expenses:Unknown                            2180.44 COP
+  Assets:Bank:Nequi                           -2180.44 COP
+
+2021-06-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-06"
+  statement_row: 5
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           50000.00 COP
+  Income:Unclassified                         -50000.00 COP
+
+2021-06-19 * "Dlocal" "Nequi statement transaction"
+  source_statement: "Nequi 2021-06"
+  statement_row: 1
+  bank_description: "COMPRA EN DLOCAL"
+  Expenses:Unknown                            38250.00 COP
+  Assets:Bank:Nequi                           -38250.00 COP
+
+2021-06-19 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-06"
+  statement_row: 2
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2021-07-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-07"
+  statement_row: 12
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           0.49 COP
+  Income:Interest                             -0.49 COP
+
+2021-07-07 * "Dlocal" "Nequi statement transaction"
+  source_statement: "Nequi 2021-07"
+  statement_row: 10
+  bank_description: "COMPRA EN DLOCAL"
+  Expenses:Unknown                            19450.00 COP
+  Assets:Bank:Nequi                           -19450.00 COP
+
+2021-07-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-07"
+  statement_row: 11
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           20000.00 COP
+  Income:Unclassified                         -20000.00 COP
+
+2021-07-19 * "Rush Street" "Nequi statement transaction"
+  source_statement: "Nequi 2021-07"
+  statement_row: 8
+  bank_description: "COMPRA EN RUSH STREET"
+  Expenses:Unknown                            50000.00 COP
+  Assets:Bank:Nequi                           -50000.00 COP
+
+2021-07-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-07"
+  statement_row: 9
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           50000.00 COP
+  Income:Unclassified                         -50000.00 COP
+
+2021-07-20 * "Dlocal" "Nequi statement transaction"
+  source_statement: "Nequi 2021-07"
+  statement_row: 6
+  bank_description: "COMPRA EN DLOCAL"
+  Expenses:Unknown                            8000.00 COP
+  Assets:Bank:Nequi                           -8000.00 COP
+
+2021-07-20 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-07"
+  statement_row: 7
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           8000.00 COP
+  Income:Unclassified                         -8000.00 COP
+
+2021-07-25 * "Julian Camilo Gaviria" "Nequi statement transaction"
+  source_statement: "Nequi 2021-07"
+  statement_row: 4
+  bank_description: "Para JULIAN CAMILO GAVIRIA"
+  Expenses:Unknown                            50000.00 COP
+  Assets:Bank:Nequi                           -50000.00 COP
+
+2021-07-25 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-07"
+  statement_row: 5
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           50000.00 COP
+  Income:Unclassified                         -50000.00 COP
+
+2021-07-27 * "Julian Camilo Gaviria" "Nequi statement transaction"
+  source_statement: "Nequi 2021-07"
+  statement_row: 3
+  bank_description: "De JULIAN CAMILO GAVIRIA"
+  Assets:Bank:Nequi                           36000.00 COP
+  Income:Unclassified                         -36000.00 COP
+
+2021-07-28 * "Eneba.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2021-07"
+  statement_row: 2
+  bank_description: "COMPRA EN ENEBA.COM"
+  Expenses:Unknown                            14203.86 COP
+  Assets:Bank:Nequi                           -14203.86 COP
+
+2021-07-29 * "Humblebundle." "Nequi statement transaction"
+  source_statement: "Nequi 2021-07"
+  statement_row: 1
+  bank_description: "COMPRA EN HUMBLEBUNDLE."
+  Expenses:Unknown                            3980.22 COP
+  Assets:Bank:Nequi                           -3980.22 COP
+
+2021-08-16 * "Fanatical" "Nequi statement transaction"
+  source_statement: "Nequi 2021-08"
+  statement_row: 3
+  bank_description: "COMPRA EN Fanatical"
+  Expenses:Unknown                            19456.10 COP
+  Assets:Bank:Nequi                           -19456.10 COP
+
+2021-08-25 * "Fanatical" "Nequi statement transaction"
+  source_statement: "Nequi 2021-08"
+  statement_row: 1
+  bank_description: "COMPRA EN Fanatical"
+  Expenses:Unknown                            13747.53 COP
+  Assets:Bank:Nequi                           -13747.53 COP
+
+2021-08-25 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-08"
+  statement_row: 2
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           14000.00 COP
+  Income:Unclassified                         -14000.00 COP
+
+2021-09-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-09"
+  statement_row: 10
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           2.08 COP
+  Income:Interest                             -2.08 COP
+
+2021-09-11 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-09"
+  statement_row: 9
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           642000.00 COP
+  Assets:Cash:Wallet                          -642000.00 COP
+
+2021-09-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-09"
+  statement_row: 8
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           100000.00 COP
+  Assets:Cash:Wallet                          -100000.00 COP
+
+2021-09-17 * "Luna Marysol" "Nequi statement transaction"
+  source_statement: "Nequi 2021-09"
+  statement_row: 7
+  bank_description: "Para LUNA MARYSOL"
+  Expenses:Unknown                            90000.00 COP
+  Assets:Bank:Nequi                           -90000.00 COP
+
+2021-09-19 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-09"
+  statement_row: 6
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           30000.00 COP
+  Income:Unclassified                         -30000.00 COP
+
+2021-09-24 * "Marco Prieto Castro" "Nequi statement transaction"
+  source_statement: "Nequi 2021-09"
+  statement_row: 5
+  bank_description: "Para MARCO PRIETO CASTRO"
+  Expenses:Unknown                            5000.00 COP
+  Assets:Bank:Nequi                           -5000.00 COP
+
+2021-09-25 * "Mercadopagoi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-09"
+  statement_row: 2
+  bank_description: "COMPRA EN MERCADOPAGOI"
+  Expenses:Unknown                            50000.00 COP
+  Assets:Bank:Nequi                           -50000.00 COP
+
+2021-09-25 * "Marco Prieto Castro" "Nequi statement transaction"
+  source_statement: "Nequi 2021-09"
+  statement_row: 3
+  bank_description: "Para MARCO PRIETO CASTRO"
+  Expenses:Unknown                            300.00 COP
+  Assets:Bank:Nequi                           -300.00 COP
+
+2021-09-25 * "Marco Prieto Castro" "Nequi statement transaction"
+  source_statement: "Nequi 2021-09"
+  statement_row: 4
+  bank_description: "Para MARCO PRIETO CASTRO"
+  Expenses:Unknown                            1400.00 COP
+  Assets:Bank:Nequi                           -1400.00 COP
+
+2021-09-27 * "Fanatical" "Nequi statement transaction"
+  source_statement: "Nequi 2021-09"
+  statement_row: 1
+  bank_description: "COMPRA EN Fanatical"
+  Expenses:Unknown                            3912.37 COP
+  Assets:Bank:Nequi                           -3912.37 COP
+
+2021-10-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 17
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           36.52 COP
+  Income:Interest                             -36.52 COP
+
+2021-10-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 16
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           480000.00 COP
+  Assets:Cash:Wallet                          -480000.00 COP
+
+2021-10-04 * "Fanatical" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 15
+  bank_description: "COMPRA EN Fanatical"
+  Expenses:Unknown                            3855.84 COP
+  Assets:Bank:Nequi                           -3855.84 COP
+
+2021-10-05 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 14
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            43400.00 COP
+  Assets:Bank:Nequi                           -43400.00 COP
+
+2021-10-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 13
+  bank_description: "JULIÁN FERRETERÍA"
+  Expenses:Unknown                            287000.00 COP
+  Assets:Bank:Nequi                           -287000.00 COP
+
+2021-10-09 * "Boacompra*Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 11
+  bank_description: "COMPRA EN BOACOMPRA*DL"
+  Expenses:Unknown                            29900.00 COP
+  Assets:Bank:Nequi                           -29900.00 COP
+
+2021-10-09 * "Wompi Pasarela" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 12
+  bank_description: "COMPRA EN WOMPI PASARELA"
+  Expenses:Unknown                            90000.00 COP
+  Assets:Bank:Nequi                           -90000.00 COP
+
+2021-10-13 * "Laura Palacio Gaviria" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 10
+  bank_description: "Para LAURA PALACIO GAVIRIA"
+  Expenses:Unknown                            500000.00 COP
+  Assets:Bank:Nequi                           -500000.00 COP
+
+2021-10-14 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 9
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            43400.00 COP
+  Assets:Bank:Nequi                           -43400.00 COP
+
+2021-10-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 7
+  bank_description: "MAMI ROCÍO"
+  Expenses:Unknown                            210000.00 COP
+  Assets:Bank:Nequi                           -210000.00 COP
+
+2021-10-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 8
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           120000.00 COP
+  Assets:Cash:Wallet                          -120000.00 COP
+
+2021-10-17 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 6
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           5000.00 COP
+  Income:Unclassified                         -5000.00 COP
+
+2021-10-20 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 4
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            43400.00 COP
+  Assets:Bank:Nequi                           -43400.00 COP
+
+2021-10-20 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 5
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           44000.00 COP
+  Income:Unclassified                         -44000.00 COP
+
+2021-10-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 3
+  bank_description: "Pago recibido de DIGICONEXION"
+  Assets:Bank:Nequi                           630000.00 COP
+  Income:Unclassified                         -630000.00 COP
+
+2021-10-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 2
+  bank_description: "ANDRES GONZALEZ"
+  Expenses:Unknown                            630000.00 COP
+  Assets:Bank:Nequi                           -630000.00 COP
+
+2021-10-31 * "Fanatical" "Nequi statement transaction"
+  source_statement: "Nequi 2021-10"
+  statement_row: 1
+  bank_description: "COMPRA EN Fanatical"
+  Expenses:Unknown                            3879.08 COP
+  Assets:Bank:Nequi                           -3879.08 COP
+
+2021-11-02 * "Jose Manuel Castro" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 17
+  bank_description: "Para JOSE MANUEL CASTRO"
+  Expenses:Unknown                            15000.00 COP
+  Assets:Bank:Nequi                           -15000.00 COP
+
+2021-11-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 18
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           22000.00 COP
+  Income:Unclassified                         -22000.00 COP
+
+2021-11-02 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 19
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           10000.00 COP
+  Income:Unclassified                         -10000.00 COP
+
+2021-11-03 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 14
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            43400.00 COP
+  Assets:Bank:Nequi                           -43400.00 COP
+
+2021-11-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 15
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           683000.00 COP
+  Assets:Cash:Wallet                          -683000.00 COP
+
+2021-11-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 16
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           90000.00 COP
+  Income:Unclassified                         -90000.00 COP
+
+2021-11-06 * "Luna Marysol" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 10
+  bank_description: "Para LUNA MARYSOL"
+  Expenses:Unknown                            387250.00 COP
+  Assets:Bank:Nequi                           -387250.00 COP
+
+2021-11-06 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 11
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           388000.00 COP
+  Income:Unclassified                         -388000.00 COP
+
+2021-11-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 12
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           31.24 COP
+  Income:Interest                             -31.24 COP
+
+2021-11-06 * "Luna Marysol" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 13
+  bank_description: "Para LUNA MARYSOL"
+  Expenses:Unknown                            675000.00 COP
+  Assets:Bank:Nequi                           -675000.00 COP
+
+2021-11-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 9
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           15000.00 COP
+  Income:Unclassified                         -15000.00 COP
+
+2021-11-13 * "Boacompra*Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 8
+  bank_description: "COMPRA EN BOACOMPRA*DL"
+  Expenses:Unknown                            7425.00 COP
+  Assets:Bank:Nequi                           -7425.00 COP
+
+2021-11-16 * "Google *Play-" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 6
+  bank_description: "COMPRA EN GOOGLE *PLAY-"
+  Expenses:Unknown                            20400.00 COP
+  Assets:Bank:Nequi                           -20400.00 COP
+
+2021-11-16 * "Google *Play-" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 7
+  bank_description: "COMPRA EN GOOGLE *PLAY-"
+  Expenses:Unknown                            100.00 COP
+  Assets:Bank:Nequi                           -100.00 COP
+
+2021-11-18 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 5
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            43400.00 COP
+  Assets:Bank:Nequi                           -43400.00 COP
+
+2021-11-24 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 2
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           10000.00 COP
+  Income:Unclassified                         -10000.00 COP
+
+2021-11-24 * "Boacompra*Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 3
+  bank_description: "COMPRA EN BOACOMPRA*DL"
+  Expenses:Unknown                            38999.00 COP
+  Assets:Bank:Nequi                           -38999.00 COP
+
+2021-11-24 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 4
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           3000.00 COP
+  Income:Unclassified                         -3000.00 COP
+
+2021-11-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-11"
+  statement_row: 1
+  bank_description: "Rev GOOGLE PLAYYOUTUBED"
+  Assets:Bank:Nequi                           100.00 COP
+  Income:Unclassified                         -100.00 COP
+
+2021-12-01 * "Payu*Microsoft" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 25
+  bank_description: "COMPRA EN PAYU*MICROSOFT"
+  Expenses:Unknown                            2000.00 COP
+  Assets:Bank:Nequi                           -2000.00 COP
+
+2021-12-01 * "Payu*Microsoft" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 26
+  bank_description: "COMPRA EN PAYU*MICROSOFT"
+  Expenses:Unknown                            2000.00 COP
+  Assets:Bank:Nequi                           -2000.00 COP
+
+2021-12-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 21
+  bank_description: "MAMI ROCIO"
+  Expenses:Unknown                            100000.00 COP
+  Assets:Bank:Nequi                           -100000.00 COP
+
+2021-12-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 22
+  bank_description: "ANGEL MIGUEL PEREZ"
+  Expenses:Unknown                            175000.00 COP
+  Assets:Bank:Nequi                           -175000.00 COP
+
+2021-12-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 23
+  bank_description: "RECARGA AL 3133900155"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2021-12-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 24
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           580000.00 COP
+  Assets:Cash:Wallet                          -580000.00 COP
+
+2021-12-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 20
+  bank_description: "ANDRES GONZALEZ"
+  Expenses:Unknown                            120000.00 COP
+  Assets:Bank:Nequi                           -120000.00 COP
+
+2021-12-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 19
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           500000.00 COP
+  Assets:Cash:Wallet                          -500000.00 COP
+
+2021-12-08 * "Une" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 18
+  bank_description: "COMPRA PSE EN UNE"
+  Expenses:Unknown                            35000.00 COP
+  Assets:Bank:Nequi                           -35000.00 COP
+
+2021-12-11 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 17
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           10.46 COP
+  Income:Interest                             -10.46 COP
+
+2021-12-13 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 15
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           30000.00 COP
+  Income:Unclassified                         -30000.00 COP
+
+2021-12-13 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 16
+  bank_description: "Reembolso PAYUMICROSOFT"
+  Assets:Bank:Nequi                           2000.00 COP
+  Income:Unclassified                         -2000.00 COP
+
+2021-12-14 * "Luna Marysol" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 14
+  bank_description: "Para LUNA MARYSOL"
+  Expenses:Unknown                            102000.00 COP
+  Assets:Bank:Nequi                           -102000.00 COP
+
+2021-12-16 * "Payu*Cueros" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 13
+  bank_description: "COMPRA EN PAYU*CUEROS"
+  Expenses:Unknown                            183650.00 COP
+  Assets:Bank:Nequi                           -183650.00 COP
+
+2021-12-17 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 12
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            43400.00 COP
+  Assets:Bank:Nequi                           -43400.00 COP
+
+2021-12-18 * "Mercadopagoi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 9
+  bank_description: "COMPRA EN MERCADOPAGOI"
+  Expenses:Unknown                            143000.00 COP
+  Assets:Bank:Nequi                           -143000.00 COP
+
+2021-12-18 * "Almacenes Exito" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 10
+  bank_description: "COMPRA EN ALMACENES EXITO"
+  Expenses:Unknown                            131492.00 COP
+  Assets:Bank:Nequi                           -131492.00 COP
+
+2021-12-18 * "Falabella" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 11
+  bank_description: "COMPRA EN FALABELLA"
+  Expenses:Unknown                            36980.00 COP
+  Assets:Bank:Nequi                           -36980.00 COP
+
+2021-12-23 * "Google *Play-" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 7
+  bank_description: "COMPRA EN GOOGLE *PLAY-"
+  Expenses:Unknown                            8000.00 COP
+  Assets:Bank:Nequi                           -8000.00 COP
+
+2021-12-23 * "Google *Play-" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 8
+  bank_description: "COMPRA EN GOOGLE *PLAY-"
+  Expenses:Unknown                            100.00 COP
+  Assets:Bank:Nequi                           -100.00 COP
+
+2021-12-27 * "Google *Play-" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 6
+  bank_description: "COMPRA EN GOOGLE *PLAY-"
+  Expenses:Unknown                            4500.00 COP
+  Assets:Bank:Nequi                           -4500.00 COP
+
+2021-12-31 * "G2A.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 1
+  bank_description: "COMPRA EN G2A.COM"
+  Expenses:Unknown                            14967.18 COP
+  Assets:Bank:Nequi                           -14967.18 COP
+
+2021-12-31 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 2
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2021-12-31 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 3
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2021-12-31 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 4
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           60000.00 COP
+  Income:Unclassified                         -60000.00 COP
+
+2021-12-31 * "Richard Correa" "Nequi statement transaction"
+  source_statement: "Nequi 2021-12"
+  statement_row: 5
+  bank_description: "Para RICHARD CORREA"
+  Expenses:Unknown                            15000.00 COP
+  Assets:Bank:Nequi                           -15000.00 COP

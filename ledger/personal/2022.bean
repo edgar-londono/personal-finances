@@ -1,0 +1,3184 @@
+; ============================================================
+; 2022.bean - Transactions for 2022
+;
+; Nequi bank-statement activity, classified from statement
+; descriptions. Unknown items remain explicitly unclassified.
+; Statement metadata records the source period, row, and label.
+; ============================================================
+
+2022-01-01 * "G2A.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 32
+  bank_description: "COMPRA EN G2A.COM"
+  Expenses:Unknown                            47730.94 COP
+  Assets:Bank:Nequi                           -47730.94 COP
+
+2022-01-01 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 33
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-01-01 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 34
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-01-03 * "Wompi Pasarela" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 28
+  bank_description: "COMPRA EN WOMPI PASARELA"
+  Expenses:Unknown                            90000.00 COP
+  Assets:Bank:Nequi                           -90000.00 COP
+
+2022-01-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 29
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-01-03 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 30
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-01-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 31
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           90000.00 COP
+  Income:Unclassified                         -90000.00 COP
+
+2022-01-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 27
+  bank_description: "Rev GOOGLE PLAYYOUTUBED"
+  Assets:Bank:Nequi                           100.00 COP
+  Income:Unclassified                         -100.00 COP
+
+2022-01-06 * "Alexander Tejada" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 26
+  bank_description: "Para ALEXANDER TEJADA"
+  Expenses:Unknown                            6000.00 COP
+  Assets:Bank:Nequi                           -6000.00 COP
+
+2022-01-09 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 24
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           12000.00 COP
+  Income:Unclassified                         -12000.00 COP
+
+2022-01-09 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 25
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           24.52 COP
+  Income:Interest                             -24.52 COP
+
+2022-01-10 * "Mercadopagoi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 20
+  bank_description: "COMPRA EN MERCADOPAGOI"
+  Expenses:Unknown                            68000.00 COP
+  Assets:Bank:Nequi                           -68000.00 COP
+
+2022-01-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 21
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-01-10 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 22
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-01-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 23
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           70000.00 COP
+  Income:Unclassified                         -70000.00 COP
+
+2022-01-12 * "G2A.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 17
+  bank_description: "COMPRA EN G2A.COM"
+  Expenses:Unknown                            15076.44 COP
+  Assets:Bank:Nequi                           -15076.44 COP
+
+2022-01-12 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 18
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-01-12 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 19
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-01-14 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 16
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2022-01-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 13
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           50000.00 COP
+  Income:Unclassified                         -50000.00 COP
+
+2022-01-16 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 14
+  bank_description: "Para SIMON MESA HERNANDEZ"
+  Expenses:Unknown                            24900.00 COP
+  Assets:Bank:Nequi                           -24900.00 COP
+
+2022-01-16 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 15
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           10000.00 COP
+  Income:Unclassified                         -10000.00 COP
+
+2022-01-17 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 12
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            45700.00 COP
+  Assets:Bank:Nequi                           -45700.00 COP
+
+2022-01-20 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 11
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2022-01-21 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 10
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           16000.00 COP
+  Income:Unclassified                         -16000.00 COP
+
+2022-01-23 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 8
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           8000.00 COP
+  Income:Unclassified                         -8000.00 COP
+
+2022-01-23 * "Luna Marysol" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 9
+  bank_description: "Para LUNA MARYSOL"
+  Expenses:Unknown                            34900.00 COP
+  Assets:Bank:Nequi                           -34900.00 COP
+
+2022-01-24 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 6
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            45700.00 COP
+  Assets:Bank:Nequi                           -45700.00 COP
+
+2022-01-24 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 7
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           45000.00 COP
+  Income:Unclassified                         -45000.00 COP
+
+2022-01-26 * "G2A.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 3
+  bank_description: "COMPRA EN G2A.COM"
+  Expenses:Unknown                            23474.82 COP
+  Assets:Bank:Nequi                           -23474.82 COP
+
+2022-01-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 4
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-01-26 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 5
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-01-28 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 2
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           623000.00 COP
+  Assets:Cash:Wallet                          -623000.00 COP
+
+2022-01-31 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-01"
+  statement_row: 1
+  bank_description: "COMPRA DE: PAQUETE CLARO -"
+  Expenses:Unknown                            6000.00 COP
+  Assets:Bank:Nequi                           -6000.00 COP
+
+2022-02-01 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 29
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            17000.00 COP
+  Assets:Bank:Nequi                           -17000.00 COP
+
+2022-02-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 28
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            400.00 COP
+  Assets:Bank:Nequi                           -400.00 COP
+
+2022-02-04 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 26
+  bank_description: "Para SIMON MESA HERNANDEZ"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-02-04 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 27
+  bank_description: "Para SIMON MESA HERNANDEZ"
+  Expenses:Unknown                            16000.00 COP
+  Assets:Bank:Nequi                           -16000.00 COP
+
+2022-02-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 25
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           10.09 COP
+  Income:Interest                             -10.09 COP
+
+2022-02-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 22
+  bank_description: "COMPRA DE: PAQUETE CLARO -"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-02-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 23
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           496000.00 COP
+  Assets:Cash:Wallet                          -496000.00 COP
+
+2022-02-07 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 24
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            45700.00 COP
+  Assets:Bank:Nequi                           -45700.00 COP
+
+2022-02-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 21
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -1000000.00 COP
+  Assets:Cash:Wallet                          1000000.00 COP
+
+2022-02-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 20
+  bank_description: "COMPRA DE: PAQUETE CLARO -"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-02-14 * "Une - Epm" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 18
+  bank_description: "COMPRA PSE EN UNE - EPM"
+  Expenses:Housing:Utilities                  35000.00 COP
+  Assets:Bank:Nequi                           -35000.00 COP
+
+2022-02-14 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 19
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           265000.00 COP
+  Income:Unclassified                         -265000.00 COP
+
+2022-02-15 * "Fundacion" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 14
+  bank_description: "COMPRA PSE EN Fundacion"
+  Expenses:Unknown                            180000.00 COP
+  Assets:Bank:Nequi                           -180000.00 COP
+
+2022-02-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 15
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            3800.00 COP
+  Assets:Bank:Nequi                           -3800.00 COP
+
+2022-02-15 * "Luna Marysol" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 16
+  bank_description: "Para LUNA MARYSOL"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-02-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 17
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-02-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 12
+  bank_description: "Pago recibido de DIGICONEXION"
+  Assets:Bank:Nequi                           630000.00 COP
+  Income:Unclassified                         -630000.00 COP
+
+2022-02-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 13
+  bank_description: "FELIPE SIERRA"
+  Expenses:Unknown                            5000.00 COP
+  Assets:Bank:Nequi                           -5000.00 COP
+
+2022-02-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 10
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -640000.00 COP
+  Assets:Cash:Wallet                          640000.00 COP
+
+2022-02-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 11
+  bank_description: "COMPRA DE: PAQUETE CLARO -"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-02-20 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 9
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           160000.00 COP
+  Income:Unclassified                         -160000.00 COP
+
+2022-02-21 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 8
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            45700.00 COP
+  Assets:Bank:Nequi                           -45700.00 COP
+
+2022-02-22 * "Luna Marysol" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 5
+  bank_description: "Para LUNA MARYSOL"
+  Expenses:Unknown                            22400.00 COP
+  Assets:Bank:Nequi                           -22400.00 COP
+
+2022-02-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 6
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-02-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 7
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            18000.00 COP
+  Assets:Bank:Nequi                           -18000.00 COP
+
+2022-02-24 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 3
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2022-02-24 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 4
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           15000.00 COP
+  Income:Unclassified                         -15000.00 COP
+
+2022-02-25 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 2
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -20000.00 COP
+  Assets:Cash:Wallet                          20000.00 COP
+
+2022-02-28 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-02"
+  statement_row: 1
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           10000.00 COP
+  Income:Unclassified                         -10000.00 COP
+
+2022-03-01 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 49
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           105000.00 COP
+  Income:Unclassified                         -105000.00 COP
+
+2022-03-01 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 50
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            15000.00 COP
+  Assets:Bank:Nequi                           -15000.00 COP
+
+2022-03-01 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 51
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -20000.00 COP
+  Assets:Cash:Wallet                          20000.00 COP
+
+2022-03-01 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 52
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            8800.00 COP
+  Assets:Bank:Nequi                           -8800.00 COP
+
+2022-03-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 48
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           55000.00 COP
+  Income:Unclassified                         -55000.00 COP
+
+2022-03-04 * "William Camilo Alfonso" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 42
+  bank_description: "Para WILLIAM CAMILO ALFONSO"
+  Expenses:Unknown                            5800.00 COP
+  Assets:Bank:Nequi                           -5800.00 COP
+
+2022-03-04 * "David Paternin" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 43
+  bank_description: "PAGO EN DAVID PATERNIN"
+  Expenses:Unknown                            5000.00 COP
+  Assets:Bank:Nequi                           -5000.00 COP
+
+2022-03-04 * "David Paternin" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 44
+  bank_description: "PAGO EN DAVID PATERNIN"
+  Expenses:Unknown                            25000.00 COP
+  Assets:Bank:Nequi                           -25000.00 COP
+
+2022-03-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 45
+  bank_description: "Pago recibido de UNIVERSIDAD"
+  Assets:Bank:Nequi                           180000.00 COP
+  Income:Unclassified                         -180000.00 COP
+
+2022-03-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 46
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            2200.00 COP
+  Assets:Bank:Nequi                           -2200.00 COP
+
+2022-03-04 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 47
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            45700.00 COP
+  Assets:Bank:Nequi                           -45700.00 COP
+
+2022-03-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 41
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           23.97 COP
+  Income:Interest                             -23.97 COP
+
+2022-03-07 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 38
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            3500.00 COP
+  Assets:Bank:Nequi                           -3500.00 COP
+
+2022-03-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 39
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-03-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 40
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           497200.00 COP
+  Assets:Cash:Wallet                          -497200.00 COP
+
+2022-03-09 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 37
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            3100.00 COP
+  Assets:Bank:Nequi                           -3100.00 COP
+
+2022-03-10 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 36
+  bank_description: "Para SIMON MESA HERNANDEZ"
+  Expenses:Unknown                            10000.00 COP
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2022-03-11 * "Tomas Monroy Marin" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 35
+  bank_description: "Para TOMAS MONROY MARIN"
+  Expenses:Unknown                            8000.00 COP
+  Assets:Bank:Nequi                           -8000.00 COP
+
+2022-03-13 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 30
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           30000.00 COP
+  Income:Unclassified                         -30000.00 COP
+
+2022-03-13 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 31
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            45700.00 COP
+  Assets:Bank:Nequi                           -45700.00 COP
+
+2022-03-13 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 32
+  bank_description: "DORA VANEGAS"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-03-13 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 33
+  bank_description: "DORA VANEGAS"
+  Expenses:Unknown                            40000.00 COP
+  Assets:Bank:Nequi                           -40000.00 COP
+
+2022-03-13 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 34
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -500000.00 COP
+  Assets:Cash:Wallet                          500000.00 COP
+
+2022-03-15 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 26
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            5800.00 COP
+  Assets:Bank:Nequi                           -5800.00 COP
+
+2022-03-15 * "Une Telco Une" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 27
+  bank_description: "COMPRA EN UNE TELCO UNE"
+  Expenses:Housing:Internet                   35000.00 COP
+  Assets:Bank:Nequi                           -35000.00 COP
+
+2022-03-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 28
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           1291000.00 COP
+  Assets:Cash:Wallet                          -1291000.00 COP
+
+2022-03-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 29
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-03-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 25
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -1000000.00 COP
+  Assets:Cash:Wallet                          1000000.00 COP
+
+2022-03-18 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 23
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           10000.00 COP
+  Income:Unclassified                         -10000.00 COP
+
+2022-03-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 24
+  bank_description: "Pago recibido de DIGICONEXION"
+  Assets:Bank:Nequi                           630000.00 COP
+  Income:Unclassified                         -630000.00 COP
+
+2022-03-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 20
+  bank_description: "DORA VANEGAS"
+  Expenses:Unknown                            230000.00 COP
+  Assets:Bank:Nequi                           -230000.00 COP
+
+2022-03-19 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 21
+  bank_description: "Para SIMON MESA HERNANDEZ"
+  Expenses:Unknown                            5000.00 COP
+  Assets:Bank:Nequi                           -5000.00 COP
+
+2022-03-19 * "Sebastian Ramirez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 22
+  bank_description: "Para SEBASTIAN RAMIREZ"
+  Expenses:Unknown                            19000.00 COP
+  Assets:Bank:Nequi                           -19000.00 COP
+
+2022-03-21 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 19
+  bank_description: "MAMI ROCIO"
+  Expenses:Unknown                            200000.00 COP
+  Assets:Bank:Nequi                           -200000.00 COP
+
+2022-03-22 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 17
+  bank_description: "Para SIMON MESA HERNANDEZ"
+  Expenses:Unknown                            50000.00 COP
+  Assets:Bank:Nequi                           -50000.00 COP
+
+2022-03-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 18
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-03-25 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 15
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -300000.00 COP
+  Assets:Cash:Wallet                          300000.00 COP
+
+2022-03-25 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 16
+  bank_description: "Gravamen al Movimiento financiero"
+  Expenses:Taxes                              770.00 COP
+  Assets:Bank:Nequi                           -770.00 COP
+
+2022-03-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 5
+  bank_description: "REVERSO GRAVAMEN AL"
+  Expenses:Unknown                            -1.20 COP
+  Assets:Bank:Nequi                           1.20 COP
+
+2022-03-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 6
+  bank_description: "REVERSO COMPRA EN PAYU*"
+  Expenses:Unknown                            -300.00 COP
+  Assets:Bank:Nequi                           300.00 COP
+
+2022-03-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 7
+  bank_description: "GRAVAMEN AL MOVIMIENTO"
+  Expenses:Taxes                              101.64 COP
+  Assets:Bank:Nequi                           -101.64 COP
+
+2022-03-26 * "Didi Food*Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 8
+  bank_description: "COMPRA EN DIDI FOOD*DL"
+  Expenses:Food:Delivery                      25410.00 COP
+  Assets:Bank:Nequi                           -25410.00 COP
+
+2022-03-26 * "Payu* Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 9
+  bank_description: "COMPRA EN PAYU* DIDI"
+  Expenses:Transport:Nonessential             300.00 COP
+  Assets:Bank:Nequi                           -300.00 COP
+
+2022-03-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 10
+  bank_description: "GRAVAMEN AL MOVIMIENTO"
+  Expenses:Taxes                              1.20 COP
+  Assets:Bank:Nequi                           -1.20 COP
+
+2022-03-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 11
+  bank_description: "REVERSO GRAVAMEN AL"
+  Expenses:Unknown                            -12.00 COP
+  Assets:Bank:Nequi                           12.00 COP
+
+2022-03-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 12
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-03-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 13
+  bank_description: "GRAVAMEN AL MOVIMIENTO"
+  Expenses:Taxes                              12.00 COP
+  Assets:Bank:Nequi                           -12.00 COP
+
+2022-03-26 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 14
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-03-29 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 1
+  bank_description: "Gravamen al Movimiento"
+  Expenses:Taxes                              7.00 COP
+  Assets:Bank:Nequi                           -7.00 COP
+
+2022-03-29 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 2
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            1700.00 COP
+  Assets:Bank:Nequi                           -1700.00 COP
+
+2022-03-29 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 3
+  bank_description: "Gravamen al Movimiento"
+  Expenses:Taxes                              80.00 COP
+  Assets:Bank:Nequi                           -80.00 COP
+
+2022-03-29 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-03"
+  statement_row: 4
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-04-04 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 37
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            45700.00 COP
+  Assets:Bank:Nequi                           -45700.00 COP
+
+2022-04-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 38
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-04-04 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 39
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-04-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 40
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           80000.00 COP
+  Income:Unclassified                         -80000.00 COP
+
+2022-04-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 41
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            10000.00 COP
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2022-04-09 * "G2A.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 34
+  bank_description: "COMPRA EN G2A.COM"
+  Expenses:Unknown                            20085.39 COP
+  Assets:Bank:Nequi                           -20085.39 COP
+
+2022-04-09 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 35
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-04-09 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 36
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-04-10 * "Donde Checho" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 32
+  bank_description: "PAGO EN DONDE CHECHO"
+  Expenses:Unknown                            31500.00 COP
+  Assets:Bank:Nequi                           -31500.00 COP
+
+2022-04-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 33
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           47.39 COP
+  Income:Interest                             -47.39 COP
+
+2022-04-13 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 31
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           7000.00 COP
+  Income:Unclassified                         -7000.00 COP
+
+2022-04-14 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 29
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           35000.00 COP
+  Income:Unclassified                         -35000.00 COP
+
+2022-04-14 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 30
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           170000.00 COP
+  Income:Unclassified                         -170000.00 COP
+
+2022-04-15 * "Une Telco Une" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 26
+  bank_description: "COMPRA EN UNE TELCO UNE"
+  Expenses:Housing:Internet                   34999.00 COP
+  Assets:Bank:Nequi                           -34999.00 COP
+
+2022-04-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 27
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-04-15 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 28
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-04-16 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 24
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           22500.00 COP
+  Income:Unclassified                         -22500.00 COP
+
+2022-04-16 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 25
+  bank_description: "Para SIMON MESA HERNANDEZ"
+  Expenses:Unknown                            64500.00 COP
+  Assets:Bank:Nequi                           -64500.00 COP
+
+2022-04-17 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 19
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           16700.00 COP
+  Income:Unclassified                         -16700.00 COP
+
+2022-04-17 * "Didi Food*Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 20
+  bank_description: "COMPRA EN DIDI FOOD*DL"
+  Expenses:Food:Delivery                      26680.00 COP
+  Assets:Bank:Nequi                           -26680.00 COP
+
+2022-04-17 * "Didi Food*Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 21
+  bank_description: "COMPRA EN DIDI FOOD*DL"
+  Expenses:Food:Delivery                      470.00 COP
+  Assets:Bank:Nequi                           -470.00 COP
+
+2022-04-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 22
+  bank_description: "REVERSO COMPRA EN DIDI"
+  Expenses:Transport:Nonessential             -300.00 COP
+  Assets:Bank:Nequi                           300.00 COP
+
+2022-04-17 * "Didi Food*Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 23
+  bank_description: "COMPRA EN DIDI FOOD*DL"
+  Expenses:Food:Delivery                      300.00 COP
+  Assets:Bank:Nequi                           -300.00 COP
+
+2022-04-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 14
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-04-18 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 15
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            45700.00 COP
+  Assets:Bank:Nequi                           -45700.00 COP
+
+2022-04-18 * "Mercadopagoi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 16
+  bank_description: "COMPRA EN MERCADOPAGOI"
+  Expenses:Unknown                            87000.00 COP
+  Assets:Bank:Nequi                           -87000.00 COP
+
+2022-04-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 17
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-04-18 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 18
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-04-19 * "Une Telco Une" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 12
+  bank_description: "COMPRA EN UNE TELCO UNE"
+  Expenses:Housing:Internet                   34999.00 COP
+  Assets:Bank:Nequi                           -34999.00 COP
+
+2022-04-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 13
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           60000.00 COP
+  Income:Unclassified                         -60000.00 COP
+
+2022-04-20 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 10
+  bank_description: "Reembolso DIDI FOODDL"
+  Assets:Bank:Nequi                           470.00 COP
+  Income:Unclassified                         -470.00 COP
+
+2022-04-20 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 11
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            30000.00 COP
+  Assets:Bank:Nequi                           -30000.00 COP
+
+2022-04-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 9
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            5200.00 COP
+  Assets:Bank:Nequi                           -5200.00 COP
+
+2022-04-25 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 8
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           80000.00 COP
+  Income:Unclassified                         -80000.00 COP
+
+2022-04-28 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 4
+  bank_description: "De SIMON MESA HERNANDEZ"
+  Assets:Bank:Nequi                           17500.00 COP
+  Income:Unclassified                         -17500.00 COP
+
+2022-04-28 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 5
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           50000.00 COP
+  Income:Unclassified                         -50000.00 COP
+
+2022-04-28 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 6
+  bank_description: "Para SIMON MESA HERNANDEZ"
+  Expenses:Unknown                            1000.00 COP
+  Assets:Bank:Nequi                           -1000.00 COP
+
+2022-04-28 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 7
+  bank_description: "Para SIMON MESA HERNANDEZ"
+  Expenses:Unknown                            16500.00 COP
+  Assets:Bank:Nequi                           -16500.00 COP
+
+2022-04-29 * "Banco" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 3
+  bank_description: "COMPRA PSE EN BANCO"
+  Expenses:Unknown                            12300.00 COP
+  Assets:Bank:Nequi                           -12300.00 COP
+
+2022-04-30 * "Banco" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 1
+  bank_description: "COMPRA PSE EN BANCO"
+  Expenses:Unknown                            226000.00 COP
+  Assets:Bank:Nequi                           -226000.00 COP
+
+2022-04-30 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-04"
+  statement_row: 2
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           226000.00 COP
+  Income:Unclassified                         -226000.00 COP
+
+2022-05-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 44
+  bank_description: "Otros bancos de BANCO"
+  Assets:Bank:Nequi                           12300.00 COP
+  Income:Unclassified                         -12300.00 COP
+
+2022-05-02 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 45
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            45700.00 COP
+  Assets:Bank:Nequi                           -45700.00 COP
+
+2022-05-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 46
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           95000.00 COP
+  Income:Unclassified                         -95000.00 COP
+
+2022-05-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 43
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-05-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 42
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           20000.00 COP
+  Income:Unclassified                         -20000.00 COP
+
+2022-05-05 * "G2A.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 35
+  bank_description: "COMPRA EN G2A.COM"
+  Expenses:Unknown                            21976.85 COP
+  Assets:Bank:Nequi                           -21976.85 COP
+
+2022-05-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 36
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-05-05 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 37
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-05-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 38
+  bank_description: "REVERSIÓN DE RECARGA"
+  Assets:Bank:Nequi                           22000.00 COP
+  Income:Unclassified                         -22000.00 COP
+
+2022-05-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 39
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            22000.00 COP
+  Assets:Bank:Nequi                           -22000.00 COP
+
+2022-05-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 40
+  bank_description: "REVERSIÓN DE RECARGA"
+  Assets:Bank:Nequi                           22000.00 COP
+  Income:Unclassified                         -22000.00 COP
+
+2022-05-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 41
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            22000.00 COP
+  Assets:Bank:Nequi                           -22000.00 COP
+
+2022-05-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 33
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            22000.00 COP
+  Assets:Bank:Nequi                           -22000.00 COP
+
+2022-05-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 34
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           514000.00 COP
+  Assets:Cash:Wallet                          -514000.00 COP
+
+2022-05-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 30
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-05-08 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 31
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-05-08 * "Banco" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 32
+  bank_description: "COMPRA PSE EN BANCO"
+  Expenses:Unknown                            22945.00 COP
+  Assets:Bank:Nequi                           -22945.00 COP
+
+2022-05-09 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 22
+  bank_description: "LUNA MARYSOL RODRIGUEZ"
+  Expenses:Unknown                            200000.00 COP
+    beneficiary: "Luna Marysol Rodríguez Vanegas"
+  Assets:Bank:Nequi                           -200000.00 COP
+
+2022-05-09 * "Www.Aliexpress." "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 23
+  bank_description: "COMPRA EN WWW.ALIEXPRESS."
+  Expenses:Unknown                            34679.43 COP
+  Assets:Bank:Nequi                           -34679.43 COP
+
+2022-05-09 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 24
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-05-09 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 25
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-05-09 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 26
+  bank_description: "REVERSO COMPRA EN"
+  Expenses:Unknown                            -32953.87 COP
+  Assets:Bank:Nequi                           32953.87 COP
+
+2022-05-09 * "Aliexpress" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 27
+  bank_description: "COMPRA EN aliexpress"
+  Expenses:Unknown                            32953.87 COP
+  Assets:Bank:Nequi                           -32953.87 COP
+
+2022-05-09 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 28
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-05-09 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 29
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-05-11 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 21
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-05-12 * "Une Telco Une" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 18
+  bank_description: "COMPRA EN UNE TELCO UNE"
+  Expenses:Housing:Internet                   35174.00 COP
+  Assets:Bank:Nequi                           -35174.00 COP
+
+2022-05-12 * "Sebastian Mauricio" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 19
+  bank_description: "De SEBASTIAN MAURICIO"
+  Assets:Bank:Nequi                           8600.00 COP
+  Income:Unclassified                         -8600.00 COP
+
+2022-05-12 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 20
+  bank_description: "MAMI ROCIO"
+  Expenses:Unknown                            130000.00 COP
+  Assets:Bank:Nequi                           -130000.00 COP
+
+2022-05-13 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 17
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -50000.00 COP
+  Assets:Cash:Wallet                          50000.00 COP
+
+2022-05-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 16
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           22.32 COP
+  Income:Interest                             -22.32 COP
+
+2022-05-17 * "Une Telco Une" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 13
+  bank_description: "COMPRA EN UNE TELCO UNE"
+  Expenses:Housing:Internet                   34999.00 COP
+  Assets:Bank:Nequi                           -34999.00 COP
+
+2022-05-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 14
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-05-17 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 15
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-05-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 11
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           10000.00 COP
+  Income:Unclassified                         -10000.00 COP
+
+2022-05-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 12
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           30000.00 COP
+  Income:Unclassified                         -30000.00 COP
+
+2022-05-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 10
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            15000.00 COP
+  Assets:Bank:Nequi                           -15000.00 COP
+
+2022-05-21 * "Manuela Muyoz" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 9
+  bank_description: "Para MANUELA MUYOZ"
+  Expenses:Unknown                            10000.00 COP
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2022-05-24 * "Didi Food*Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 6
+  bank_description: "COMPRA EN DIDI FOOD*DL"
+  Expenses:Food:Delivery                      29240.00 COP
+  Assets:Bank:Nequi                           -29240.00 COP
+
+2022-05-24 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 7
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           100000.00 COP
+  Income:Unclassified                         -100000.00 COP
+
+2022-05-24 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 8
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            45700.00 COP
+  Assets:Bank:Nequi                           -45700.00 COP
+
+2022-05-26 * "Comidas Rapidas El" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 2
+  bank_description: "PAGO EN COMIDAS RAPIDAS EL"
+  Expenses:Unknown                            38000.00 COP
+  Assets:Bank:Nequi                           -38000.00 COP
+
+2022-05-26 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 3
+  bank_description: "De SIMON MESA HERNANDEZ"
+  Assets:Bank:Nequi                           18000.00 COP
+  Income:Unclassified                         -18000.00 COP
+
+2022-05-26 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 4
+  bank_description: "De SIMON MESA HERNANDEZ"
+  Assets:Bank:Nequi                           18000.00 COP
+  Income:Unclassified                         -18000.00 COP
+
+2022-05-26 * "Numael Echavez Becerra" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 5
+  bank_description: "De NUMAEL ECHAVEZ BECERRA"
+  Assets:Bank:Nequi                           80000.00 COP
+  Income:Unclassified                         -80000.00 COP
+
+2022-05-29 * "Didi Food*Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2022-05"
+  statement_row: 1
+  bank_description: "COMPRA EN DIDI FOOD*DL"
+  Expenses:Food:Delivery                      19200.00 COP
+  Assets:Bank:Nequi                           -19200.00 COP
+
+2022-06-01 * "G2A.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 36
+  bank_description: "COMPRA EN G2A.COM"
+  Expenses:Unknown                            19181.38 COP
+  Assets:Bank:Nequi                           -19181.38 COP
+
+2022-06-01 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 37
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-06-01 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 38
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-06-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 34
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           33000.00 COP
+  Income:Unclassified                         -33000.00 COP
+
+2022-06-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 35
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           539000.00 COP
+  Assets:Cash:Wallet                          -539000.00 COP
+
+2022-06-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 32
+  bank_description: "FELIPE ARBELAEZ"
+  Expenses:Unknown                            10000.00 COP
+    beneficiary: "Felipe Arbeláez Rodríguez"
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2022-06-05 * "Banco" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 33
+  bank_description: "COMPRA PSE EN BANCO"
+  Expenses:Unknown                            25074.00 COP
+  Assets:Bank:Nequi                           -25074.00 COP
+
+2022-06-06 * "Ccf De" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 31
+  bank_description: "COMPRA PSE EN CCF DE"
+  Expenses:Unknown                            45700.00 COP
+  Assets:Bank:Nequi                           -45700.00 COP
+
+2022-06-09 * "Une - Epm" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 30
+  bank_description: "COMPRA PSE EN UNE - EPM"
+  Expenses:Housing:Utilities                  35029.00 COP
+  Assets:Bank:Nequi                           -35029.00 COP
+
+2022-06-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 25
+  bank_description: "DONDE CHECHO"
+  Expenses:Unknown                            40000.00 COP
+  Assets:Bank:Nequi                           -40000.00 COP
+
+2022-06-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 26
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           25000.00 COP
+  Income:Unclassified                         -25000.00 COP
+
+2022-06-10 * "G2A.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 27
+  bank_description: "COMPRA EN G2A.COM"
+  Expenses:Unknown                            18740.38 COP
+  Assets:Bank:Nequi                           -18740.38 COP
+
+2022-06-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 28
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-06-10 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 29
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-06-16 * "G2A.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 18
+  bank_description: "COMPRA EN G2A.COM"
+  Expenses:Unknown                            19117.11 COP
+  Assets:Bank:Nequi                           -19117.11 COP
+
+2022-06-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 19
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-06-16 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 20
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-06-16 * "Une Telco Une" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 21
+  bank_description: "COMPRA EN UNE TELCO UNE"
+  Expenses:Housing:Internet                   34999.00 COP
+  Assets:Bank:Nequi                           -34999.00 COP
+
+2022-06-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 22
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-06-16 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 23
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-06-16 * "Payu*Microsoft." "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 24
+  bank_description: "COMPRA EN PAYU*MICROSOFT."
+  Expenses:Unknown                            2000.00 COP
+  Assets:Bank:Nequi                           -2000.00 COP
+
+2022-06-17 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 15
+  bank_description: "Para SIMON MESA HERNANDEZ"
+  Expenses:Unknown                            6000.00 COP
+  Assets:Bank:Nequi                           -6000.00 COP
+
+2022-06-17 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 16
+  bank_description: "Para SIMON MESA HERNANDEZ"
+  Expenses:Unknown                            9000.00 COP
+  Assets:Bank:Nequi                           -9000.00 COP
+
+2022-06-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 17
+  bank_description: "DORA VANEGAS"
+  Expenses:Unknown                            205000.00 COP
+  Assets:Bank:Nequi                           -205000.00 COP
+
+2022-06-19 * "Jose Galvis Insuasti" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 14
+  bank_description: "Para JOSE GALVIS INSUASTI"
+  Expenses:Unknown                            99800.00 COP
+  Assets:Bank:Nequi                           -99800.00 COP
+
+2022-06-20 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 13
+  bank_description: "Pago recibido de DIGICONEXION"
+  Assets:Bank:Nequi                           650000.00 COP
+  Income:Unclassified                         -650000.00 COP
+
+2022-06-21 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 12
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            45700.00 COP
+  Assets:Bank:Nequi                           -45700.00 COP
+
+2022-06-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 8
+  bank_description: "PILONCITOS"
+  Expenses:Unknown                            34000.00 COP
+  Assets:Bank:Nequi                           -34000.00 COP
+
+2022-06-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 9
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           10000.00 COP
+  Income:Unclassified                         -10000.00 COP
+
+2022-06-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 10
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -650000.00 COP
+  Assets:Cash:Wallet                          650000.00 COP
+
+2022-06-22 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 11
+  bank_description: "Para SIMON MESA HERNANDEZ"
+  Expenses:Unknown                            185000.00 COP
+  Assets:Bank:Nequi                           -185000.00 COP
+
+2022-06-29 * "G2A.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 4
+  bank_description: "COMPRA EN G2A.COM"
+  Expenses:Unknown                            20514.41 COP
+  Assets:Bank:Nequi                           -20514.41 COP
+
+2022-06-29 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 5
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-06-29 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 6
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-06-29 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 7
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           150000.00 COP
+  Income:Unclassified                         -150000.00 COP
+
+2022-06-30 * "G2A.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 1
+  bank_description: "COMPRA EN G2A.COM"
+  Expenses:Unknown                            20514.41 COP
+  Assets:Bank:Nequi                           -20514.41 COP
+
+2022-06-30 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 2
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-06-30 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-06"
+  statement_row: 3
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-07-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 46
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           514300.00 COP
+  Assets:Cash:Wallet                          -514300.00 COP
+
+2022-07-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 44
+  bank_description: "LUNA MARYSOL RODRIGUEZ"
+  Expenses:Unknown                            165000.00 COP
+    beneficiary: "Luna Marysol Rodríguez Vanegas"
+  Assets:Bank:Nequi                           -165000.00 COP
+
+2022-07-07 * "Fast Colombia" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 45
+  bank_description: "COMPRA PSE EN Fast Colombia"
+  Expenses:Unknown                            134015.00 COP
+  Assets:Bank:Nequi                           -134015.00 COP
+
+2022-07-08 * "Une Telco Une" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 41
+  bank_description: "COMPRA EN UNE TELCO UNE"
+  Expenses:Housing:Internet                   35031.00 COP
+  Assets:Bank:Nequi                           -35031.00 COP
+
+2022-07-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 42
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-07-08 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 43
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-07-09 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 38
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            4100.00 COP
+  Assets:Bank:Nequi                           -4100.00 COP
+
+2022-07-09 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 39
+  bank_description: "PILON"
+  Expenses:Unknown                            29500.00 COP
+  Assets:Bank:Nequi                           -29500.00 COP
+
+2022-07-09 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 40
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           10000.00 COP
+  Income:Unclassified                         -10000.00 COP
+
+2022-07-11 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 35
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     14350.00 COP
+  Assets:Bank:Nequi                           -14350.00 COP
+
+2022-07-11 * "Banco" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 36
+  bank_description: "COMPRA PSE EN BANCO"
+  Expenses:Unknown                            25090.00 COP
+  Assets:Bank:Nequi                           -25090.00 COP
+
+2022-07-11 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 37
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            46300.00 COP
+  Assets:Bank:Nequi                           -46300.00 COP
+
+2022-07-15 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 33
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           46000.00 COP
+  Income:Unclassified                         -46000.00 COP
+
+2022-07-15 * "Payu*Pullybear" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 34
+  bank_description: "COMPRA EN PAYU*PULLYBEAR"
+  Expenses:Unknown                            109800.00 COP
+  Assets:Bank:Nequi                           -109800.00 COP
+
+2022-07-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 32
+  bank_description: "LUNA"
+  Expenses:Unknown                            58000.00 COP
+  Assets:Bank:Nequi                           -58000.00 COP
+
+2022-07-20 * "Domestika   *Inc" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 29
+  bank_description: "COMPRA EN DOMESTIKA   *INC"
+  Expenses:Unknown                            22713.27 COP
+  Assets:Bank:Nequi                           -22713.27 COP
+
+2022-07-20 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 30
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-07-20 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 31
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-07-21 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 28
+  bank_description: "Para SIMON MESA HERNANDEZ"
+  Expenses:Unknown                            9000.00 COP
+  Assets:Bank:Nequi                           -9000.00 COP
+
+2022-07-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 14
+  bank_description: "REVERSIÓN DE RECARGA"
+  Assets:Bank:Nequi                           23200.00 COP
+  Income:Unclassified                         -23200.00 COP
+
+2022-07-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 15
+  bank_description: "CONFAMA"
+  Expenses:Unknown                            23200.00 COP
+  Assets:Bank:Nequi                           -23200.00 COP
+
+2022-07-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 16
+  bank_description: "REVERSIÓN DE RECARGA"
+  Assets:Bank:Nequi                           23200.00 COP
+  Income:Unclassified                         -23200.00 COP
+
+2022-07-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 17
+  bank_description: "CONFAMA"
+  Expenses:Unknown                            23200.00 COP
+  Assets:Bank:Nequi                           -23200.00 COP
+
+2022-07-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 18
+  bank_description: "REVERSIÓN DE RECARGA"
+  Assets:Bank:Nequi                           23200.00 COP
+  Income:Unclassified                         -23200.00 COP
+
+2022-07-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 19
+  bank_description: "CONSUMO"
+  Expenses:Unknown                            23200.00 COP
+  Assets:Bank:Nequi                           -23200.00 COP
+
+2022-07-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 20
+  bank_description: "REVERSIÓN DE RECARGA"
+  Assets:Bank:Nequi                           23200.00 COP
+  Income:Unclassified                         -23200.00 COP
+
+2022-07-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 21
+  bank_description: "CONSUMO"
+  Expenses:Unknown                            23200.00 COP
+  Assets:Bank:Nequi                           -23200.00 COP
+
+2022-07-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 22
+  bank_description: "REVERSIÓN DE RECARGA"
+  Assets:Bank:Nequi                           23200.00 COP
+  Income:Unclassified                         -23200.00 COP
+
+2022-07-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 23
+  bank_description: "CONSUMO"
+  Expenses:Unknown                            23200.00 COP
+  Assets:Bank:Nequi                           -23200.00 COP
+
+2022-07-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 24
+  bank_description: "REVERSIÓN DE RECARGA"
+  Assets:Bank:Nequi                           23200.00 COP
+  Income:Unclassified                         -23200.00 COP
+
+2022-07-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 25
+  bank_description: "CONSUMO"
+  Expenses:Unknown                            23200.00 COP
+  Assets:Bank:Nequi                           -23200.00 COP
+
+2022-07-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 26
+  bank_description: "CONSUMO"
+  Expenses:Unknown                            23200.00 COP
+  Assets:Bank:Nequi                           -23200.00 COP
+
+2022-07-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 27
+  bank_description: "REVERSIÓN DE RECARGA"
+  Assets:Bank:Nequi                           23200.00 COP
+  Income:Unclassified                         -23200.00 COP
+
+2022-07-24 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 13
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           25000.00 COP
+  Income:Unclassified                         -25000.00 COP
+
+2022-07-25 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 12
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            46300.00 COP
+  Assets:Bank:Nequi                           -46300.00 COP
+
+2022-07-26 * "Mercadopago" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 7
+  bank_description: "COMPRA EN MERCADOPAGO"
+  Expenses:Unknown                            33799.00 COP
+  Assets:Bank:Nequi                           -33799.00 COP
+
+2022-07-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 8
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-07-26 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 9
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-07-26 * "Google *Play-" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 10
+  bank_description: "COMPRA EN GOOGLE *PLAY-"
+  Expenses:Unknown                            5500.00 COP
+  Assets:Bank:Nequi                           -5500.00 COP
+
+2022-07-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 11
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-07-27 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 5
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -50000.00 COP
+  Assets:Cash:Wallet                          50000.00 COP
+
+2022-07-27 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 6
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           115000.00 COP
+  Income:Unclassified                         -115000.00 COP
+
+2022-07-30 * "G2A.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 2
+  bank_description: "COMPRA EN G2A.COM"
+  Expenses:Unknown                            23345.07 COP
+  Assets:Bank:Nequi                           -23345.07 COP
+
+2022-07-30 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 3
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-07-30 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 4
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-07-31 * "Comidas Rapidas El" "Nequi statement transaction"
+  source_statement: "Nequi 2022-07"
+  statement_row: 1
+  bank_description: "PAGO EN COMIDAS RAPIDAS EL"
+  Expenses:Unknown                            19500.00 COP
+  Assets:Bank:Nequi                           -19500.00 COP
+
+2022-08-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 24
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           70000.00 COP
+  Income:Unclassified                         -70000.00 COP
+
+2022-08-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 23
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            22400.00 COP
+  Assets:Bank:Nequi                           -22400.00 COP
+
+2022-08-07 * "Jianhong Zheng" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 21
+  bank_description: "Para JIANHONG ZHENG"
+  Expenses:Unknown                            28000.00 COP
+  Assets:Bank:Nequi                           -28000.00 COP
+
+2022-08-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 22
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           115000.00 COP
+  Income:Unclassified                         -115000.00 COP
+
+2022-08-08 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 20
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            46300.00 COP
+  Assets:Bank:Nequi                           -46300.00 COP
+
+2022-08-11 * "Une Telco Une" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 19
+  bank_description: "COMPRA EN UNE TELCO UNE"
+  Expenses:Housing:Internet                   34999.00 COP
+  Assets:Bank:Nequi                           -34999.00 COP
+
+2022-08-12 * "Comidas Rapidas El" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 18
+  bank_description: "PAGO EN COMIDAS RAPIDAS EL"
+  Expenses:Unknown                            20500.00 COP
+  Assets:Bank:Nequi                           -20500.00 COP
+
+2022-08-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 17
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-08-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 16
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           80000.00 COP
+  Income:Unclassified                         -80000.00 COP
+
+2022-08-19 * "Humblebundle." "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 10
+  bank_description: "COMPRA EN HUMBLEBUNDLE."
+  Expenses:Unknown                            4445.96 COP
+  Assets:Bank:Nequi                           -4445.96 COP
+
+2022-08-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 11
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-08-19 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 12
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-08-19 * "Politec" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 13
+  bank_description: "COMPRA EN POLITEC"
+  Expenses:Unknown                            70000.00 COP
+  Assets:Bank:Nequi                           -70000.00 COP
+
+2022-08-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 14
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-08-19 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 15
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-08-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 7
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           130000.00 COP
+  Income:Unclassified                         -130000.00 COP
+
+2022-08-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 8
+  bank_description: "FELIPE ARBELAEZ"
+  Expenses:Unknown                            20000.00 COP
+    beneficiary: "Felipe Arbeláez Rodríguez"
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-08-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 9
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            1800.00 COP
+  Assets:Bank:Nequi                           -1800.00 COP
+
+2022-08-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 5
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-08-23 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 6
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            46300.00 COP
+  Assets:Bank:Nequi                           -46300.00 COP
+
+2022-08-24 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 4
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            17000.00 COP
+  Assets:Bank:Nequi                           -17000.00 COP
+
+2022-08-28 * "Comidas Rapidas El" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 3
+  bank_description: "PAGO EN COMIDAS RAPIDAS EL"
+  Expenses:Unknown                            12500.00 COP
+  Assets:Bank:Nequi                           -12500.00 COP
+
+2022-08-29 * "Didi Food*Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 2
+  bank_description: "COMPRA EN DIDI FOOD*DL"
+  Expenses:Food:Delivery                      16701.00 COP
+  Assets:Bank:Nequi                           -16701.00 COP
+
+2022-08-30 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-08"
+  statement_row: 1
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-09-01 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 34
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            1300.00 COP
+  Assets:Bank:Nequi                           -1300.00 COP
+
+2022-09-01 * "Sarita Abigail Miranda" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 35
+  bank_description: "De SARITA ABIGAIL MIRANDA"
+  Assets:Bank:Nequi                           1000.00 COP
+  Income:Unclassified                         -1000.00 COP
+
+2022-09-01 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 36
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           50000.00 COP
+  Income:Unclassified                         -50000.00 COP
+
+2022-09-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 33
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           60000.00 COP
+  Income:Unclassified                         -60000.00 COP
+
+2022-09-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 26
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           150000.00 COP
+  Income:Unclassified                         -150000.00 COP
+
+2022-09-04 * "Pedro Pablo Londono" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 27
+  bank_description: "De PEDRO PABLO LONDONO"
+  Assets:Bank:Nequi                           150000.00 COP
+  Income:Unclassified                         -150000.00 COP
+
+2022-09-04 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 28
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            46300.00 COP
+  Assets:Bank:Nequi                           -46300.00 COP
+
+2022-09-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 29
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-09-04 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 30
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-09-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 31
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           95000.00 COP
+  Income:Unclassified                         -95000.00 COP
+
+2022-09-04 * "Felipe" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 32
+  bank_description: "PAGO EN FELIPE"
+  Expenses:Unknown                            10000.00 COP
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2022-09-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 25
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            150000.00 COP
+  Assets:Bank:Nequi                           -150000.00 COP
+
+2022-09-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 24
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-09-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 22
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           20000.00 COP
+  Income:Unclassified                         -20000.00 COP
+
+2022-09-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 23
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           150000.00 COP
+  Assets:Cash:Wallet                          -150000.00 COP
+
+2022-09-11 * "Banco" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 21
+  bank_description: "COMPRA PSE EN BANCO"
+  Expenses:Unknown                            25170.00 COP
+  Assets:Bank:Nequi                           -25170.00 COP
+
+2022-09-12 * "Mercadopago" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 20
+  bank_description: "COMPRA PSE EN Mercadopago"
+  Expenses:Unknown                            57265.00 COP
+  Assets:Bank:Nequi                           -57265.00 COP
+
+2022-09-14 * "Une Telco Une" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 18
+  bank_description: "COMPRA EN UNE TELCO UNE"
+  Expenses:Housing:Internet                   31533.00 COP
+  Assets:Bank:Nequi                           -31533.00 COP
+
+2022-09-14 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 19
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -50000.00 COP
+  Assets:Cash:Wallet                          50000.00 COP
+
+2022-09-15 * "Une Telco Une" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 17
+  bank_description: "COMPRA EN UNE TELCO UNE"
+  Expenses:Housing:Internet                   31501.00 COP
+  Assets:Bank:Nequi                           -31501.00 COP
+
+2022-09-16 * "Ppro*Microsoft" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 14
+  bank_description: "COMPRA EN PPRO*MICROSOFT"
+  Expenses:Unknown                            2000.00 COP
+  Assets:Bank:Nequi                           -2000.00 COP
+
+2022-09-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 15
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-09-16 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 16
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-09-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 12
+  bank_description: "FELIPE ARBELAEZ"
+  Expenses:Unknown                            9000.00 COP
+    beneficiary: "Felipe Arbeláez Rodríguez"
+  Assets:Bank:Nequi                           -9000.00 COP
+
+2022-09-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 13
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           30000.00 COP
+  Income:Unclassified                         -30000.00 COP
+
+2022-09-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 11
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           131.20 COP
+  Income:Interest                             -131.20 COP
+
+2022-09-19 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 8
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            46300.00 COP
+  Assets:Bank:Nequi                           -46300.00 COP
+
+2022-09-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 9
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-09-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 10
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           260000.00 COP
+  Assets:Cash:Wallet                          -260000.00 COP
+
+2022-09-21 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 7
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -50000.00 COP
+  Assets:Cash:Wallet                          50000.00 COP
+
+2022-09-22 * "Sofia Castro Gil" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 6
+  bank_description: "De SOFIA CASTRO GIL"
+  Assets:Bank:Nequi                           1800.00 COP
+  Income:Unclassified                         -1800.00 COP
+
+2022-09-23 * "Simon Mesa Hernandez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 5
+  bank_description: "De SIMON MESA HERNANDEZ"
+  Assets:Bank:Nequi                           11000.00 COP
+  Income:Unclassified                         -11000.00 COP
+
+2022-09-29 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 2
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           10000.00 COP
+  Income:Unclassified                         -10000.00 COP
+
+2022-09-29 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 3
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -50000.00 COP
+  Assets:Cash:Wallet                          50000.00 COP
+
+2022-09-29 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 4
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-09-30 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-09"
+  statement_row: 1
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           82000.00 COP
+  Income:Unclassified                         -82000.00 COP
+
+2022-10-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 48
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            310000.00 COP
+  Assets:Bank:Nequi                           -310000.00 COP
+
+2022-10-03 * "Banco" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 49
+  bank_description: "COMPRA PSE EN BANCO"
+  Expenses:Unknown                            25315.00 COP
+  Assets:Bank:Nequi                           -25315.00 COP
+
+2022-10-03 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 50
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            46300.00 COP
+  Assets:Bank:Nequi                           -46300.00 COP
+
+2022-10-03 * "David Restrepo Campos" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 51
+  bank_description: "De DAVID RESTREPO CAMPOS"
+  Assets:Bank:Nequi                           310000.00 COP
+  Income:Unclassified                         -310000.00 COP
+
+2022-10-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 46
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-10-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 47
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-10-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 45
+  bank_description: "DONDE CHECHO"
+  Expenses:Unknown                            23000.00 COP
+  Assets:Bank:Nequi                           -23000.00 COP
+
+2022-10-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 43
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           85000.00 COP
+  Income:Unclassified                         -85000.00 COP
+
+2022-10-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 44
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           200000.00 COP
+  Income:Unclassified                         -200000.00 COP
+
+2022-10-11 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 40
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            28400.00 COP
+  Assets:Bank:Nequi                           -28400.00 COP
+
+2022-10-11 * "Maria Daniela Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 41
+  bank_description: "De MARIA DANIELA RODRIGUEZ"
+  Assets:Bank:Nequi                           1400.00 COP
+  Income:Unclassified                         -1400.00 COP
+
+2022-10-11 * "Jose Ustariz Jimenez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 42
+  bank_description: "De JOSE USTARIZ JIMENEZ"
+  Assets:Bank:Nequi                           30000.00 COP
+  Income:Unclassified                         -30000.00 COP
+
+2022-10-12 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 37
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            31100.00 COP
+  Assets:Bank:Nequi                           -31100.00 COP
+
+2022-10-12 * "Sofia Castro Gil" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 38
+  bank_description: "De SOFIA CASTRO GIL"
+  Assets:Bank:Nequi                           1100.00 COP
+  Income:Unclassified                         -1100.00 COP
+
+2022-10-12 * "Une Telco Une" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 39
+  bank_description: "COMPRA EN UNE TELCO UNE"
+  Expenses:Housing:Internet                   31658.00 COP
+  Assets:Bank:Nequi                           -31658.00 COP
+
+2022-10-13 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 34
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            5000.00 COP
+  Assets:Bank:Nequi                           -5000.00 COP
+
+2022-10-13 * "Ana Maria Marin Lopez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 35
+  bank_description: "Para ANA MARIA MARIN LOPEZ"
+  Expenses:Unknown                            7000.00 COP
+  Assets:Bank:Nequi                           -7000.00 COP
+
+2022-10-13 * "Sara Milena  Robles" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 36
+  bank_description: "De SARA MILENA  ROBLES"
+  Assets:Bank:Nequi                           5000.00 COP
+  Income:Unclassified                         -5000.00 COP
+
+2022-10-16 * "Une Telco Une" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 31
+  bank_description: "COMPRA EN UNE TELCO UNE"
+  Expenses:Housing:Internet                   33749.00 COP
+  Assets:Bank:Nequi                           -33749.00 COP
+
+2022-10-16 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 32
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           15000.00 COP
+  Income:Unclassified                         -15000.00 COP
+
+2022-10-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 33
+  bank_description: "RECARGA EN CORRESPONSAL"
+  Assets:Bank:Nequi                           580000.00 COP
+  Assets:Cash:Wallet                          -580000.00 COP
+
+2022-10-17 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 29
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            4400.00 COP
+  Assets:Bank:Nequi                           -4400.00 COP
+
+2022-10-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 30
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           600000.00 COP
+  Income:Unclassified                         -600000.00 COP
+
+2022-10-18 * "Payu*Microsoft" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 21
+  bank_description: "COMPRA EN PAYU*MICROSOFT"
+  Expenses:Unknown                            2000.00 COP
+  Assets:Bank:Nequi                           -2000.00 COP
+
+2022-10-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 22
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-10-18 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 23
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-10-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 24
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-10-18 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 25
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-10-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 26
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-10-18 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 27
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-10-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 28
+  bank_description: "Pago recibido de DIGICONEXION"
+  Assets:Bank:Nequi                           650000.00 COP
+  Income:Unclassified                         -650000.00 COP
+
+2022-10-19 * "Piloncito" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 18
+  bank_description: "PAGO EN PILONCITO"
+  Expenses:Unknown                            37500.00 COP
+  Assets:Bank:Nequi                           -37500.00 COP
+
+2022-10-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 19
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-10-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 20
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-10-20 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 9
+  bank_description: "REVERSO COMPRA EN"
+  Expenses:Unknown                            -300.00 COP
+  Assets:Bank:Nequi                           300.00 COP
+
+2022-10-20 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 10
+  bank_description: "FELIPE"
+  Expenses:Unknown                            42000.00 COP
+  Assets:Bank:Nequi                           -42000.00 COP
+
+2022-10-20 * "Smart Training" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 11
+  bank_description: "COMPRA PSE EN Smart Training"
+  Expenses:Unknown                            1584000.00 COP
+  Assets:Bank:Nequi                           -1584000.00 COP
+
+2022-10-20 * "Ope*Didi Food" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 12
+  bank_description: "COMPRA EN OPE*DIDI FOOD"
+  Expenses:Food:Delivery                      14600.00 COP
+  Assets:Bank:Nequi                           -14600.00 COP
+
+2022-10-20 * "Payu*Didi." "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 13
+  bank_description: "COMPRA EN PAYU*DIDI."
+  Expenses:Transport:Nonessential             300.00 COP
+  Assets:Bank:Nequi                           -300.00 COP
+
+2022-10-20 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 14
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-10-20 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 15
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-10-20 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 16
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-10-20 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 17
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-10-22 * "Comidas Rapidas El" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 8
+  bank_description: "PAGO EN COMIDAS RAPIDAS EL"
+  Expenses:Unknown                            21500.00 COP
+  Assets:Bank:Nequi                           -21500.00 COP
+
+2022-10-25 * "Blizzard" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 6
+  bank_description: "COMPRA EN Blizzard"
+  Expenses:Unknown                            51128.94 COP
+  Assets:Bank:Nequi                           -51128.94 COP
+
+2022-10-25 * "Johanna Andrea" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 7
+  bank_description: "Para JOHANNA ANDREA"
+  Expenses:Unknown                            34000.00 COP
+  Assets:Bank:Nequi                           -34000.00 COP
+
+2022-10-26 * "Maria Daniela Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 5
+  bank_description: "De MARIA DANIELA RODRIGUEZ"
+  Assets:Bank:Nequi                           3500.00 COP
+  Income:Unclassified                         -3500.00 COP
+
+2022-10-29 * "Kely Natalia" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 4
+  bank_description: "PAGO EN KELY NATALIA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-10-30 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 2
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-10-30 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 3
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-10-31 * "Comfama Virtual" "Nequi statement transaction"
+  source_statement: "Nequi 2022-10"
+  statement_row: 1
+  bank_description: "COMPRA EN COMFAMA VIRTUAL"
+  Expenses:Unknown                            46300.00 COP
+  Assets:Bank:Nequi                           -46300.00 COP
+
+2022-11-01 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 24
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           2000.00 COP
+  Income:Unclassified                         -2000.00 COP
+
+2022-11-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 22
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            8000.00 COP
+  Assets:Bank:Nequi                           -8000.00 COP
+
+2022-11-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 23
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2022-11-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 21
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -20000.00 COP
+  Assets:Cash:Wallet                          20000.00 COP
+
+2022-11-08 * "Une Telco Une" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 19
+  bank_description: "COMPRA EN UNE TELCO UNE"
+  Expenses:Housing:Internet                   33844.00 COP
+  Assets:Bank:Nequi                           -33844.00 COP
+
+2022-11-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 20
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            65000.00 COP
+  Assets:Bank:Nequi                           -65000.00 COP
+
+2022-11-12 * "Banco" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 18
+  bank_description: "COMPRA PSE EN BANCO"
+  Expenses:Unknown                            25177.00 COP
+  Assets:Bank:Nequi                           -25177.00 COP
+
+2022-11-13 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 17
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            10600.00 COP
+  Assets:Bank:Nequi                           -10600.00 COP
+
+2022-11-14 * "Kely Natalia" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 16
+  bank_description: "PAGO EN KELY NATALIA"
+  Expenses:Unknown                            24000.00 COP
+  Assets:Bank:Nequi                           -24000.00 COP
+
+2022-11-16 * "Mercadopagoi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 13
+  bank_description: "COMPRA EN MERCADOPAGOI"
+  Expenses:Unknown                            75000.00 COP
+  Assets:Bank:Nequi                           -75000.00 COP
+
+2022-11-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 14
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-11-16 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 15
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-11-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 12
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           400000.00 COP
+  Income:Unclassified                         -400000.00 COP
+
+2022-11-18 * "Une Telco Une" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 10
+  bank_description: "COMPRA EN UNE TELCO UNE"
+  Expenses:Housing:Internet                   33750.00 COP
+  Assets:Bank:Nequi                           -33750.00 COP
+
+2022-11-18 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 11
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           40600.00 COP
+  Income:Unclassified                         -40600.00 COP
+
+2022-11-21 * "Luna Marysol" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 6
+  bank_description: "Para LUNA MARYSOL"
+  Expenses:Unknown                            7500.00 COP
+  Assets:Bank:Nequi                           -7500.00 COP
+
+2022-11-21 * "Payu*Microsoft." "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 7
+  bank_description: "COMPRA EN PAYU*MICROSOFT."
+  Expenses:Unknown                            2000.00 COP
+  Assets:Bank:Nequi                           -2000.00 COP
+
+2022-11-21 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 8
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-11-21 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 9
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-11-22 * "Fundacion" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 2
+  bank_description: "COMPRA EN FUNDACION"
+  Expenses:Unknown                            370552.00 COP
+  Assets:Bank:Nequi                           -370552.00 COP
+
+2022-11-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 3
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-11-22 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 4
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-11-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 5
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           375000.00 COP
+  Income:Unclassified                         -375000.00 COP
+
+2022-11-29 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-11"
+  statement_row: 1
+  bank_description: "AFI"
+  Expenses:Unknown                            12000.00 COP
+  Assets:Bank:Nequi                           -12000.00 COP
+
+2022-12-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 31
+  bank_description: "AFI"
+  Expenses:Unknown                            10000.00 COP
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2022-12-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 32
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           50000.00 COP
+  Income:Unclassified                         -50000.00 COP
+
+2022-12-05 * "Banco" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 28
+  bank_description: "COMPRA PSE EN BANCO"
+  Expenses:Unknown                            25416.00 COP
+  Assets:Bank:Nequi                           -25416.00 COP
+
+2022-12-05 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 29
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            11100.00 COP
+  Assets:Bank:Nequi                           -11100.00 COP
+
+2022-12-05 * "Felipe Arbelaez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 30
+  bank_description: "De FELIPE ARBELAEZ"
+  Assets:Bank:Nequi                           6000.00 COP
+  Income:Unclassified                         -6000.00 COP
+
+2022-12-06 * "Richard Correa" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 27
+  bank_description: "Para RICHARD CORREA"
+  Expenses:Unknown                            6000.00 COP
+  Assets:Bank:Nequi                           -6000.00 COP
+
+2022-12-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 26
+  bank_description: "AFI"
+  Expenses:Unknown                            12000.00 COP
+  Assets:Bank:Nequi                           -12000.00 COP
+
+2022-12-09 * "Une Telco Une" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 23
+  bank_description: "COMPRA EN UNE TELCO UNE"
+  Expenses:Housing:Internet                   33750.00 COP
+  Assets:Bank:Nequi                           -33750.00 COP
+
+2022-12-09 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 24
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           35000.00 COP
+  Income:Unclassified                         -35000.00 COP
+
+2022-12-09 * "Mercadopagoi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 25
+  bank_description: "COMPRA EN MERCADOPAGOI"
+  Expenses:Unknown                            57750.00 COP
+  Assets:Bank:Nequi                           -57750.00 COP
+
+2022-12-11 * "G2A.Com" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 20
+  bank_description: "COMPRA EN G2A.COM"
+  Expenses:Unknown                            59199.97 COP
+  Assets:Bank:Nequi                           -59199.97 COP
+
+2022-12-11 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 21
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-12-11 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 22
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-12-17 * "Payu* Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 18
+  bank_description: "COMPRA EN PAYU* DIDI"
+  Expenses:Transport:Nonessential             13965.00 COP
+  Assets:Bank:Nequi                           -13965.00 COP
+
+2022-12-17 * "Felipe Arbelaez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 19
+  bank_description: "Para FELIPE ARBELAEZ"
+  Expenses:Unknown                            19200.00 COP
+    beneficiary: "Felipe Arbeláez Rodríguez"
+  Assets:Bank:Nequi                           -19200.00 COP
+
+2022-12-18 * "Municipio De" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 15
+  bank_description: "COMPRA PSE EN Municipio de"
+  Expenses:Unknown                            91150.00 COP
+  Assets:Bank:Nequi                           -91150.00 COP
+
+2022-12-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 16
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           163.31 COP
+  Income:Interest                             -163.31 COP
+
+2022-12-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 17
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           35000.00 COP
+  Income:Unclassified                         -35000.00 COP
+
+2022-12-19 * "Google *Fast" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 14
+  bank_description: "COMPRA EN GOOGLE *Fast"
+  Expenses:Unknown                            15000.00 COP
+  Assets:Bank:Nequi                           -15000.00 COP
+
+2022-12-20 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 13
+  bank_description: "Pago recibido de DIGICONEXION"
+  Assets:Bank:Nequi                           650000.00 COP
+  Income:Unclassified                         -650000.00 COP
+
+2022-12-26 * "Richard Correa" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 12
+  bank_description: "Para RICHARD CORREA"
+  Expenses:Unknown                            30000.00 COP
+  Assets:Bank:Nequi                           -30000.00 COP
+
+2022-12-27 * "Google *Limbo" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 11
+  bank_description: "COMPRA EN GOOGLE *LIMBO"
+  Expenses:Unknown                            2000.00 COP
+  Assets:Bank:Nequi                           -2000.00 COP
+
+2022-12-28 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 9
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            2900.00 COP
+  Assets:Bank:Nequi                           -2900.00 COP
+
+2022-12-28 * "Duvan Dario Gomez" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 10
+  bank_description: "Para DUVAN DARIO GOMEZ"
+  Expenses:Unknown                            170000.00 COP
+  Assets:Bank:Nequi                           -170000.00 COP
+
+2022-12-29 * "Paygamemoney" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 6
+  bank_description: "COMPRA EN payGamemoney"
+  Expenses:Unknown                            21157.35 COP
+  Assets:Bank:Nequi                           -21157.35 COP
+
+2022-12-29 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 7
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-12-29 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 8
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-12-31 * "Paygamemoney" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 1
+  bank_description: "COMPRA EN payGamemoney"
+  Expenses:Unknown                            2378.16 COP
+  Assets:Bank:Nequi                           -2378.16 COP
+
+2022-12-31 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 2
+  bank_description: "REVERSO COMPRA EN GOOGLE"
+  Expenses:Unknown                            -3000.00 COP
+  Assets:Bank:Nequi                           3000.00 COP
+
+2022-12-31 * "Google" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 3
+  bank_description: "COMPRA EN GOOGLE"
+  Expenses:Unknown                            3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2022-12-31 * "Http //Www." "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 4
+  bank_description: "COMPRA EN HTTP //WWW."
+  Expenses:Unknown                            62000.00 COP
+  Assets:Bank:Nequi                           -62000.00 COP
+
+2022-12-31 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2022-12"
+  statement_row: 5
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           100000.00 COP
+  Income:Unclassified                         -100000.00 COP

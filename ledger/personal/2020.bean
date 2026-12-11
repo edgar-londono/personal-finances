@@ -1,0 +1,280 @@
+; ============================================================
+; 2020.bean - Transactions for 2020
+;
+; Nequi bank-statement activity, classified from statement
+; descriptions. Unknown items remain explicitly unclassified.
+; Statement metadata records the source period, row, and label.
+; ============================================================
+
+2020-03-01 * "Dlocal" "Nequi statement transaction"
+  source_statement: "Nequi 2020-03"
+  statement_row: 6
+  bank_description: "COMPRA EN DLOCAL"
+  Expenses:Unknown                            6400.00 COP
+  Assets:Bank:Nequi                           -6400.00 COP
+
+2020-03-01 * "Humblebundle" "Nequi statement transaction"
+  source_statement: "Nequi 2020-03"
+  statement_row: 7
+  bank_description: "COMPRA EN HUMBLEBUNDLE"
+  Expenses:Unknown                            3507.11 COP
+  Assets:Bank:Nequi                           -3507.11 COP
+
+2020-03-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2020-03"
+  statement_row: 5
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           2.10 COP
+  Income:Interest                             -2.10 COP
+
+2020-03-18 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2020-03"
+  statement_row: 4
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           33500.00 COP
+  Income:Unclassified                         -33500.00 COP
+
+2020-03-19 * "Humblebundle" "Nequi statement transaction"
+  source_statement: "Nequi 2020-03"
+  statement_row: 1
+  bank_description: "COMPRA EN HUMBLEBUNDLE"
+  Expenses:Unknown                            3801.88 COP
+  Assets:Bank:Nequi                           -3801.88 COP
+
+2020-03-19 * "Humblebundle" "Nequi statement transaction"
+  source_statement: "Nequi 2020-03"
+  statement_row: 2
+  bank_description: "COMPRA EN HUMBLEBUNDLE"
+  Expenses:Unknown                            4044.55 COP
+  Assets:Bank:Nequi                           -4044.55 COP
+
+2020-03-19 * "Humblebundle" "Nequi statement transaction"
+  source_statement: "Nequi 2020-03"
+  statement_row: 3
+  bank_description: "COMPRA EN HUMBLEBUNDLE"
+  Expenses:Unknown                            4044.55 COP
+  Assets:Bank:Nequi                           -4044.55 COP
+
+2020-04-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2020-04"
+  statement_row: 3
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           1.04 COP
+  Income:Interest                             -1.04 COP
+
+2020-04-09 * "Dlocal" "Nequi statement transaction"
+  source_statement: "Nequi 2020-04"
+  statement_row: 2
+  bank_description: "COMPRA EN DLOCAL"
+  Expenses:Unknown                            12072.00 COP
+  Assets:Bank:Nequi                           -12072.00 COP
+
+2020-04-14 * "Dlocal" "Nequi statement transaction"
+  source_statement: "Nequi 2020-04"
+  statement_row: 1
+  bank_description: "COMPRA EN DLOCAL"
+  Expenses:Unknown                            11100.00 COP
+  Assets:Bank:Nequi                           -11100.00 COP
+
+2020-05-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2020-05"
+  statement_row: 4
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           0.71 COP
+  Income:Interest                             -0.71 COP
+
+2020-05-22 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2020-05"
+  statement_row: 3
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           9000.00 COP
+  Income:Unclassified                         -9000.00 COP
+
+2020-05-26 * "Humblebundle" "Nequi statement transaction"
+  source_statement: "Nequi 2020-05"
+  statement_row: 1
+  bank_description: "COMPRA EN HUMBLEBUNDLE"
+  Expenses:Unknown                            3774.25 COP
+  Assets:Bank:Nequi                           -3774.25 COP
+
+2020-05-26 * "Humblebundle" "Nequi statement transaction"
+  source_statement: "Nequi 2020-05"
+  statement_row: 2
+  bank_description: "COMPRA EN HUMBLEBUNDLE"
+  Expenses:Unknown                            3774.25 COP
+  Assets:Bank:Nequi                           -3774.25 COP
+
+2020-07-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2020-07"
+  statement_row: 1
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           0.34 COP
+  Income:Interest                             -0.34 COP
+
+2020-08-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2020-08"
+  statement_row: 7
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           0.18 COP
+  Income:Interest                             -0.18 COP
+
+2020-08-26 * "Humblebundle" "Nequi statement transaction"
+  source_statement: "Nequi 2020-08"
+  statement_row: 3
+  bank_description: "COMPRA EN HUMBLEBUNDLE"
+  Expenses:Unknown                            3867.32 COP
+  Assets:Bank:Nequi                           -3867.32 COP
+
+2020-08-26 * "Humblebundle" "Nequi statement transaction"
+  source_statement: "Nequi 2020-08"
+  statement_row: 4
+  bank_description: "COMPRA EN HUMBLEBUNDLE"
+  Expenses:Unknown                            3867.32 COP
+  Assets:Bank:Nequi                           -3867.32 COP
+
+2020-08-26 * "Dlocal" "Nequi statement transaction"
+  source_statement: "Nequi 2020-08"
+  statement_row: 5
+  bank_description: "COMPRA EN DLOCAL"
+  Expenses:Unknown                            1560.00 COP
+  Assets:Bank:Nequi                           -1560.00 COP
+
+2020-08-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2020-08"
+  statement_row: 6
+  bank_description: "RECARGA NEQUI PSE"
+  Assets:Bank:Nequi                           20000.00 COP
+  Income:Unclassified                         -20000.00 COP
+
+2020-08-27 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2020-08"
+  statement_row: 1
+  bank_description: "Cobro por no uso Tarjeta"
+  Expenses:Unknown                            2000.00 COP
+  Assets:Bank:Nequi                           -2000.00 COP
+
+2020-08-27 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2020-08"
+  statement_row: 2
+  bank_description: "Cobro por no uso Tarjeta"
+  Expenses:Unknown                            2000.00 COP
+  Assets:Bank:Nequi                           -2000.00 COP
+
+2020-09-12 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2020-09"
+  statement_row: 1
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           0.30 COP
+  Income:Interest                             -0.30 COP
+
+2020-10-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2020-10"
+  statement_row: 10
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           0.72 COP
+  Income:Interest                             -0.72 COP
+
+2020-10-14 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2020-10"
+  statement_row: 9
+  bank_description: "Cobro por no uso Tarjeta,"
+  Expenses:Unknown                            2000.00 COP
+  Assets:Bank:Nequi                           -2000.00 COP
+
+2020-10-19 * "Humblebundle" "Nequi statement transaction"
+  source_statement: "Nequi 2020-10"
+  statement_row: 6
+  bank_description: "COMPRA EN HUMBLEBUNDLE"
+  Expenses:Unknown                            3854.47 COP
+  Assets:Bank:Nequi                           -3854.47 COP
+
+2020-10-19 * "Dlocal" "Nequi statement transaction"
+  source_statement: "Nequi 2020-10"
+  statement_row: 7
+  bank_description: "COMPRA EN DLOCAL"
+  Expenses:Unknown                            7990.00 COP
+  Assets:Bank:Nequi                           -7990.00 COP
+
+2020-10-19 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2020-10"
+  statement_row: 8
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           12000.00 COP
+  Income:Unclassified                         -12000.00 COP
+
+2020-10-28 * "Humblebundle" "Nequi statement transaction"
+  source_statement: "Nequi 2020-10"
+  statement_row: 3
+  bank_description: "COMPRA EN HUMBLEBUNDLE"
+  Expenses:Unknown                            3812.82 COP
+  Assets:Bank:Nequi                           -3812.82 COP
+
+2020-10-28 * "Dlocal" "Nequi statement transaction"
+  source_statement: "Nequi 2020-10"
+  statement_row: 4
+  bank_description: "COMPRA EN DLOCAL"
+  Expenses:Unknown                            21411.00 COP
+  Assets:Bank:Nequi                           -21411.00 COP
+
+2020-10-28 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2020-10"
+  statement_row: 5
+  bank_description: "RECARGA NEQUI PSE"
+  Assets:Bank:Nequi                           50000.00 COP
+  Income:Unclassified                         -50000.00 COP
+
+2020-10-29 * "Dlocal" "Nequi statement transaction"
+  source_statement: "Nequi 2020-10"
+  statement_row: 1
+  bank_description: "COMPRA EN DLOCAL"
+  Expenses:Unknown                            49500.00 COP
+  Assets:Bank:Nequi                           -49500.00 COP
+
+2020-10-29 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2020-10"
+  statement_row: 2
+  bank_description: "RECARGA NEQUI PSE"
+  Assets:Bank:Nequi                           20000.00 COP
+  Income:Unclassified                         -20000.00 COP
+
+2020-11-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2020-11"
+  statement_row: 5
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           0.68 COP
+  Income:Interest                             -0.68 COP
+
+2020-11-15 * "Dlocal" "Nequi statement transaction"
+  source_statement: "Nequi 2020-11"
+  statement_row: 3
+  bank_description: "COMPRA EN DLOCAL"
+  Expenses:Unknown                            26733.00 COP
+  Assets:Bank:Nequi                           -26733.00 COP
+
+2020-11-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2020-11"
+  statement_row: 4
+  bank_description: "RECARGA NEQUI PSE"
+  Assets:Bank:Nequi                           30000.00 COP
+  Income:Unclassified                         -30000.00 COP
+
+2020-11-20 * "Luna Marysol Rodriguez" "Nequi statement transaction"
+  source_statement: "Nequi 2020-11"
+  statement_row: 2
+  bank_description: "De LUNA MARYSOL RODRIGUEZ"
+  Assets:Bank:Nequi                           8000.00 COP
+  Income:Unclassified                         -8000.00 COP
+
+2020-11-26 * "Dlocal" "Nequi statement transaction"
+  source_statement: "Nequi 2020-11"
+  statement_row: 1
+  bank_description: "COMPRA EN DLOCAL"
+  Expenses:Unknown                            11225.00 COP
+  Assets:Bank:Nequi                           -11225.00 COP
+
+2020-12-11 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2020-12"
+  statement_row: 1
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           0.41 COP
+  Income:Interest                             -0.41 COP

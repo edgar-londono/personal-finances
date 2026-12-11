@@ -52,6 +52,7 @@
 ; ============================================================
 2001-03-20 open Income:Salary
 2001-03-20 open Income:Interest
+2001-03-20 open Income:Unclassified
 
 ; --- Gifts ---
 2001-03-20 open Income:Gifts:RocíoVanegasMisas

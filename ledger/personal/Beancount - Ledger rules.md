@@ -51,6 +51,12 @@ Applies to every `.bean` file.
     the following line for long explanations or context.
   - Omit the `time` and `location` lines entirely if specific
     transaction details are unknown.
+  - For imported bank-statement transactions, record the source
+    statement period, source row, and original bank description.
+    Record a transaction reference only when the source provides one;
+    never infer or invent a reference number.
+  - Put a provided bank reference in `bank_reference` metadata under
+    the related bank posting.
   - Do not repeat account names or line amounts in the main
     narration if the data is already in the posting lines.
   - State every posting's amount explicitly, including the

@@ -30,5 +30,11 @@ include "prices.bean"
 ; [YEAR].bean — Transactions for a given year
 ; ============================================================
 
-; --- 202X ---
+; --- 2020-2026 ---
+include "2020.bean"
+include "2021.bean"
+include "2022.bean"
+include "2023.bean"
+include "2024.bean"
+include "2025.bean"
 include "2026.bean"

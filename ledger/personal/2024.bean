@@ -1,0 +1,3943 @@
+; ============================================================
+; 2024.bean - Transactions for 2024
+;
+; Nequi bank-statement activity, classified from statement
+; descriptions. Unknown items remain explicitly unclassified.
+; Statement metadata records the source period, row, and label.
+; ============================================================
+
+2024-01-01 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 36
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           48.54 COP
+  Income:Interest                             -48.54 COP
+
+2024-01-03 * "Banco" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 34
+  bank_description: "COMPRA PSE EN BANCO"
+  Expenses:Unknown                            27324.00 COP
+  Assets:Bank:Nequi                           -27324.00 COP
+
+2024-01-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 35
+  bank_description: "Recarga en corresponsales"
+  Assets:Bank:Nequi                           300000.00 COP
+  Assets:Cash:Wallet                          -300000.00 COP
+
+2024-01-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 32
+  bank_description: "Retiro en corresponsales 11801"
+  Expenses:Unknown                            100000.00 COP
+  Assets:Bank:Nequi                           -100000.00 COP
+
+2024-01-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 33
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           400000.00 COP
+  Income:Unclassified                         -400000.00 COP
+
+2024-01-05 * "Didi Food Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 30
+  bank_description: "COMPRA EN DIDI FOOD DL"
+  Expenses:Food:Delivery                      34400.00 COP
+  Assets:Bank:Nequi                           -34400.00 COP
+
+2024-01-05 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 31
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           30000.00 COP
+  Income:Unclassified                         -30000.00 COP
+
+2024-01-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 29
+  bank_description: "Recarga en corresponsales"
+  Assets:Bank:Nequi                           610000.00 COP
+  Assets:Cash:Wallet                          -610000.00 COP
+
+2024-01-09 * "Pyu Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 27
+  bank_description: "COMPRA EN PYU DIDI"
+  Expenses:Transport:Nonessential             6580.00 COP
+  Assets:Bank:Nequi                           -6580.00 COP
+
+2024-01-09 * "Pyu Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 28
+  bank_description: "COMPRA EN PYU DIDI"
+  Expenses:Transport:Nonessential             6650.00 COP
+  Assets:Bank:Nequi                           -6650.00 COP
+
+2024-01-10 * "Riot Games" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 25
+  bank_description: "COMPRA EN Riot Games"
+  Expenses:Unknown                            34900.00 COP
+  Assets:Bank:Nequi                           -34900.00 COP
+
+2024-01-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 26
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     16200.00 COP
+  Assets:Bank:Nequi                           -16200.00 COP
+
+2024-01-12 * "Didi Food Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 19
+  bank_description: "COMPRA EN DIDI FOOD DL"
+  Expenses:Food:Delivery                      36800.00 COP
+  Assets:Bank:Nequi                           -36800.00 COP
+
+2024-01-12 * "Didi Food Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 20
+  bank_description: "COMPRA EN DIDI FOOD DL"
+  Expenses:Food:Delivery                      45600.00 COP
+  Assets:Bank:Nequi                           -45600.00 COP
+
+2024-01-12 * "Pyu Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 21
+  bank_description: "COMPRA EN PYU DIDI"
+  Expenses:Transport:Nonessential             9000.00 COP
+  Assets:Bank:Nequi                           -9000.00 COP
+
+2024-01-12 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 22
+  bank_description: "Retiro en corresponsales 36755"
+  Expenses:Unknown                            1000000.00 COP
+  Assets:Bank:Nequi                           -1000000.00 COP
+
+2024-01-12 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 23
+  bank_description: "Recarga en corresponsales"
+  Assets:Bank:Nequi                           1000000.00 COP
+  Assets:Cash:Wallet                          -1000000.00 COP
+
+2024-01-12 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 24
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           34400.00 COP
+  Income:Unclassified                         -34400.00 COP
+
+2024-01-13 * "Juan Jose Martinez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 17
+  bank_description: "Para JUAN JOSE MARTINEZ"
+  Expenses:Unknown                            9900.00 COP
+  Assets:Bank:Nequi                           -9900.00 COP
+
+2024-01-13 * "Pyu Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 18
+  bank_description: "COMPRA EN PYU DIDI"
+  Expenses:Transport:Nonessential             8800.00 COP
+  Assets:Bank:Nequi                           -8800.00 COP
+
+2024-01-14 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 16
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     16900.00 COP
+  Assets:Bank:Nequi                           -16900.00 COP
+
+2024-01-15 * "Pyu Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 13
+  bank_description: "COMPRA EN PYU DIDI"
+  Expenses:Transport:Nonessential             7900.00 COP
+  Assets:Bank:Nequi                           -7900.00 COP
+
+2024-01-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 14
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            30000.00 COP
+  Assets:Bank:Nequi                           -30000.00 COP
+
+2024-01-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 15
+  bank_description: "Retiro en corresponsales 11801"
+  Expenses:Unknown                            600000.00 COP
+  Assets:Bank:Nequi                           -600000.00 COP
+
+2024-01-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 11
+  bank_description: "TIGO FACTURAS"
+  Expenses:Housing:Internet                   35910.00 COP
+  Assets:Bank:Nequi                           -35910.00 COP
+
+2024-01-16 * "Fideicomisos" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 12
+  bank_description: "COMPRA PSE EN FIDEICOMISOS"
+  Expenses:Unknown                            87320.00 COP
+  Assets:Bank:Nequi                           -87320.00 COP
+
+2024-01-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 10
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2024-01-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 9
+  bank_description: "Pago recibido de DIGICONEXION"
+  Assets:Bank:Nequi                           715000.00 COP
+  Income:Unclassified                         -715000.00 COP
+
+2024-01-20 * "Mercadopago" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 8
+  bank_description: "COMPRA EN MERCADOPAGO"
+  Expenses:Unknown                            89900.00 COP
+  Assets:Bank:Nequi                           -89900.00 COP
+
+2024-01-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 7
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -700000.00 COP
+  Assets:Cash:Wallet                          700000.00 COP
+
+2024-01-24 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 6
+  bank_description: "PAULA BETANCOURT"
+  Expenses:Unknown                            80000.00 COP
+  Assets:Bank:Nequi                           -80000.00 COP
+
+2024-01-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 5
+  bank_description: "DONDE CHECHO"
+  Expenses:Unknown                            52000.00 COP
+  Assets:Bank:Nequi                           -52000.00 COP
+
+2024-01-27 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 4
+  bank_description: "COMPRA DE: PAQUETE"
+  Expenses:Unknown                            8000.00 COP
+  Assets:Bank:Nequi                           -8000.00 COP
+
+2024-01-28 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 2
+  bank_description: "Gravamen al Movimiento"
+  Expenses:Taxes                              33.00 COP
+  Assets:Bank:Nequi                           -33.00 COP
+
+2024-01-28 * "Hesmer Alexis Sanchez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 3
+  bank_description: "Para HESMER ALEXIS SANCHEZ"
+  Expenses:Unknown                            23160.00 COP
+  Assets:Bank:Nequi                           -23160.00 COP
+
+2024-01-29 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-01"
+  statement_row: 1
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           30001.00 COP
+  Income:Unclassified                         -30001.00 COP
+
+2024-02-01 * "Juliana Lopez Holguin" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 34
+  bank_description: "Para JULIANA LOPEZ HOLGUIN"
+  Expenses:Unknown                            13000.00 COP
+  Assets:Bank:Nequi                           -13000.00 COP
+
+2024-02-01 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 35
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           400001.00 COP
+  Income:Unclassified                         -400001.00 COP
+
+2024-02-04 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 33
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            34000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -34000.00 COP
+
+2024-02-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 30
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     4500.00 COP
+  Assets:Bank:Nequi                           -4500.00 COP
+
+2024-02-05 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 31
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            8000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -8000.00 COP
+
+2024-02-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 32
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     7956.00 COP
+  Assets:Bank:Nequi                           -7956.00 COP
+
+2024-02-06 * "Banco" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 29
+  bank_description: "COMPRA PSE EN BANCO"
+  Expenses:Unknown                            27483.00 COP
+  Assets:Bank:Nequi                           -27483.00 COP
+
+2024-02-07 * "Pyu Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 28
+  bank_description: "COMPRA EN PYU DIDI"
+  Expenses:Transport:Nonessential             2500.00 COP
+  Assets:Bank:Nequi                           -2500.00 COP
+
+2024-02-09 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 26
+  bank_description: "RECARGA EN PTM"
+  Assets:Bank:Nequi                           150000.00 COP
+  Income:Unclassified                         -150000.00 COP
+
+2024-02-09 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 27
+  bank_description: "RECARGA EN PTM"
+  Assets:Bank:Nequi                           500000.00 COP
+  Income:Unclassified                         -500000.00 COP
+
+2024-02-11 * "Felipe Arbelaez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 24
+  bank_description: "De FELIPE ARBELAEZ"
+  Assets:Bank:Nequi                           8000.00 COP
+  Income:Unclassified                         -8000.00 COP
+
+2024-02-11 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 25
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           50.57 COP
+  Income:Interest                             -50.57 COP
+
+2024-02-12 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 22
+  bank_description: "TIGO FACTURAS"
+  Expenses:Housing:Internet                   36099.00 COP
+  Assets:Bank:Nequi                           -36099.00 COP
+
+2024-02-12 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 23
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -650000.00 COP
+  Assets:Cash:Wallet                          650000.00 COP
+
+2024-02-13 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 21
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            11000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -11000.00 COP
+
+2024-02-14 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 19
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            30000.00 COP
+  Assets:Bank:Nequi                           -30000.00 COP
+
+2024-02-14 * "Pyu Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 20
+  bank_description: "COMPRA EN PYU DIDI"
+  Expenses:Transport:Nonessential             7700.00 COP
+  Assets:Bank:Nequi                           -7700.00 COP
+
+2024-02-15 * "Aliexpress" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 16
+  bank_description: "COMPRA EN aliexpress"
+  Expenses:Unknown                            17064.27 COP
+  Assets:Bank:Nequi                           -17064.27 COP
+
+2024-02-15 * "Mercadopago" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 17
+  bank_description: "COMPRA EN MERCADOPAGO"
+  Expenses:Unknown                            80210.00 COP
+  Assets:Bank:Nequi                           -80210.00 COP
+
+2024-02-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 18
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -50000.00 COP
+  Assets:Cash:Wallet                          50000.00 COP
+
+2024-02-17 * "Sergio Andres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 15
+  bank_description: "PAGO EN SERGIO ANDRES"
+  Expenses:Unknown                            60000.00 COP
+  Assets:Bank:Nequi                           -60000.00 COP
+
+2024-02-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 13
+  bank_description: "Pago recibido de DIGICONEXION"
+  Assets:Bank:Nequi                           715000.00 COP
+  Income:Unclassified                         -715000.00 COP
+
+2024-02-19 * "Mercadopago" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 14
+  bank_description: "COMPRA EN MERCADOPAGO"
+  Expenses:Unknown                            43790.00 COP
+  Assets:Bank:Nequi                           -43790.00 COP
+
+2024-02-20 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 12
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -610000.00 COP
+  Assets:Cash:Wallet                          610000.00 COP
+
+2024-02-22 * "Pyu Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 9
+  bank_description: "COMPRA EN PYU DIDI"
+  Expenses:Transport:Nonessential             5500.00 COP
+  Assets:Bank:Nequi                           -5500.00 COP
+
+2024-02-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 10
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     8742.00 COP
+  Assets:Bank:Nequi                           -8742.00 COP
+
+2024-02-22 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 11
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            11000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -11000.00 COP
+
+2024-02-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 8
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     7500.00 COP
+  Assets:Bank:Nequi                           -7500.00 COP
+
+2024-02-24 * "Ksk Pagseguro" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 7
+  bank_description: "COMPRA EN KSK PAGSEGURO"
+  Expenses:Unknown                            39961.00 COP
+  Assets:Bank:Nequi                           -39961.00 COP
+
+2024-02-26 * "Pyu Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 4
+  bank_description: "COMPRA EN PYU DIDI"
+  Expenses:Transport:Nonessential             17800.00 COP
+  Assets:Bank:Nequi                           -17800.00 COP
+
+2024-02-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 5
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     4500.00 COP
+  Assets:Bank:Nequi                           -4500.00 COP
+
+2024-02-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 6
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            10000.00 COP
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2024-02-27 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 3
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            10000.00 COP
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2024-02-28 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 2
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            27100.00 COP
+  Assets:Bank:Nequi                           -27100.00 COP
+
+2024-02-29 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-02"
+  statement_row: 1
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            10000.00 COP
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2024-03-01 * "Piloncito" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 37
+  bank_description: "PAGO EN PILONCITO"
+  Expenses:Unknown                            54500.00 COP
+  Assets:Bank:Nequi                           -54500.00 COP
+
+2024-03-01 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 38
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           17000.00 COP
+  Income:Unclassified                         -17000.00 COP
+
+2024-03-01 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 39
+  bank_description: "Recarga en corresponsales"
+  Assets:Bank:Nequi                           50000.00 COP
+  Assets:Cash:Wallet                          -50000.00 COP
+
+2024-03-05 * "Pyu Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 34
+  bank_description: "COMPRA EN PYU DIDI"
+  Expenses:Transport:Nonessential             7500.00 COP
+  Assets:Bank:Nequi                           -7500.00 COP
+
+2024-03-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 35
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           400000.00 COP
+  Income:Unclassified                         -400000.00 COP
+
+2024-03-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 36
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -20000.00 COP
+  Assets:Cash:Wallet                          20000.00 COP
+
+2024-03-08 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 29
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            25600.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -25600.00 COP
+
+2024-03-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 30
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     6400.00 COP
+  Assets:Bank:Nequi                           -6400.00 COP
+
+2024-03-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 31
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     3900.00 COP
+  Assets:Bank:Nequi                           -3900.00 COP
+
+2024-03-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 32
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     4500.00 COP
+  Assets:Bank:Nequi                           -4500.00 COP
+
+2024-03-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 33
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            10000.00 COP
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2024-03-09 * "Sergio Andres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 27
+  bank_description: "PAGO EN SERGIO ANDRES"
+  Expenses:Unknown                            52000.00 COP
+  Assets:Bank:Nequi                           -52000.00 COP
+
+2024-03-09 * "Pedro Pablo Londono" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 28
+  bank_description: "De PEDRO PABLO LONDONO"
+  Assets:Bank:Nequi                           30000.00 COP
+  Income:Unclassified                         -30000.00 COP
+
+2024-03-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 24
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     12000.00 COP
+  Assets:Bank:Nequi                           -12000.00 COP
+
+2024-03-10 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 25
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           6000.00 COP
+  Income:Unclassified                         -6000.00 COP
+
+2024-03-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 26
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     6154.00 COP
+  Assets:Bank:Nequi                           -6154.00 COP
+
+2024-03-12 * "Pedro Pablo Londono" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 23
+  bank_description: "De PEDRO PABLO LONDONO"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2024-03-14 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 22
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            30000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -30000.00 COP
+
+2024-03-16 * "Pyu Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 19
+  bank_description: "COMPRA EN PYU DIDI"
+  Expenses:Transport:Nonessential             5500.00 COP
+  Assets:Bank:Nequi                           -5500.00 COP
+
+2024-03-16 * "Ksk Pagseguro" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 20
+  bank_description: "COMPRA EN KSK PAGSEGURO"
+  Expenses:Unknown                            17500.00 COP
+  Assets:Bank:Nequi                           -17500.00 COP
+
+2024-03-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 21
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     8900.00 COP
+  Assets:Bank:Nequi                           -8900.00 COP
+
+2024-03-17 * "Yonatan" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 18
+  bank_description: "PAGO EN YONATAN"
+  Expenses:Unknown                            24000.00 COP
+  Assets:Bank:Nequi                           -24000.00 COP
+
+2024-03-18 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 17
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            40000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -40000.00 COP
+
+2024-03-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 14
+  bank_description: "INES PSICOTERAPEUTA"
+  Expenses:Unknown                            55000.00 COP
+  Assets:Bank:Nequi                           -55000.00 COP
+
+2024-03-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 15
+  bank_description: "Pago recibido de DIGICONEXION"
+  Assets:Bank:Nequi                           750750.00 COP
+  Income:Unclassified                         -750750.00 COP
+
+2024-03-19 * "Amazon Com" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 16
+  bank_description: "COMPRA EN AMAZON COM"
+  Expenses:Unknown                            178880.00 COP
+  Assets:Bank:Nequi                           -178880.00 COP
+
+2024-03-20 * "Ligia Nidya Osorio" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 7
+  bank_description: "PAGO EN LIGIA NIDYA OSORIO"
+  Expenses:Unknown                            10000.00 COP
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2024-03-20 * "Alberto Lechona" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 8
+  bank_description: "PAGO EN ALBERTO LECHONA"
+  Expenses:Unknown                            158400.00 COP
+  Assets:Bank:Nequi                           -158400.00 COP
+
+2024-03-20 * "Brayan" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 9
+  bank_description: "PAGO EN BRAYAN"
+  Expenses:Unknown                            15000.00 COP
+  Assets:Bank:Nequi                           -15000.00 COP
+
+2024-03-20 * "Pyu Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 10
+  bank_description: "COMPRA EN PYU DIDI"
+  Expenses:Transport:Nonessential             7600.00 COP
+  Assets:Bank:Nequi                           -7600.00 COP
+
+2024-03-20 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 11
+  bank_description: "DORA VANEGAS MISAS"
+  Expenses:Unknown                            55000.00 COP
+  Assets:Bank:Nequi                           -55000.00 COP
+
+2024-03-20 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 12
+  bank_description: "DORA VANEGAS MISAS"
+  Expenses:Unknown                            360000.00 COP
+  Assets:Bank:Nequi                           -360000.00 COP
+
+2024-03-20 * "Pedro Pablo Londono" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 13
+  bank_description: "De PEDRO PABLO LONDONO"
+  Assets:Bank:Nequi                           50000.00 COP
+  Income:Unclassified                         -50000.00 COP
+
+2024-03-21 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 5
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            12000.00 COP
+  Assets:Bank:Nequi                           -12000.00 COP
+
+2024-03-21 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 6
+  bank_description: "COMPRA PSE EN"
+  Expenses:Unknown                            172000.00 COP
+  Assets:Bank:Nequi                           -172000.00 COP
+
+2024-03-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 4
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           31.68 COP
+  Income:Interest                             -31.68 COP
+
+2024-03-28 * "Aliexpress" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 1
+  bank_description: "COMPRA EN aliexpress"
+  Expenses:Unknown                            31264.76 COP
+  Assets:Bank:Nequi                           -31264.76 COP
+
+2024-03-28 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 2
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           283000.00 COP
+  Income:Unclassified                         -283000.00 COP
+
+2024-03-28 * "Ksk Pagseguro" "Nequi statement transaction"
+  source_statement: "Nequi 2024-03"
+  statement_row: 3
+  bank_description: "COMPRA EN KSK PAGSEGURO"
+  Expenses:Unknown                            32196.00 COP
+  Assets:Bank:Nequi                           -32196.00 COP
+
+2024-04-01 * "Sergio Andres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 62
+  bank_description: "PAGO EN SERGIO ANDRES"
+  Expenses:Unknown                            62000.00 COP
+  Assets:Bank:Nequi                           -62000.00 COP
+
+2024-04-02 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 61
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            2000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -2000.00 COP
+
+2024-04-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 58
+  bank_description: "SMART"
+  Expenses:Unknown                            166900.00 COP
+  Assets:Bank:Nequi                           -166900.00 COP
+
+2024-04-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 59
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           170000.00 COP
+  Income:Unclassified                         -170000.00 COP
+
+2024-04-03 * "Didi Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 60
+  bank_description: "COMPRA EN DIDI DL"
+  Expenses:Transport:Nonessential             7500.00 COP
+  Assets:Bank:Nequi                           -7500.00 COP
+
+2024-04-04 * "Ksk Pagseguro" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 53
+  bank_description: "COMPRA EN KSK PAGSEGURO"
+  Expenses:Unknown                            38170.00 COP
+  Assets:Bank:Nequi                           -38170.00 COP
+
+2024-04-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 54
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           200001.00 COP
+  Income:Unclassified                         -200001.00 COP
+
+2024-04-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 55
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            4000.00 COP
+  Assets:Bank:Nequi                           -4000.00 COP
+
+2024-04-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 56
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            16000.00 COP
+  Assets:Bank:Nequi                           -16000.00 COP
+
+2024-04-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 57
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2024-04-05 * "Didi Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 52
+  bank_description: "COMPRA EN DIDI DL"
+  Expenses:Transport:Nonessential             4400.00 COP
+  Assets:Bank:Nequi                           -4400.00 COP
+
+2024-04-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 51
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           23.19 COP
+  Income:Interest                             -23.19 COP
+
+2024-04-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 48
+  bank_description: "LUISA ELJACH BANCOLOMBIA"
+  Expenses:Unknown                            40952.00 COP
+  Assets:Bank:Nequi                           -40952.00 COP
+
+2024-04-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 49
+  bank_description: "LUISA ELJACH BANCOLOMBIA"
+  Expenses:Unknown                            1.00 COP
+  Assets:Bank:Nequi                           -1.00 COP
+
+2024-04-07 * "Omar Leon Ramirez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 50
+  bank_description: "Para OMAR LEON RAMIREZ"
+  Expenses:Unknown                            14500.00 COP
+  Assets:Bank:Nequi                           -14500.00 COP
+
+2024-04-08 * "Didi Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 47
+  bank_description: "COMPRA EN DIDI DL"
+  Expenses:Transport:Nonessential             4400.00 COP
+  Assets:Bank:Nequi                           -4400.00 COP
+
+2024-04-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 46
+  bank_description: "TIGO FACTURAS"
+  Expenses:Housing:Internet                   36052.00 COP
+  Assets:Bank:Nequi                           -36052.00 COP
+
+2024-04-11 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 40
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     7250.00 COP
+  Assets:Bank:Nequi                           -7250.00 COP
+
+2024-04-11 * "Didi Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 41
+  bank_description: "COMPRA EN DIDI DL"
+  Expenses:Transport:Nonessential             7500.00 COP
+  Assets:Bank:Nequi                           -7500.00 COP
+
+2024-04-11 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 42
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           11000.00 COP
+  Income:Unclassified                         -11000.00 COP
+
+2024-04-11 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 43
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            11000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -11000.00 COP
+
+2024-04-11 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 44
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           11000.00 COP
+  Income:Unclassified                         -11000.00 COP
+
+2024-04-11 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 45
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            11000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -11000.00 COP
+
+2024-04-12 * "Libia De Jesus Arango" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 39
+  bank_description: "Para LIBIA DE JESUS ARANGO"
+  Expenses:Unknown                            17000.00 COP
+  Assets:Bank:Nequi                           -17000.00 COP
+
+2024-04-13 * "Supermercado Y" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 36
+  bank_description: "PAGO EN SUPERMERCADO Y"
+  Expenses:Food:Essential                     45300.00 COP
+  Assets:Bank:Nequi                           -45300.00 COP
+
+2024-04-13 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 37
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     45300.00 COP
+  Assets:Bank:Nequi                           -45300.00 COP
+
+2024-04-13 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 38
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           300000.00 COP
+  Income:Unclassified                         -300000.00 COP
+
+2024-04-15 * "Norberto De Jesus" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 34
+  bank_description: "PAGO EN NORBERTO DE JESUS"
+  Expenses:Unknown                            25000.00 COP
+  Assets:Bank:Nequi                           -25000.00 COP
+
+2024-04-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 35
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     7394.00 COP
+  Assets:Bank:Nequi                           -7394.00 COP
+
+2024-04-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 32
+  bank_description: "Retiro en corresponsales 69415"
+  Expenses:Unknown                            50000.00 COP
+  Assets:Bank:Nequi                           -50000.00 COP
+
+2024-04-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 33
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           50000.00 COP
+  Income:Unclassified                         -50000.00 COP
+
+2024-04-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 28
+  bank_description: "INES"
+  Expenses:Unknown                            55000.00 COP
+  Assets:Bank:Nequi                           -55000.00 COP
+
+2024-04-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 29
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            15000.00 COP
+  Assets:Bank:Nequi                           -15000.00 COP
+
+2024-04-17 * "El Mundo" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 30
+  bank_description: "PAGO EN EL MUNDO"
+  Expenses:Unknown                            160000.00 COP
+  Assets:Bank:Nequi                           -160000.00 COP
+
+2024-04-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 31
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            15000.00 COP
+  Assets:Bank:Nequi                           -15000.00 COP
+
+2024-04-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 25
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           200001.00 COP
+  Income:Unclassified                         -200001.00 COP
+
+2024-04-18 * "Romer Smith" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 26
+  bank_description: "PAGO EN ROMER SMITH"
+  Expenses:Unknown                            2000.00 COP
+  Assets:Bank:Nequi                           -2000.00 COP
+
+2024-04-18 * "Romer Smith" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 27
+  bank_description: "PAGO EN ROMER SMITH"
+  Expenses:Unknown                            17000.00 COP
+  Assets:Bank:Nequi                           -17000.00 COP
+
+2024-04-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 22
+  bank_description: "TIGO FACTURAS"
+  Expenses:Housing:Internet                   35910.00 COP
+  Assets:Bank:Nequi                           -35910.00 COP
+
+2024-04-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 23
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -500000.00 COP
+  Assets:Cash:Wallet                          500000.00 COP
+
+2024-04-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 24
+  bank_description: "Pago recibido de DIGICONEXION"
+  Assets:Bank:Nequi                           750750.00 COP
+  Income:Unclassified                         -750750.00 COP
+
+2024-04-21 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 20
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           35001.00 COP
+  Income:Unclassified                         -35001.00 COP
+
+2024-04-21 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 21
+  bank_description: "PIZZA"
+  Expenses:Unknown                            39000.00 COP
+  Assets:Bank:Nequi                           -39000.00 COP
+
+2024-04-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 19
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2024-04-24 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 15
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           20001.00 COP
+  Income:Unclassified                         -20001.00 COP
+
+2024-04-24 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 16
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            12000.00 COP
+  Assets:Bank:Nequi                           -12000.00 COP
+
+2024-04-24 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 17
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             7300.00 COP
+  Assets:Bank:Nequi                           -7300.00 COP
+
+2024-04-24 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 18
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -50000.00 COP
+  Assets:Cash:Wallet                          50000.00 COP
+
+2024-04-25 * "Optica Alta Vista" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 12
+  bank_description: "PAGO EN OPTICA ALTA VISTA"
+  Expenses:Unknown                            950000.00 COP
+  Assets:Bank:Nequi                           -950000.00 COP
+
+2024-04-25 * "Www Aliexpress Com" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 13
+  bank_description: "COMPRA EN www aliexpress com"
+  Expenses:Unknown                            26929.73 COP
+  Assets:Bank:Nequi                           -26929.73 COP
+
+2024-04-25 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 14
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           800000.00 COP
+  Income:Unclassified                         -800000.00 COP
+
+2024-04-26 * "Carlos Mario" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 9
+  bank_description: "PAGO EN CARLOS MARIO"
+  Expenses:Unknown                            11100.00 COP
+  Assets:Bank:Nequi                           -11100.00 COP
+
+2024-04-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 10
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     7182.00 COP
+  Assets:Bank:Nequi                           -7182.00 COP
+
+2024-04-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 11
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            12000.00 COP
+  Assets:Bank:Nequi                           -12000.00 COP
+
+2024-04-27 * "Felipe Arbelaez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 8
+  bank_description: "Para FELIPE ARBELAEZ"
+  Expenses:Unknown                            50000.00 COP
+    beneficiary: "Felipe Arbeláez Rodríguez"
+  Assets:Bank:Nequi                           -50000.00 COP
+
+2024-04-28 * "Cristian Leandro" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 6
+  bank_description: "Para CRISTIAN LEANDRO"
+  Expenses:Unknown                            10500.00 COP
+    beneficiary: "Cristian"
+  Assets:Bank:Nequi                           -10500.00 COP
+
+2024-04-28 * "Faber" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 7
+  bank_description: "PAGO EN FABER"
+  Expenses:Unknown                            17500.00 COP
+  Assets:Bank:Nequi                           -17500.00 COP
+
+2024-04-29 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 5
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            3000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2024-04-30 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 1
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           200001.00 COP
+  Income:Unclassified                         -200001.00 COP
+
+2024-04-30 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 2
+  bank_description: "INES"
+  Expenses:Unknown                            55000.00 COP
+  Assets:Bank:Nequi                           -55000.00 COP
+
+2024-04-30 * "Didi Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 3
+  bank_description: "COMPRA EN DIDI DL"
+  Expenses:Transport:Nonessential             6080.00 COP
+  Assets:Bank:Nequi                           -6080.00 COP
+
+2024-04-30 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-04"
+  statement_row: 4
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     4017.00 COP
+  Assets:Bank:Nequi                           -4017.00 COP
+
+2024-05-01 * "Sergio Andres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 48
+  bank_description: "PAGO EN SERGIO ANDRES"
+  Expenses:Unknown                            28000.00 COP
+  Assets:Bank:Nequi                           -28000.00 COP
+
+2024-05-01 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 49
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           30000.00 COP
+  Income:Unclassified                         -30000.00 COP
+
+2024-05-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 46
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -50000.00 COP
+  Assets:Cash:Wallet                          50000.00 COP
+
+2024-05-02 * "Valentino Daniel" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 47
+  bank_description: "PAGO EN VALENTINO DANIEL"
+  Expenses:Unknown                            1500.00 COP
+  Assets:Bank:Nequi                           -1500.00 COP
+
+2024-05-03 * "Carlos Mario Vivas" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 44
+  bank_description: "Para CARLOS MARIO VIVAS"
+  Expenses:Unknown                            17300.00 COP
+  Assets:Bank:Nequi                           -17300.00 COP
+
+2024-05-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 45
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            12000.00 COP
+  Assets:Bank:Nequi                           -12000.00 COP
+
+2024-05-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 42
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -70000.00 COP
+  Assets:Cash:Wallet                          70000.00 COP
+
+2024-05-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 43
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           35.45 COP
+  Income:Interest                             -35.45 COP
+
+2024-05-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 40
+  bank_description: "INES"
+  Expenses:Unknown                            55000.00 COP
+  Assets:Bank:Nequi                           -55000.00 COP
+
+2024-05-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 41
+  bank_description: "Recarga en corresponsales"
+  Assets:Bank:Nequi                           420000.00 COP
+  Assets:Cash:Wallet                          -420000.00 COP
+
+2024-05-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 39
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2024-05-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 36
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            12000.00 COP
+  Assets:Bank:Nequi                           -12000.00 COP
+
+2024-05-08 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 37
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            38000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -38000.00 COP
+
+2024-05-08 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 38
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             9000.00 COP
+  Assets:Bank:Nequi                           -9000.00 COP
+
+2024-05-11 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 35
+  bank_description: "TIGO FACTURAS"
+  Expenses:Housing:Internet                   36047.00 COP
+  Assets:Bank:Nequi                           -36047.00 COP
+
+2024-05-12 * "Ksk Pagseguro" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 32
+  bank_description: "COMPRA EN KSK PAGSEGURO"
+  Expenses:Unknown                            5999.00 COP
+  Assets:Bank:Nequi                           -5999.00 COP
+
+2024-05-12 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 33
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             24100.00 COP
+  Assets:Bank:Nequi                           -24100.00 COP
+
+2024-05-12 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 34
+  bank_description: "TAXI"
+  Expenses:Unknown                            10500.00 COP
+  Assets:Bank:Nequi                           -10500.00 COP
+
+2024-05-13 * "Mateo Montoya Macias" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 28
+  bank_description: "Para MATEO MONTOYA MACIAS"
+  Expenses:Unknown                            18000.00 COP
+  Assets:Bank:Nequi                           -18000.00 COP
+
+2024-05-13 * "Fideicomisos" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 29
+  bank_description: "COMPRA PSE EN FIDEICOMISOS"
+  Expenses:Unknown                            64280.00 COP
+  Assets:Bank:Nequi                           -64280.00 COP
+
+2024-05-13 * "Banco" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 30
+  bank_description: "COMPRA PSE EN BANCO"
+  Expenses:Unknown                            28593.00 COP
+  Assets:Bank:Nequi                           -28593.00 COP
+
+2024-05-13 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 31
+  bank_description: "TIGO FACTURAS"
+  Expenses:Housing:Internet                   38610.00 COP
+  Assets:Bank:Nequi                           -38610.00 COP
+
+2024-05-14 * "Didi Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 26
+  bank_description: "COMPRA EN DIDI DL"
+  Expenses:Transport:Nonessential             9700.00 COP
+  Assets:Bank:Nequi                           -9700.00 COP
+
+2024-05-14 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 27
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            7700.00 COP
+  Assets:Bank:Nequi                           -7700.00 COP
+
+2024-05-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 25
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            12000.00 COP
+  Assets:Bank:Nequi                           -12000.00 COP
+
+2024-05-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 24
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           400001.00 COP
+  Income:Unclassified                         -400001.00 COP
+
+2024-05-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 23
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     2613.00 COP
+  Assets:Bank:Nequi                           -2613.00 COP
+
+2024-05-18 * "Felipe Arbelaez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 21
+  bank_description: "Para FELIPE ARBELAEZ"
+  Expenses:Unknown                            13100.00 COP
+    beneficiary: "Felipe Arbeláez Rodríguez"
+  Assets:Bank:Nequi                           -13100.00 COP
+
+2024-05-18 * "John Andres Cardona" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 22
+  bank_description: "Para JOHN ANDRES CARDONA"
+  Expenses:Unknown                            25700.00 COP
+  Assets:Bank:Nequi                           -25700.00 COP
+
+2024-05-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 20
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -50000.00 COP
+  Assets:Cash:Wallet                          50000.00 COP
+
+2024-05-20 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 18
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            14000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -14000.00 COP
+
+2024-05-20 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 19
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     10992.00 COP
+  Assets:Bank:Nequi                           -10992.00 COP
+
+2024-05-21 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 12
+  bank_description: "PILONCITOS"
+  Expenses:Unknown                            16000.00 COP
+  Assets:Bank:Nequi                           -16000.00 COP
+
+2024-05-21 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 13
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           18000.00 COP
+  Income:Unclassified                         -18000.00 COP
+
+2024-05-21 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 14
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -50000.00 COP
+  Assets:Cash:Wallet                          50000.00 COP
+
+2024-05-21 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 15
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            20000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2024-05-21 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 16
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           20000.00 COP
+  Income:Unclassified                         -20000.00 COP
+
+2024-05-21 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 17
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            20000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2024-05-22 * "Pedro Pablo Londono" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 9
+  bank_description: "De PEDRO PABLO LONDONO"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2024-05-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 10
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     14280.00 COP
+  Assets:Bank:Nequi                           -14280.00 COP
+
+2024-05-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 11
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            12000.00 COP
+  Assets:Bank:Nequi                           -12000.00 COP
+
+2024-05-24 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 8
+  bank_description: "INES"
+  Expenses:Unknown                            55000.00 COP
+  Assets:Bank:Nequi                           -55000.00 COP
+
+2024-05-25 * "Oscar Dario Mesa" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 7
+  bank_description: "Para OSCAR DARIO MESA"
+  Expenses:Unknown                            17400.00 COP
+  Assets:Bank:Nequi                           -17400.00 COP
+
+2024-05-27 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 6
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             7900.00 COP
+  Assets:Bank:Nequi                           -7900.00 COP
+
+2024-05-28 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 5
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2024-05-29 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 1
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           60000.00 COP
+  Income:Unclassified                         -60000.00 COP
+
+2024-05-29 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 2
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      16177.00 COP
+  Assets:Bank:Nequi                           -16177.00 COP
+
+2024-05-29 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 3
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           800000.00 COP
+  Income:Unclassified                         -800000.00 COP
+
+2024-05-29 * "Google  Play" "Nequi statement transaction"
+  source_statement: "Nequi 2024-05"
+  statement_row: 4
+  bank_description: "COMPRA EN GOOGLE  PLAY"
+  Expenses:Unknown                            7500.00 COP
+  Assets:Bank:Nequi                           -7500.00 COP
+
+2024-06-03 * "Fideicomisos" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 25
+  bank_description: "COMPRA PSE EN FIDEICOMISOS"
+  Expenses:Unknown                            81240.00 COP
+  Assets:Bank:Nequi                           -81240.00 COP
+
+2024-06-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 26
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           56.59 COP
+  Income:Interest                             -56.59 COP
+
+2024-06-03 * "Felipe Arbelaez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 27
+  bank_description: "Para FELIPE ARBELAEZ"
+  Expenses:Unknown                            150000.00 COP
+    beneficiary: "Felipe Arbeláez Rodríguez"
+  Assets:Bank:Nequi                           -150000.00 COP
+
+2024-06-04 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 23
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            8000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -8000.00 COP
+
+2024-06-04 * "Didi Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 24
+  bank_description: "COMPRA EN DIDI DL"
+  Expenses:Transport:Nonessential             22100.00 COP
+  Assets:Bank:Nequi                           -22100.00 COP
+
+2024-06-05 * "Supertiendas Y" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 22
+  bank_description: "COMPRA EN SUPERTIENDAS Y"
+  Expenses:Unknown                            118315.00 COP
+  Assets:Bank:Nequi                           -118315.00 COP
+
+2024-06-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 21
+  bank_description: "Recarga en corresponsales"
+  Assets:Bank:Nequi                           618000.00 COP
+  Assets:Cash:Wallet                          -618000.00 COP
+
+2024-06-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 20
+  bank_description: "LUNA"
+  Expenses:Unknown                            180000.00 COP
+  Assets:Bank:Nequi                           -180000.00 COP
+
+2024-06-09 * "Jaime Hernandez Yepez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 19
+  bank_description: "Para JAIME HERNANDEZ YEPEZ"
+  Expenses:Unknown                            34000.00 COP
+  Assets:Bank:Nequi                           -34000.00 COP
+
+2024-06-13 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 17
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            110000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -110000.00 COP
+
+2024-06-13 * "Banco" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 18
+  bank_description: "COMPRA PSE EN BANCO"
+  Expenses:Unknown                            31545.00 COP
+  Assets:Bank:Nequi                           -31545.00 COP
+
+2024-06-14 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 14
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           400001.00 COP
+  Income:Unclassified                         -400001.00 COP
+
+2024-06-14 * "Kely Natalia" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 15
+  bank_description: "PAGO EN KELY NATALIA"
+  Expenses:Unknown                            33000.00 COP
+  Assets:Bank:Nequi                           -33000.00 COP
+
+2024-06-14 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 16
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -250000.00 COP
+  Assets:Cash:Wallet                          250000.00 COP
+
+2024-06-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 13
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -400000.00 COP
+  Assets:Cash:Wallet                          400000.00 COP
+
+2024-06-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 11
+  bank_description: "TIGO FACTURAS"
+  Expenses:Housing:Internet                   38610.00 COP
+  Assets:Bank:Nequi                           -38610.00 COP
+
+2024-06-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 12
+  bank_description: "Pago recibido de DIGICONEXION"
+  Assets:Bank:Nequi                           540750.00 COP
+  Income:Unclassified                         -540750.00 COP
+
+2024-06-21 * "Municipio De" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 9
+  bank_description: "COMPRA PSE EN Municipio de"
+  Expenses:Unknown                            116625.00 COP
+  Assets:Bank:Nequi                           -116625.00 COP
+
+2024-06-21 * "Distrito" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 10
+  bank_description: "COMPRA PSE EN DISTRITO"
+  Expenses:Unknown                            319299.00 COP
+  Assets:Bank:Nequi                           -319299.00 COP
+
+2024-06-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 8
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -100000.00 COP
+  Assets:Cash:Wallet                          100000.00 COP
+
+2024-06-24 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 7
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            19900.00 COP
+  Assets:Bank:Nequi                           -19900.00 COP
+
+2024-06-25 * "Johnnatan Jose" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 4
+  bank_description: "PAGO EN JOHNNATAN JOSE"
+  Expenses:Unknown                            14610.00 COP
+  Assets:Bank:Nequi                           -14610.00 COP
+
+2024-06-25 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 5
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     4200.00 COP
+  Assets:Bank:Nequi                           -4200.00 COP
+
+2024-06-25 * "Ksk Pagseguro" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 6
+  bank_description: "COMPRA EN KSK PAGSEGURO"
+  Expenses:Unknown                            44900.00 COP
+  Assets:Bank:Nequi                           -44900.00 COP
+
+2024-06-27 * "Yurany Andrea" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 3
+  bank_description: "PAGO EN YURANY ANDREA"
+  Expenses:Unknown                            31000.00 COP
+  Assets:Bank:Nequi                           -31000.00 COP
+
+2024-06-28 * "Juan Jose Martinez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 1
+  bank_description: "Para JUAN JOSE MARTINEZ"
+  Expenses:Unknown                            6500.00 COP
+  Assets:Bank:Nequi                           -6500.00 COP
+
+2024-06-28 * "Johnny Esneyder" "Nequi statement transaction"
+  source_statement: "Nequi 2024-06"
+  statement_row: 2
+  bank_description: "Para JOHNNY ESNEYDER"
+  Expenses:Unknown                            25000.00 COP
+  Assets:Bank:Nequi                           -25000.00 COP
+
+2024-07-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 30
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           88.84 COP
+  Income:Interest                             -88.84 COP
+
+2024-07-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 26
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           50000.00 COP
+  Income:Unclassified                         -50000.00 COP
+
+2024-07-04 * "Felipe Arbelaez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 27
+  bank_description: "Para FELIPE ARBELAEZ"
+  Expenses:Unknown                            150000.00 COP
+    beneficiary: "Felipe Arbeláez Rodríguez"
+  Assets:Bank:Nequi                           -150000.00 COP
+
+2024-07-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 28
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           30001.00 COP
+  Income:Unclassified                         -30001.00 COP
+
+2024-07-04 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 29
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             6200.00 COP
+  Assets:Bank:Nequi                           -6200.00 COP
+
+2024-07-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 24
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -70000.00 COP
+  Assets:Cash:Wallet                          70000.00 COP
+
+2024-07-05 * "Yurany Andrea" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 25
+  bank_description: "PAGO EN YURANY ANDREA"
+  Expenses:Unknown                            31000.00 COP
+  Assets:Bank:Nequi                           -31000.00 COP
+
+2024-07-06 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 19
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            16200.00 COP
+  Assets:Bank:Nequi                           -16200.00 COP
+
+2024-07-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 20
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     11540.00 COP
+  Assets:Bank:Nequi                           -11540.00 COP
+
+2024-07-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 21
+  bank_description: "Recarga en corresponsales"
+  Assets:Bank:Nequi                           401000.00 COP
+  Assets:Cash:Wallet                          -401000.00 COP
+
+2024-07-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 22
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     8000.00 COP
+  Assets:Bank:Nequi                           -8000.00 COP
+
+2024-07-06 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 23
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            50000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -50000.00 COP
+
+2024-07-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 17
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           800000.00 COP
+  Income:Unclassified                         -800000.00 COP
+
+2024-07-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 18
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           70001.00 COP
+  Income:Unclassified                         -70001.00 COP
+
+2024-07-13 * "Andres Leal" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 15
+  bank_description: "Para ANDRES LEAL"
+  Expenses:Unknown                            57000.00 COP
+  Assets:Bank:Nequi                           -57000.00 COP
+
+2024-07-13 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 16
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     23636.00 COP
+  Assets:Bank:Nequi                           -23636.00 COP
+
+2024-07-14 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 14
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2024-07-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 11
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           200001.00 COP
+  Income:Unclassified                         -200001.00 COP
+
+2024-07-15 * "Kely Natalia" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 12
+  bank_description: "PAGO EN KELY NATALIA"
+  Expenses:Unknown                            63000.00 COP
+  Assets:Bank:Nequi                           -63000.00 COP
+
+2024-07-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 13
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     28400.00 COP
+  Assets:Bank:Nequi                           -28400.00 COP
+
+2024-07-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 10
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     27700.00 COP
+  Assets:Bank:Nequi                           -27700.00 COP
+
+2024-07-18 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 9
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             13300.00 COP
+  Assets:Bank:Nequi                           -13300.00 COP
+
+2024-07-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 8
+  bank_description: "PAGO PARA ROSSY"
+  Expenses:Unknown                            200000.00 COP
+  Assets:Bank:Nequi                           -200000.00 COP
+
+2024-07-22 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 7
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -800000.00 COP
+  Assets:Cash:Wallet                          800000.00 COP
+
+2024-07-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 6
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     18600.00 COP
+  Assets:Bank:Nequi                           -18600.00 COP
+
+2024-07-27 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 4
+  bank_description: "DONDE CHECHO"
+  Expenses:Unknown                            63000.00 COP
+  Assets:Bank:Nequi                           -63000.00 COP
+
+2024-07-27 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 5
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     19600.00 COP
+  Assets:Bank:Nequi                           -19600.00 COP
+
+2024-07-28 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 3
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            15900.00 COP
+  Assets:Bank:Nequi                           -15900.00 COP
+
+2024-07-29 * "Hugo Leon Monsalve" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 2
+  bank_description: "Para HUGO LEON MONSALVE"
+  Expenses:Unknown                            20000.00 COP
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2024-07-31 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-07"
+  statement_row: 1
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             16800.00 COP
+  Assets:Bank:Nequi                           -16800.00 COP
+
+2024-08-01 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 52
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           200001.00 COP
+  Income:Unclassified                         -200001.00 COP
+
+2024-08-02 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 47
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             8500.00 COP
+  Assets:Bank:Nequi                           -8500.00 COP
+
+2024-08-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 48
+  bank_description: "REVERSO COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             -9300.00 COP
+  Assets:Bank:Nequi                           9300.00 COP
+
+2024-08-02 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 49
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             9300.00 COP
+  Assets:Bank:Nequi                           -9300.00 COP
+
+2024-08-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 50
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            6000.00 COP
+  Assets:Bank:Nequi                           -6000.00 COP
+
+2024-08-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 51
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           97.60 COP
+  Income:Interest                             -97.60 COP
+
+2024-08-03 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 46
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             3135.00 COP
+  Assets:Bank:Nequi                           -3135.00 COP
+
+2024-08-05 * "Sergio Andres Palacio" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 44
+  bank_description: "Para SERGIO ANDRES PALACIO"
+  Expenses:Unknown                            33000.00 COP
+  Assets:Bank:Nequi                           -33000.00 COP
+
+2024-08-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 45
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           50000.00 COP
+  Income:Unclassified                         -50000.00 COP
+
+2024-08-06 * "Robinson Bolivar" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 39
+  bank_description: "Para ROBINSON BOLIVAR"
+  Expenses:Unknown                            5000.00 COP
+  Assets:Bank:Nequi                           -5000.00 COP
+
+2024-08-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 40
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            14000.00 COP
+  Assets:Bank:Nequi                           -14000.00 COP
+
+2024-08-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 41
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -400000.00 COP
+  Assets:Cash:Wallet                          400000.00 COP
+
+2024-08-06 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 42
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            5000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -5000.00 COP
+
+2024-08-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 43
+  bank_description: "Recarga en corresponsales"
+  Assets:Bank:Nequi                           416500.00 COP
+  Assets:Cash:Wallet                          -416500.00 COP
+
+2024-08-07 * "Jorge Eliecer Granda" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 38
+  bank_description: "Para JORGE ELIECER GRANDA"
+  Expenses:Unknown                            24000.00 COP
+  Assets:Bank:Nequi                           -24000.00 COP
+
+2024-08-08 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 35
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            13000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -13000.00 COP
+
+2024-08-08 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 36
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            18700.00 COP
+  Assets:Bank:Nequi                           -18700.00 COP
+
+2024-08-08 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 37
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            23995.00 COP
+  Assets:Bank:Nequi                           -23995.00 COP
+
+2024-08-09 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 34
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            4000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -4000.00 COP
+
+2024-08-10 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 33
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            5000.00 COP
+  Assets:Bank:Nequi                           -5000.00 COP
+
+2024-08-11 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 32
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            26912.00 COP
+  Assets:Bank:Nequi                           -26912.00 COP
+
+2024-08-12 * "Jorgue Albeiro" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 31
+  bank_description: "Para JORGUE ALBEIRO"
+  Expenses:Unknown                            19000.00 COP
+  Assets:Bank:Nequi                           -19000.00 COP
+
+2024-08-13 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 29
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            5000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -5000.00 COP
+
+2024-08-13 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 30
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           700000.00 COP
+  Income:Unclassified                         -700000.00 COP
+
+2024-08-15 * "Felipe Arbelaez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 27
+  bank_description: "Para FELIPE ARBELAEZ"
+  Expenses:Unknown                            4000.00 COP
+    beneficiary: "Felipe Arbeláez Rodríguez"
+  Assets:Bank:Nequi                           -4000.00 COP
+
+2024-08-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 28
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -700000.00 COP
+  Assets:Cash:Wallet                          700000.00 COP
+
+2024-08-16 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 24
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            18400.00 COP
+  Assets:Bank:Nequi                           -18400.00 COP
+
+2024-08-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 25
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           20000.00 COP
+  Income:Unclassified                         -20000.00 COP
+
+2024-08-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 26
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           200001.00 COP
+  Income:Unclassified                         -200001.00 COP
+
+2024-08-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 23
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -180000.00 COP
+  Assets:Cash:Wallet                          180000.00 COP
+
+2024-08-18 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 20
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            5600.00 COP
+  Assets:Bank:Nequi                           -5600.00 COP
+
+2024-08-18 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 21
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           5500.00 COP
+  Income:Unclassified                         -5500.00 COP
+
+2024-08-18 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 22
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            15290.00 COP
+  Assets:Bank:Nequi                           -15290.00 COP
+
+2024-08-20 * "Jose  Luis  Correa" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 19
+  bank_description: "Para JOSE  LUIS  CORREA"
+  Expenses:Unknown                            8500.00 COP
+  Assets:Bank:Nequi                           -8500.00 COP
+
+2024-08-21 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 17
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      33723.00 COP
+  Assets:Bank:Nequi                           -33723.00 COP
+
+2024-08-21 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 18
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2024-08-22 * "Asociacion" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 16
+  bank_description: "COMPRA PSE EN ASOCIACION"
+  Expenses:Unknown                            93100.00 COP
+  Assets:Bank:Nequi                           -93100.00 COP
+
+2024-08-23 * "Juan Jose Martinez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 13
+  bank_description: "Para JUAN JOSE MARTINEZ"
+  Expenses:Unknown                            11000.00 COP
+  Assets:Bank:Nequi                           -11000.00 COP
+
+2024-08-23 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 14
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             7100.00 COP
+  Assets:Bank:Nequi                           -7100.00 COP
+
+2024-08-23 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 15
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             3080.00 COP
+  Assets:Bank:Nequi                           -3080.00 COP
+
+2024-08-24 * "John Andres Cardona" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 11
+  bank_description: "Para JOHN ANDRES CARDONA"
+  Expenses:Unknown                            26200.00 COP
+  Assets:Bank:Nequi                           -26200.00 COP
+
+2024-08-24 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 12
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            7300.00 COP
+  Assets:Bank:Nequi                           -7300.00 COP
+
+2024-08-25 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 9
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      39450.00 COP
+  Assets:Bank:Nequi                           -39450.00 COP
+
+2024-08-25 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 10
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            11740.00 COP
+  Assets:Bank:Nequi                           -11740.00 COP
+
+2024-08-26 * "Sandra Marcela" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 6
+  bank_description: "Para SANDRA MARCELA"
+  Expenses:Unknown                            4500.00 COP
+  Assets:Bank:Nequi                           -4500.00 COP
+
+2024-08-26 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 7
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            25000.00 COP
+  Assets:Bank:Nequi                           -25000.00 COP
+
+2024-08-26 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 8
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            50000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -50000.00 COP
+
+2024-08-28 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 5
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2024-08-30 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 3
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             9500.00 COP
+  Assets:Bank:Nequi                           -9500.00 COP
+
+2024-08-30 * "Mercadopago" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 4
+  bank_description: "COMPRA EN MERCADOPAGO"
+  Expenses:Unknown                            55100.00 COP
+  Assets:Bank:Nequi                           -55100.00 COP
+
+2024-08-31 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 1
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -20000.00 COP
+  Assets:Cash:Wallet                          20000.00 COP
+
+2024-08-31 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-08"
+  statement_row: 2
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            10000.00 COP
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2024-09-01 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 73
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      11025.00 COP
+  Assets:Bank:Nequi                           -11025.00 COP
+
+2024-09-01 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 74
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      14220.00 COP
+  Assets:Bank:Nequi                           -14220.00 COP
+
+2024-09-01 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 75
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           33000.00 COP
+  Income:Unclassified                         -33000.00 COP
+
+2024-09-02 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 71
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             12100.00 COP
+  Assets:Bank:Nequi                           -12100.00 COP
+
+2024-09-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 72
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           53.35 COP
+  Income:Interest                             -53.35 COP
+
+2024-09-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 69
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            10000.00 COP
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2024-09-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 70
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           308400.00 COP
+  Income:Unclassified                         -308400.00 COP
+
+2024-09-04 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 66
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           20000.00 COP
+  Income:Unclassified                         -20000.00 COP
+
+2024-09-04 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 67
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             4675.00 COP
+  Assets:Bank:Nequi                           -4675.00 COP
+
+2024-09-04 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 68
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            20000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2024-09-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 65
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2024-09-06 * "Mandimetro" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 61
+  bank_description: "PAGO EN MANDIMETRO"
+  Expenses:Unknown                            34000.00 COP
+  Assets:Bank:Nequi                           -34000.00 COP
+
+2024-09-06 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 62
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           8600.00 COP
+  Income:Unclassified                         -8600.00 COP
+
+2024-09-06 * "La Frutera" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 63
+  bank_description: "PAGO EN LA FRUTERA"
+  Expenses:Unknown                            11000.00 COP
+  Assets:Bank:Nequi                           -11000.00 COP
+
+2024-09-06 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 64
+  bank_description: "Recarga en corresponsales"
+  Assets:Bank:Nequi                           426000.00 COP
+  Assets:Cash:Wallet                          -426000.00 COP
+
+2024-09-07 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 58
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             8930.00 COP
+  Assets:Bank:Nequi                           -8930.00 COP
+
+2024-09-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 59
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -50000.00 COP
+  Assets:Cash:Wallet                          50000.00 COP
+
+2024-09-07 * "Didi Food Dl" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 60
+  bank_description: "COMPRA EN DIDI FOOD DL"
+  Expenses:Food:Delivery                      6900.00 COP
+  Assets:Bank:Nequi                           -6900.00 COP
+
+2024-09-08 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 55
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      15405.00 COP
+  Assets:Bank:Nequi                           -15405.00 COP
+
+2024-09-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 56
+  bank_description: "COMPRA PSE EN"
+  Expenses:Unknown                            108410.00 COP
+  Assets:Bank:Nequi                           -108410.00 COP
+
+2024-09-08 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 57
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            6700.00 COP
+  Assets:Bank:Nequi                           -6700.00 COP
+
+2024-09-09 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 54
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            29006.00 COP
+  Assets:Bank:Nequi                           -29006.00 COP
+
+2024-09-10 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 52
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            18400.00 COP
+  Assets:Bank:Nequi                           -18400.00 COP
+
+2024-09-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 53
+  bank_description: "VALERIA PEREZ LOAIZA"
+  Expenses:Unknown                            10000.00 COP
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2024-09-11 * "Juan Fernando Correa" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 51
+  bank_description: "Para JUAN FERNANDO CORREA"
+  Expenses:Unknown                            29500.00 COP
+  Assets:Bank:Nequi                           -29500.00 COP
+
+2024-09-12 * "Felipe Arbelaez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 48
+  bank_description: "Para FELIPE ARBELAEZ"
+  Expenses:Unknown                            10000.00 COP
+    beneficiary: "Felipe Arbeláez Rodríguez"
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2024-09-12 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 49
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     7000.00 COP
+  Assets:Bank:Nequi                           -7000.00 COP
+
+2024-09-12 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 50
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2024-09-13 * "Banco" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 46
+  bank_description: "COMPRA PSE EN BANCO"
+  Expenses:Unknown                            30754.00 COP
+  Assets:Bank:Nequi                           -30754.00 COP
+
+2024-09-13 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 47
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             5985.00 COP
+  Assets:Bank:Nequi                           -5985.00 COP
+
+2024-09-14 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 43
+  bank_description: "Retiro en corresponsales 34017"
+  Expenses:Unknown                            50000.00 COP
+  Assets:Bank:Nequi                           -50000.00 COP
+
+2024-09-14 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 44
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             5795.00 COP
+  Assets:Bank:Nequi                           -5795.00 COP
+
+2024-09-14 * "Felipe Arbelaez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 45
+  bank_description: "Para FELIPE ARBELAEZ"
+  Expenses:Unknown                            156300.00 COP
+    beneficiary: "Felipe Arbeláez Rodríguez"
+  Assets:Bank:Nequi                           -156300.00 COP
+
+2024-09-15 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 42
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            6100.00 COP
+  Assets:Bank:Nequi                           -6100.00 COP
+
+2024-09-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 41
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           534000.00 COP
+  Income:Unclassified                         -534000.00 COP
+
+2024-09-17 * "Sergio Andres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 37
+  bank_description: "PAGO EN SERGIO ANDRES"
+  Expenses:Unknown                            34000.00 COP
+  Assets:Bank:Nequi                           -34000.00 COP
+
+2024-09-17 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 38
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             4180.00 COP
+  Assets:Bank:Nequi                           -4180.00 COP
+
+2024-09-17 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 39
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            10000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2024-09-17 * "Fideicomisos" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 40
+  bank_description: "COMPRA PSE EN FIDEICOMISOS"
+  Expenses:Unknown                            17800.00 COP
+  Assets:Bank:Nequi                           -17800.00 COP
+
+2024-09-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 33
+  bank_description: "REVERSO COMPRA EN DLO"
+  Expenses:Unknown                            -100.00 COP
+  Assets:Bank:Nequi                           100.00 COP
+
+2024-09-18 * "Dlo Temporary" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 34
+  bank_description: "COMPRA EN DLO TEMPORARY"
+  Expenses:Unknown                            100.00 COP
+  Assets:Bank:Nequi                           -100.00 COP
+
+2024-09-18 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 35
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2024-09-18 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 36
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             11875.00 COP
+  Assets:Bank:Nequi                           -11875.00 COP
+
+2024-09-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 30
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            10000.00 COP
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2024-09-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 31
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            10000.00 COP
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2024-09-19 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 32
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             5900.00 COP
+  Assets:Bank:Nequi                           -5900.00 COP
+
+2024-09-20 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 29
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             8835.00 COP
+  Assets:Bank:Nequi                           -8835.00 COP
+
+2024-09-21 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 24
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      14500.00 COP
+  Assets:Bank:Nequi                           -14500.00 COP
+
+2024-09-21 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 25
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      15000.00 COP
+  Assets:Bank:Nequi                           -15000.00 COP
+
+2024-09-21 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 26
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           30000.00 COP
+  Income:Unclassified                         -30000.00 COP
+
+2024-09-21 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 27
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            16500.00 COP
+  Assets:Bank:Nequi                           -16500.00 COP
+
+2024-09-21 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 28
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            19960.00 COP
+  Assets:Bank:Nequi                           -19960.00 COP
+
+2024-09-22 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 20
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      21400.00 COP
+  Assets:Bank:Nequi                           -21400.00 COP
+
+2024-09-22 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 21
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            5025.00 COP
+  Assets:Bank:Nequi                           -5025.00 COP
+
+2024-09-22 * "Supermercado Y" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 22
+  bank_description: "PAGO EN SUPERMERCADO Y"
+  Expenses:Food:Essential                     14700.00 COP
+  Assets:Bank:Nequi                           -14700.00 COP
+
+2024-09-22 * "Epm" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 23
+  bank_description: "PAGO FACTURA EPM"
+  Expenses:Housing:Utilities                  333819.00 COP
+  Assets:Bank:Nequi                           -333819.00 COP
+
+2024-09-23 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 16
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            10200.00 COP
+  Assets:Bank:Nequi                           -10200.00 COP
+
+2024-09-23 * "Felipe Restrepo Lopez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 17
+  bank_description: "Para FELIPE RESTREPO LOPEZ"
+  Expenses:Unknown                            54000.00 COP
+  Assets:Bank:Nequi                           -54000.00 COP
+
+2024-09-23 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 18
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           8000.00 COP
+  Income:Unclassified                         -8000.00 COP
+
+2024-09-23 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 19
+  bank_description: "TIGO FACTURAS"
+  Expenses:Housing:Internet                   121572.00 COP
+  Assets:Bank:Nequi                           -121572.00 COP
+
+2024-09-24 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 13
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      19950.00 COP
+  Assets:Bank:Nequi                           -19950.00 COP
+
+2024-09-24 * "Leidy Maryori Catano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 14
+  bank_description: "Para LEIDY MARYORI CATANO"
+  Expenses:Unknown                            4700.00 COP
+  Assets:Bank:Nequi                           -4700.00 COP
+
+2024-09-24 * "Supermercado Y" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 15
+  bank_description: "PAGO EN SUPERMERCADO Y"
+  Expenses:Food:Essential                     41600.00 COP
+  Assets:Bank:Nequi                           -41600.00 COP
+
+2024-09-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 11
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2024-09-26 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 12
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             4400.00 COP
+  Assets:Bank:Nequi                           -4400.00 COP
+
+2024-09-27 * "Andres Felipe Rada" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 8
+  bank_description: "Para ANDRES FELIPE RADA"
+  Expenses:Unknown                            6600.00 COP
+  Assets:Bank:Nequi                           -6600.00 COP
+
+2024-09-27 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 9
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             3000.00 COP
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2024-09-27 * "Google  Play" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 10
+  bank_description: "COMPRA EN GOOGLE  PLAY"
+  Expenses:Unknown                            100.00 COP
+  Assets:Bank:Nequi                           -100.00 COP
+
+2024-09-28 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 4
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            10700.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -10700.00 COP
+
+2024-09-28 * "Ksk Pagseguro" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 5
+  bank_description: "COMPRA EN KSK PAGSEGURO"
+  Expenses:Unknown                            28480.00 COP
+  Assets:Bank:Nequi                           -28480.00 COP
+
+2024-09-28 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 6
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           18500.00 COP
+  Income:Unclassified                         -18500.00 COP
+
+2024-09-28 * "Leidy Maryori Catano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 7
+  bank_description: "Para LEIDY MARYORI CATANO"
+  Expenses:Unknown                            9700.00 COP
+  Assets:Bank:Nequi                           -9700.00 COP
+
+2024-09-29 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 3
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           6000.00 COP
+  Income:Unclassified                         -6000.00 COP
+
+2024-09-30 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 1
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            29500.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -29500.00 COP
+
+2024-09-30 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-09"
+  statement_row: 2
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            14300.00 COP
+  Assets:Bank:Nequi                           -14300.00 COP
+
+2024-10-01 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 66
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            3000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -3000.00 COP
+
+2024-10-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 63
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2024-10-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 64
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           308000.00 COP
+  Income:Unclassified                         -308000.00 COP
+
+2024-10-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 65
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           51.40 COP
+  Income:Interest                             -51.40 COP
+
+2024-10-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 62
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           300000.00 COP
+  Income:Unclassified                         -300000.00 COP
+
+2024-10-04 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 58
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            500.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -500.00 COP
+
+2024-10-04 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 59
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            26530.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -26530.00 COP
+
+2024-10-04 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 60
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             12000.00 COP
+  Assets:Bank:Nequi                           -12000.00 COP
+
+2024-10-04 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 61
+  bank_description: "DIDI"
+  Expenses:Transport:Nonessential             5500.00 COP
+  Assets:Bank:Nequi                           -5500.00 COP
+
+2024-10-05 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 53
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           26530.00 COP
+  Income:Unclassified                         -26530.00 COP
+
+2024-10-05 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 54
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            15000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -15000.00 COP
+
+2024-10-05 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 55
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            12900.00 COP
+  Assets:Bank:Nequi                           -12900.00 COP
+
+2024-10-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 56
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -30000.00 COP
+  Assets:Cash:Wallet                          30000.00 COP
+
+2024-10-05 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 57
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             9000.00 COP
+  Assets:Bank:Nequi                           -9000.00 COP
+
+2024-10-06 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 52
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            11800.00 COP
+  Assets:Bank:Nequi                           -11800.00 COP
+
+2024-10-07 * "Supermercado Y" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 51
+  bank_description: "PAGO EN SUPERMERCADO Y"
+  Expenses:Food:Essential                     9300.00 COP
+  Assets:Bank:Nequi                           -9300.00 COP
+
+2024-10-08 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 48
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      31000.00 COP
+  Assets:Bank:Nequi                           -31000.00 COP
+
+2024-10-08 * "Supermercado Y" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 49
+  bank_description: "PAGO EN SUPERMERCADO Y"
+  Expenses:Food:Essential                     29700.00 COP
+  Assets:Bank:Nequi                           -29700.00 COP
+
+2024-10-08 * "Felipe Arbelaez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 50
+  bank_description: "Para FELIPE ARBELAEZ"
+  Expenses:Unknown                            300000.00 COP
+    beneficiary: "Felipe Arbeláez Rodríguez"
+  Assets:Bank:Nequi                           -300000.00 COP
+
+2024-10-09 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 47
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      25810.00 COP
+  Assets:Bank:Nequi                           -25810.00 COP
+
+2024-10-10 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 46
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2024-10-12 * "Andres Perez Gonzalez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 42
+  bank_description: "Para ANDRES PEREZ GONZALEZ"
+  Expenses:Unknown                            14900.00 COP
+  Assets:Bank:Nequi                           -14900.00 COP
+
+2024-10-12 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 43
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            15000.00 COP
+  Assets:Bank:Nequi                           -15000.00 COP
+
+2024-10-12 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 44
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            20000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -20000.00 COP
+
+2024-10-12 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 45
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             8740.00 COP
+  Assets:Bank:Nequi                           -8740.00 COP
+
+2024-10-13 * "Google  Play" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 41
+  bank_description: "COMPRA EN GOOGLE  PLAY"
+  Expenses:Unknown                            100.00 COP
+  Assets:Bank:Nequi                           -100.00 COP
+
+2024-10-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 35
+  bank_description: "DUNIS MENDOZA"
+  Expenses:Unknown                            30000.00 COP
+  Assets:Bank:Nequi                           -30000.00 COP
+
+2024-10-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 36
+  bank_description: "REVERSIÓN DE ENVÍO A"
+  Assets:Bank:Nequi                           30000.00 COP
+  Income:Unclassified                         -30000.00 COP
+
+2024-10-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 37
+  bank_description: "DUNIS MENDOZA"
+  Expenses:Unknown                            30000.00 COP
+  Assets:Bank:Nequi                           -30000.00 COP
+
+2024-10-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 38
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           92000.00 COP
+  Income:Unclassified                         -92000.00 COP
+
+2024-10-16 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 39
+  bank_description: "Rev GOOGLE PLAY YOUTUBE D"
+  Assets:Bank:Nequi                           100.00 COP
+  Income:Unclassified                         -100.00 COP
+
+2024-10-16 * "Ksk Pagseguro" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 40
+  bank_description: "COMPRA EN KSK PAGSEGURO"
+  Expenses:Unknown                            21500.00 COP
+  Assets:Bank:Nequi                           -21500.00 COP
+
+2024-10-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 34
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           800000.00 COP
+  Income:Unclassified                         -800000.00 COP
+
+2024-10-18 * "Ksk Pagseguro" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 32
+  bank_description: "COMPRA EN KSK PAGSEGURO"
+  Expenses:Unknown                            21900.00 COP
+  Assets:Bank:Nequi                           -21900.00 COP
+
+2024-10-18 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 33
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      34200.00 COP
+  Assets:Bank:Nequi                           -34200.00 COP
+
+2024-10-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 28
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           80000.00 COP
+  Income:Unclassified                         -80000.00 COP
+
+2024-10-19 * "Panderia Dulce Pan" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 29
+  bank_description: "PAGO EN PANDERIA DULCE PAN"
+  Expenses:Unknown                            18000.00 COP
+  Assets:Bank:Nequi                           -18000.00 COP
+
+2024-10-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 30
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           15000.00 COP
+  Income:Unclassified                         -15000.00 COP
+
+2024-10-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 31
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           15000.00 COP
+  Income:Unclassified                         -15000.00 COP
+
+2024-10-20 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 26
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            27164.00 COP
+  Assets:Bank:Nequi                           -27164.00 COP
+
+2024-10-20 * "Supermercado Y" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 27
+  bank_description: "PAGO EN SUPERMERCADO Y"
+  Expenses:Food:Essential                     14300.00 COP
+  Assets:Bank:Nequi                           -14300.00 COP
+
+2024-10-21 * "Ksk Pagseguro" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 19
+  bank_description: "COMPRA EN KSK PAGSEGURO"
+  Expenses:Unknown                            1650.00 COP
+  Assets:Bank:Nequi                           -1650.00 COP
+
+2024-10-21 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 20
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      19000.00 COP
+  Assets:Bank:Nequi                           -19000.00 COP
+
+2024-10-21 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 21
+  bank_description: "Rev GOOGLE PLAY YOUTUBE D"
+  Assets:Bank:Nequi                           100.00 COP
+  Income:Unclassified                         -100.00 COP
+
+2024-10-21 * "Faimax Jeans" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 22
+  bank_description: "PAGO EN FAIMAX JEANS"
+  Expenses:Unknown                            70000.00 COP
+  Assets:Bank:Nequi                           -70000.00 COP
+
+2024-10-21 * "Meraqui Fashion" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 23
+  bank_description: "PAGO EN MERAQUI FASHION"
+  Expenses:Unknown                            170000.00 COP
+  Assets:Bank:Nequi                           -170000.00 COP
+
+2024-10-21 * "Juan Gomez Giraldo" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 24
+  bank_description: "Para JUAN GOMEZ GIRALDO"
+  Expenses:Unknown                            12000.00 COP
+  Assets:Bank:Nequi                           -12000.00 COP
+
+2024-10-21 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 25
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -800000.00 COP
+  Assets:Cash:Wallet                          800000.00 COP
+
+2024-10-22 * "Supermercado Y" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 18
+  bank_description: "PAGO EN SUPERMERCADO Y"
+  Expenses:Food:Essential                     18100.00 COP
+  Assets:Bank:Nequi                           -18100.00 COP
+
+2024-10-24 * "Juan Pablo Monroy" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 17
+  bank_description: "Para JUAN PABLO MONROY"
+  Expenses:Unknown                            15000.00 COP
+  Assets:Bank:Nequi                           -15000.00 COP
+
+2024-10-25 * "Jose David Ortiz Perez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 13
+  bank_description: "Para JOSE DAVID ORTIZ PEREZ"
+  Expenses:Unknown                            28500.00 COP
+  Assets:Bank:Nequi                           -28500.00 COP
+
+2024-10-25 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 14
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            7800.00 COP
+  Assets:Bank:Nequi                           -7800.00 COP
+
+2024-10-25 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 15
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             7700.00 COP
+  Assets:Bank:Nequi                           -7700.00 COP
+
+2024-10-25 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 16
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             4160.00 COP
+  Assets:Bank:Nequi                           -4160.00 COP
+
+2024-10-26 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 12
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            15700.00 COP
+  Assets:Bank:Nequi                           -15700.00 COP
+
+2024-10-27 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 10
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            24600.00 COP
+  Assets:Bank:Nequi                           -24600.00 COP
+
+2024-10-27 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 11
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            6000.00 COP
+  Assets:Bank:Nequi                           -6000.00 COP
+
+2024-10-28 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 7
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      14625.00 COP
+  Assets:Bank:Nequi                           -14625.00 COP
+
+2024-10-28 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 8
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      17100.00 COP
+  Assets:Bank:Nequi                           -17100.00 COP
+
+2024-10-28 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 9
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           100000.00 COP
+  Income:Unclassified                         -100000.00 COP
+
+2024-10-29 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 4
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      19000.00 COP
+  Assets:Bank:Nequi                           -19000.00 COP
+
+2024-10-29 * "John Andres Cardona" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 5
+  bank_description: "Para JOHN ANDRES CARDONA"
+  Expenses:Unknown                            44900.00 COP
+  Assets:Bank:Nequi                           -44900.00 COP
+
+2024-10-29 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 6
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            13800.00 COP
+  Assets:Bank:Nequi                           -13800.00 COP
+
+2024-10-30 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 3
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2024-10-31 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 1
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      19000.00 COP
+  Assets:Bank:Nequi                           -19000.00 COP
+
+2024-10-31 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-10"
+  statement_row: 2
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           200001.00 COP
+  Income:Unclassified                         -200001.00 COP
+
+2024-11-01 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 37
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      14763.00 COP
+  Assets:Bank:Nequi                           -14763.00 COP
+
+2024-11-02 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 33
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      10700.00 COP
+  Assets:Bank:Nequi                           -10700.00 COP
+
+2024-11-02 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 34
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      19000.00 COP
+  Assets:Bank:Nequi                           -19000.00 COP
+
+2024-11-02 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 35
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            9200.00 COP
+  Assets:Bank:Nequi                           -9200.00 COP
+
+2024-11-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 36
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           40.81 COP
+  Income:Interest                             -40.81 COP
+
+2024-11-03 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 31
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            11800.00 COP
+  Assets:Bank:Nequi                           -11800.00 COP
+
+2024-11-03 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 32
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            8900.00 COP
+  Assets:Bank:Nequi                           -8900.00 COP
+
+2024-11-04 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 27
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      19000.00 COP
+  Assets:Bank:Nequi                           -19000.00 COP
+
+2024-11-04 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 28
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            11528.00 COP
+  Assets:Bank:Nequi                           -11528.00 COP
+
+2024-11-04 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 29
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            6200.00 COP
+  Assets:Bank:Nequi                           -6200.00 COP
+
+2024-11-04 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 30
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            11300.00 COP
+  Assets:Bank:Nequi                           -11300.00 COP
+
+2024-11-05 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 21
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      24320.00 COP
+  Assets:Bank:Nequi                           -24320.00 COP
+
+2024-11-05 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 22
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      21900.00 COP
+  Assets:Bank:Nequi                           -21900.00 COP
+
+2024-11-05 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 23
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           50000.00 COP
+  Income:Unclassified                         -50000.00 COP
+
+2024-11-05 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 24
+  bank_description: "RETIRO EN CAJERO"
+  Assets:Bank:Nequi                           -120000.00 COP
+  Assets:Cash:Wallet                          120000.00 COP
+
+2024-11-05 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 25
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           70000.00 COP
+  Income:Unclassified                         -70000.00 COP
+
+2024-11-05 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 26
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            11400.00 COP
+  Assets:Bank:Nequi                           -11400.00 COP
+
+2024-11-06 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 19
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      19000.00 COP
+  Assets:Bank:Nequi                           -19000.00 COP
+
+2024-11-06 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 20
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           6000.00 COP
+  Income:Unclassified                         -6000.00 COP
+
+2024-11-07 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 18
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           40000.00 COP
+  Income:Unclassified                         -40000.00 COP
+
+2024-11-08 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 17
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            5000.00 COP
+  Assets:Bank:Nequi                           -5000.00 COP
+
+2024-11-10 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 16
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            8232.00 COP
+  Assets:Bank:Nequi                           -8232.00 COP
+
+2024-11-11 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 15
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      28900.00 COP
+  Assets:Bank:Nequi                           -28900.00 COP
+
+2024-11-12 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 13
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      23100.00 COP
+  Assets:Bank:Nequi                           -23100.00 COP
+
+2024-11-12 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 14
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           25000.00 COP
+  Income:Unclassified                         -25000.00 COP
+
+2024-11-15 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 8
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      11100.00 COP
+  Assets:Bank:Nequi                           -11100.00 COP
+
+2024-11-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 9
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            15000.00 COP
+  Assets:Bank:Nequi                           -15000.00 COP
+
+2024-11-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 10
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            10000.00 COP
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2024-11-15 * "Ks Boacompra" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 11
+  bank_description: "COMPRA EN KS BOACOMPRA"
+  Expenses:Unknown                            21500.00 COP
+  Assets:Bank:Nequi                           -21500.00 COP
+
+2024-11-15 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 12
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           100000.00 COP
+  Income:Unclassified                         -100000.00 COP
+
+2024-11-16 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 5
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      19000.00 COP
+  Assets:Bank:Nequi                           -19000.00 COP
+
+2024-11-16 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 6
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           4000.00 COP
+  Income:Unclassified                         -4000.00 COP
+
+2024-11-16 * "Luis Amado Torres" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 7
+  bank_description: "PAGO EN LUIS AMADO TORRES"
+  Expenses:Unknown                            7300.00 COP
+  Assets:Bank:Nequi                           -7300.00 COP
+
+2024-11-21 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 3
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      19000.00 COP
+  Assets:Bank:Nequi                           -19000.00 COP
+
+2024-11-21 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 4
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      11100.00 COP
+  Assets:Bank:Nequi                           -11100.00 COP
+
+2024-11-24 * "Los Cunados" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 2
+  bank_description: "PAGO EN LOS CUNADOS"
+  Expenses:Food:Essential                     18426.00 COP
+  Assets:Bank:Nequi                           -18426.00 COP
+
+2024-11-25 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-11"
+  statement_row: 1
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             4880.00 COP
+  Assets:Bank:Nequi                           -4880.00 COP
+
+2024-12-02 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 48
+  bank_description: "Pago de Intereses"
+  Assets:Bank:Nequi                           5.02 COP
+  Income:Interest                             -5.02 COP
+
+2024-12-03 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 46
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           200001.00 COP
+  Income:Unclassified                         -200001.00 COP
+
+2024-12-03 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 47
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             3360.00 COP
+  Assets:Bank:Nequi                           -3360.00 COP
+
+2024-12-08 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 44
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      10700.00 COP
+  Assets:Bank:Nequi                           -10700.00 COP
+
+2024-12-08 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 45
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      19000.00 COP
+  Assets:Bank:Nequi                           -19000.00 COP
+
+2024-12-11 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 42
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      18900.00 COP
+  Assets:Bank:Nequi                           -18900.00 COP
+
+2024-12-11 * "Diego Pulgarin Valencia" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 43
+  bank_description: "De DIEGO PULGARIN VALENCIA"
+  Assets:Bank:Nequi                           650000.00 COP
+  Income:Unclassified                         -650000.00 COP
+
+2024-12-14 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 40
+  bank_description: "ALVARO"
+  Expenses:Unknown                            620000.00 COP
+  Assets:Bank:Nequi                           -620000.00 COP
+
+2024-12-14 * "Felipe Arbelaez" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 41
+  bank_description: "Para FELIPE ARBELAEZ"
+  Expenses:Unknown                            30000.00 COP
+    beneficiary: "Felipe Arbeláez Rodríguez"
+  Assets:Bank:Nequi                           -30000.00 COP
+
+2024-12-15 * "Los Cunados" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 38
+  bank_description: "PAGO EN LOS CUNADOS"
+  Expenses:Food:Essential                     9000.00 COP
+  Assets:Bank:Nequi                           -9000.00 COP
+
+2024-12-15 * "Ks Boacompra" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 39
+  bank_description: "COMPRA EN KS BOACOMPRA"
+  Expenses:Unknown                            21500.00 COP
+  Assets:Bank:Nequi                           -21500.00 COP
+
+2024-12-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 35
+  bank_description: "LOSCUNADOS"
+  Expenses:Unknown                            14000.00 COP
+  Assets:Bank:Nequi                           -14000.00 COP
+
+2024-12-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 36
+  bank_description: "REVERSIÓN DE ENVÍO A"
+  Assets:Bank:Nequi                           14000.00 COP
+  Income:Unclassified                         -14000.00 COP
+
+2024-12-17 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 37
+  bank_description: "LOSCUNADOS"
+  Expenses:Unknown                            14000.00 COP
+  Assets:Bank:Nequi                           -14000.00 COP
+
+2024-12-18 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 32
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      14000.00 COP
+  Assets:Bank:Nequi                           -14000.00 COP
+
+2024-12-18 * "Ks Boacompra" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 33
+  bank_description: "COMPRA EN KS BOACOMPRA"
+  Expenses:Unknown                            21500.00 COP
+  Assets:Bank:Nequi                           -21500.00 COP
+
+2024-12-18 * "Los Cunados" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 34
+  bank_description: "PAGO EN LOS CUNADOS"
+  Expenses:Food:Essential                     5700.00 COP
+  Assets:Bank:Nequi                           -5700.00 COP
+
+2024-12-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 29
+  bank_description: "LOS CUNADOS"
+  Expenses:Food:Essential                     18400.00 COP
+  Assets:Bank:Nequi                           -18400.00 COP
+
+2024-12-19 * "Los Cunados" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 30
+  bank_description: "PAGO EN LOS CUNADOS"
+  Expenses:Food:Essential                     10200.00 COP
+  Assets:Bank:Nequi                           -10200.00 COP
+
+2024-12-19 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 31
+  bank_description: "RECARGA DESDE"
+  Assets:Bank:Nequi                           400001.00 COP
+  Income:Unclassified                         -400001.00 COP
+
+2024-12-20 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 25
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      19000.00 COP
+  Assets:Bank:Nequi                           -19000.00 COP
+
+2024-12-20 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 26
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      10700.00 COP
+  Assets:Bank:Nequi                           -10700.00 COP
+
+2024-12-20 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 27
+  bank_description: "De LUISA FERNANDA LOZANO"
+  Assets:Bank:Nequi                           120000.00 COP
+  Income:Unclassified                         -120000.00 COP
+
+2024-12-20 * "Los Cunados" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 28
+  bank_description: "PAGO EN LOS CUNADOS"
+  Expenses:Food:Essential                     17600.00 COP
+  Assets:Bank:Nequi                           -17600.00 COP
+
+2024-12-22 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 20
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      10700.00 COP
+  Assets:Bank:Nequi                           -10700.00 COP
+
+2024-12-22 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 21
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      19000.00 COP
+  Assets:Bank:Nequi                           -19000.00 COP
+
+2024-12-22 * "Los Cunados" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 22
+  bank_description: "PAGO EN LOS CUNADOS"
+  Expenses:Food:Essential                     6900.00 COP
+  Assets:Bank:Nequi                           -6900.00 COP
+
+2024-12-22 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 23
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      19800.00 COP
+  Assets:Bank:Nequi                           -19800.00 COP
+
+2024-12-22 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 24
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      21600.00 COP
+  Assets:Bank:Nequi                           -21600.00 COP
+
+2024-12-23 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 19
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            10000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -10000.00 COP
+
+2024-12-24 * "Luisa Fernanda Lozano" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 17
+  bank_description: "Para LUISA FERNANDA LOZANO"
+  Expenses:Unknown                            15000.00 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                           -15000.00 COP
+
+2024-12-24 * "Los Cunados" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 18
+  bank_description: "PAGO EN LOS CUNADOS"
+  Expenses:Food:Essential                     12100.00 COP
+  Assets:Bank:Nequi                           -12100.00 COP
+
+2024-12-25 * "Los Cunados" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 16
+  bank_description: "PAGO EN LOS CUNADOS"
+  Expenses:Food:Essential                     14200.00 COP
+  Assets:Bank:Nequi                           -14200.00 COP
+
+2024-12-26 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 14
+  bank_description: "RECARGA CÍVICA"
+  Expenses:Unknown                            15000.00 COP
+  Assets:Bank:Nequi                           -15000.00 COP
+
+2024-12-26 * "Ks Boacompra" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 15
+  bank_description: "COMPRA EN KS BOACOMPRA"
+  Expenses:Unknown                            21901.00 COP
+  Assets:Bank:Nequi                           -21901.00 COP
+
+2024-12-27 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 11
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      10700.00 COP
+  Assets:Bank:Nequi                           -10700.00 COP
+
+2024-12-27 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 12
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      19000.00 COP
+  Assets:Bank:Nequi                           -19000.00 COP
+
+2024-12-27 * "Los Cunados" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 13
+  bank_description: "PAGO EN LOS CUNADOS"
+  Expenses:Food:Essential                     17400.00 COP
+  Assets:Bank:Nequi                           -17400.00 COP
+
+2024-12-30 * "Google  Play" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 9
+  bank_description: "COMPRA EN GOOGLE  PLAY"
+  Expenses:Unknown                            100.00 COP
+  Assets:Bank:Nequi                           -100.00 COP
+
+2024-12-30 * "Dlo Didi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 10
+  bank_description: "COMPRA EN DLO Didi"
+  Expenses:Transport:Nonessential             10400.00 COP
+  Assets:Bank:Nequi                           -10400.00 COP
+
+2024-12-31 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 1
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      27200.00 COP
+  Assets:Bank:Nequi                           -27200.00 COP
+
+2024-12-31 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 2
+  bank_description: "REVERSO COMPRA EN DiDi CO"
+  Expenses:Transport:Nonessential             -25000.00 COP
+  Assets:Bank:Nequi                           25000.00 COP
+
+2024-12-31 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 3
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      21580.00 COP
+  Assets:Bank:Nequi                           -21580.00 COP
+
+2024-12-31 * "Nequi" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 4
+  bank_description: "REVERSO COMPRA EN DiDi CO"
+  Expenses:Transport:Nonessential             -25500.00 COP
+  Assets:Bank:Nequi                           25500.00 COP
+
+2024-12-31 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 5
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      25000.00 COP
+  Assets:Bank:Nequi                           -25000.00 COP
+
+2024-12-31 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 6
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      25500.00 COP
+  Assets:Bank:Nequi                           -25500.00 COP
+
+2024-12-31 * "Didi Co Food" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 7
+  bank_description: "COMPRA EN DiDi CO Food"
+  Expenses:Food:Delivery                      21300.00 COP
+  Assets:Bank:Nequi                           -21300.00 COP
+
+2024-12-31 * "Dl Didi Rides Co" "Nequi statement transaction"
+  source_statement: "Nequi 2024-12"
+  statement_row: 8
+  bank_description: "COMPRA EN DL DIDI RIDES CO"
+  Expenses:Transport:Nonessential             10500.00 COP
+  Assets:Bank:Nequi                           -10500.00 COP
