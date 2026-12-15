@@ -4328,6 +4328,7 @@
 
 2026-12-10 * "ARA" "Oatmeal cookie packet"
   note: "Payment method was not stated; provisionally recorded as cash"
+  location: "Ara cerca del trabajo"
   Expenses:Food:Nonessential                  4200 COP
   Assets:Cash:Wallet                          -4200 COP
 
