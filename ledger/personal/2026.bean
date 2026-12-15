@@ -3345,10 +3345,10 @@
   bank_description: "Recarga desde Bancolombia"
   time: "18:07"
   location: "Colombia, Antioquia, Medellín"
-  note: "Transferring money from Bancolombia (my main account) to Nequi. This was to pay for: utilities, internet, a bruxism mouthguard, and to set aside some money to spend over the weekend with Luisa"
+  note: "Funds transferred to Nequi for July expenses."
   Assets:Bank:Nequi                                 1200000 COP
   Assets:Bank:Bancolombia                           -1200000 COP
-2026-07-16 * "Empresas Públicas de Medellín (EPM)" "Contract number: 7800787. Water supply, sewer, electricity, and gas"
+2026-07-16 * "Empresas Públicas de Medellín (EPM)" "Utilities"
   source_statement: "Nequi 2026-07"
   statement_row: 41
   bank_description: "PAGO FACTURA EPM"
@@ -3356,6 +3356,7 @@
   location: "Colombia, Antioquia, Medellín"
   Expenses:Housing:Utilities                        592820 COP
     property: "Calle 44c # 91-54 - Unidad Jardines - Apartamento 1501"
+    contract_number: "7800787"
   Assets:Bank:Nequi                                 -592820 COP
 2026-07-16 * "Health - Oral" "Bruxism mouthguards and home visit"
   source_statement: "Nequi 2026-07"
@@ -3363,11 +3364,10 @@
   bank_description: "DAN*** COR*** ZAP***"
   time: "19:09"
   location: "Colombia, Antioquia, Medellín"
-  note: "Daniela Correa made bruxism mouthguards for me and Luna, plus a home visit fee - $100 per mouthguard, $20 home visit"
   Expenses:Health                                   120000 COP
   Assets:Receivables:LunaMarysolRodríguezVanegas     100000 COP
   Assets:Bank:Nequi                                 -220000 COP
-2026-07-16 * "Luna Marysol Rodríguez Vanegas" "Repaid her share of the bruxism mouthguard"
+2026-07-16 * "Luna Marysol Rodríguez Vanegas" "Mouthguard reimbursement"
   source_statement: "Nequi 2026-07"
   statement_row: 39
   bank_description: "Recarga desde Bancolombia"
@@ -3388,19 +3388,17 @@
   Assets:Bank:Bancolombia                           3.71 COP
   Income:Interest                                   -3.71 COP
 
-2026-07-17 * "Rocío Vanegas Misas" "Rent deposit to my account"
+2026-07-17 * "Rocío Vanegas Misas" "Rental deposit"
   source_statement: "Nequi 2026-07"
   statement_row: 37
   bank_description: "Pago recibido de DIGICONEXION"
   time: "18:46"
   location: "Colombia, Antioquia, Medellín"
-  note: "My mom, Rocío, has the rent money deposited into my account. I don't know which property it's from"
   Assets:Bank:Nequi                                 786029 COP
   Liabilities:Payables:RocíoVanegasMisas            -786029 COP
-2026-07-17 * "Rocío Vanegas Misas" "Gift for car ride"
+2026-07-17 * "Rocío Vanegas Misas" "Gift"
   time: "17:30"
   location: "Colombia, Antioquia, Medellín"
-  note: "My mom, Rocío, tells me to take the car ride money from the rent deposit I am holding for her"
   Liabilities:Payables:RocíoVanegasMisas             50000 COP
   Income:Gifts:RocíoVanegasMisas                     -50000 COP
 
@@ -3433,12 +3431,11 @@
   statement_row: 34
   bank_description: "Para JUAN DAVID NAVARRO"
   time: "15:03"
-  location: "Colombia, Antioquia, Medellín"
-  note: "We took Luisa’s computer to the Monterrey Shopping Centre (where we were helped by Juan Navarro) to have it repaired, but they couldn’t fix it"
+  location: "Colombia, Antioquia, Medellín, Centro Comercial Monterrey"
   Expenses:Gifts                                    50000 COP
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Nequi                                 -50000 COP
-2026-07-18 * "Frisby" "Lunch at Centro Comercial Monterrey"
+2026-07-18 * "Frisby" "Lunch"
   source_statement: "Nequi 2026-07"
   statement_row: 33
   bank_description: "PAGO EN QR BRE-B:"
@@ -3447,7 +3444,7 @@
   Expenses:Food:Dining                              34000 COP
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Nequi                                 -34000 COP
-2026-07-18 * "El Sasonazo" "Lunch at Centro Comercial Monterrey"
+2026-07-18 * "El Sasonazo" "Lunch"
   source_statement: "Nequi 2026-07"
   statement_row: 32
   bank_description: "PAGO EN QR BRE-B: El Sasonazo"
@@ -3470,11 +3467,10 @@
 2026-07-18 * "Luisa Fernanda Lozano Eljach" "Cash loan"
   time: "16:17"
   location: "Colombia, Antioquia, Envigado"
-  note: "I borrowed money from Luisa because I didn't have any cash and needed to go shopping at D1"
   Assets:Cash:Wallet                                15000 COP
   Liabilities:Payables:LuisaFernandaLozanoEljach    -15000 COP
 
-2026-07-18 * "D1" "Two bags of whole milk, two toothbrushes, and one deodorant"
+2026-07-18 * "D1" "Milk, toothbrushes, and deodorant"
   time: "16:35"
   location: "Colombia, Antioquia, Envigado"
   Expenses:Food:Essential                           6500 COP
@@ -3513,7 +3509,7 @@
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Nequi                           -23000.00 COP
 
-2026-07-20 * "Minimercado Alto de Misael" "Bird food and papaya for feeding birds"
+2026-07-20 * "Minimercado Alto de Misael" "Bird food and papaya"
   source_statement: "Nequi 2026-07"
   statement_row: 27
   bank_description: "ABARROTES HH SAS"
@@ -3529,7 +3525,6 @@
   bank_description: "Para LUISA FERNANDA LOZANO"
   time: "17:57"
   location: "Colombia, Antioquia, Medellín"
-  note: "We ordered lunch because there was nothing to cook, and we were too tired to order, wait for it to arrive, and prepare it"
   Expenses:Food:Delivery                            28000 COP
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Nequi                                 -28000 COP
@@ -3539,7 +3534,6 @@
   bank_description: "Para LUISA FERNANDA LOZANO"
   time: "18:02"
   location: "Colombia, Antioquia, Medellín"
-  note: "We ordered lunch because there was nothing to cook, and we were too tired to order, wait for it to arrive, and prepare it"
   Expenses:Food:Delivery                            25000 COP
   Assets:Bank:Nequi                                 -25000 COP
 2026-07-21 * "DiDi" "Ride"
@@ -3554,13 +3548,13 @@
     transport_origin: "Tierra Grata Cumbres"
     transport_destination: "RAM BPO"
   Assets:Bank:Nequi                                 -12305 COP
-2026-07-21 * "Panadería Elkin" "After-work snack"
+2026-07-21 * "Panadería Elkin" "Snack"
   source_statement: "Nequi 2026-07"
   statement_row: 23
   bank_description: "PAGO EN QR BRE-B:"
   time: "17:17"
   location: "Colombia, Antioquia, Medellín"
-  note: "Buying 2 churros, 4 cookies, and 1 cheese stick. Just one churro was for Cristian, the rest was for me and Luisa"
+  note: "The remaining items were shared with Luisa; their individual amounts are unknown."
   Expenses:Food:Dining                              5500 COP
   Expenses:Food:Dining                              1500 COP
     beneficiary: "Cristian David Tamayo Hernandez"
@@ -3583,22 +3577,20 @@
   bank_description: "Para LUISA FERNANDA LOZANO"
   time: "16:44"
   location: "Colombia, Antioquia, Envigado"
-  note: "We ordered lunch because there was nothing to cook, and we were too tired to order, wait for it to arrive, and prepare it"
   Expenses:Food:Delivery                            14950 COP
   Expenses:Food:Delivery                            14950 COP
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Nequi                                 -29900 COP
-2026-07-22 * "Felipe Arbeláez Rodríguez" "Gift for going out with his girlfriend"
+2026-07-22 * "Felipe Arbeláez Rodríguez" "Gift"
   source_statement: "Nequi 2026-07"
   statement_row: 20
   bank_description: "Para FELIPE ARBELAEZ"
   time: "21:17"
   location: "Colombia, Antioquia, Envigado"
-  note: "So that Felipe can go out with his girlfriend"
   Expenses:Gifts                                    35000 COP
     beneficiary: "Felipe Arbeláez Rodríguez"
   Assets:Bank:Nequi                                 -35000 COP
-2026-07-24 * "Luisa Fernanda Lozano Eljach" "Financial help to pay a loan"
+2026-07-24 * "Luisa Fernanda Lozano Eljach" "Debt payment"
   source_statement: "Nequi 2026-07"
   statement_row: 19
   bank_description: "Para LUISA FERNANDA LOZANO"
@@ -3607,7 +3599,7 @@
   Expenses:Gifts                                    29000 COP
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Nequi                                 -29000 COP
-2026-07-24 * "Luisa Fernanda Lozano Eljach" "Financial help to pay a loan"
+2026-07-24 * "Luisa Fernanda Lozano Eljach" "Debt payment"
   source_statement: "Nequi 2026-07"
   statement_row: 18
   bank_description: "Para LUISA FERNANDA LOZANO"
@@ -3616,7 +3608,7 @@
   Expenses:Gifts                                    1000 COP
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Nequi                                 -1000 COP
-2026-07-24 * "Luisa Fernanda Lozano Eljach" "Financial help to pay a loan"
+2026-07-24 * "Luisa Fernanda Lozano Eljach" "Debt payment"
   source_statement: "Nequi 2026-07"
   statement_row: 17
   bank_description: "Para LUISA FERNANDA LOZANO"
@@ -3633,22 +3625,22 @@
   location: "Colombia, Antioquia, Envigado"
   Expenses:Food:Essential                           10500 COP
   Assets:Bank:Nequi                                 -10500 COP
-2026-07-24 * "Luisa Fernanda Lozano Eljach" "THC vape for Luisa"
+2026-07-24 * "Luisa Fernanda Lozano Eljach" "THC vaporizer"
   source_statement: "Nequi 2026-07"
   statement_row: 15
   bank_description: "Para LUISA FERNANDA LOZANO"
   time: "17:11"
   location: "Colombia, Antioquia, Medellín"
-  Expenses:Gifts                                    45000 COP
+  Expenses:Vices:THC                                45000 COP
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Nequi                                 -45000 COP
-2026-07-24 * "Empresas Públicas de Medellín (EPM)" "Contract number: 708450. Water supply, sewer, electricity, and gas"
+2026-07-24 * "Empresas Públicas de Medellín (EPM)" "Utilities"
   time: "21:43"
   location: "Colombia, Antioquia, Medellín"
-  note: "Paying the utility bills for the house in Bello: my mum, Rocío, asked me to pay the bills and gave me the money to do so"
   Liabilities:Payables:RocíoVanegasMisas            590903.86 COP
     property: "Carrera 54a Calle 47-16 - Bello"
     beneficiary: "Rocío Vanegas Misas"
+    contract_number: "708450"
   Assets:Bank:Nequi                                 -590903.86 COP
 
 2026-07-24 * "Nequi" "Nequi statement transaction"
@@ -3665,10 +3657,10 @@
   Expenses:Housing:Utilities                  589167.00 COP
   Assets:Bank:Nequi                           -589167.00 COP
 
-2026-07-25 * "Luisa Fernanda Lozano Eljach" "THC vape for Luisa"
+2026-07-25 * "Luisa Fernanda Lozano Eljach" "THC vaporizer"
   time: "11:46"
   location: "Colombia, Antioquia, Medellín"
-  Expenses:Gifts                                    30000 COP
+  Expenses:Vices:THC                                30000 COP
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Expenses:Taxes                                    120 COP
   Assets:Bank:Nequi                                 -30120 COP
@@ -3688,7 +3680,7 @@
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Nequi                           -30000.00 COP
 
-2026-07-26 * "Felipe Arbeláez Rodríguez" "My mom, Rocío, told me to give them to Felipe"
+2026-07-26 * "Felipe Arbeláez Rodríguez" "Gift"
   time: "12:01"
   location: "Colombia, Antioquia, Medellín"
   Liabilities:Payables:RocíoVanegasMisas            60240 COP
@@ -3706,7 +3698,7 @@
   Expenses:Taxes                                    69.60 COP
   Assets:Bank:Nequi                                 -17469.60 COP
 
-2026-07-26 * "Señor Chino" "Lunch for 4"
+2026-07-26 * "Señor Chino" "Lunch"
   time: "12:18"
   location: "Colombia, Antioquia, Medellín"
   Expenses:Food:Delivery                            12025 COP
@@ -3719,7 +3711,7 @@
   Expenses:Taxes                                    192.40 COP
   Assets:Bank:Nequi                                 -48292.40 COP
 
-2026-07-26 * "Luisa Fernanda Lozano Eljach" "Money received"
+2026-07-26 * "Luisa Fernanda Lozano Eljach" "Loan repayment"
   source_statement: "Nequi 2026-07"
   statement_row: 4
   bank_description: "De LUISA FERNANDA LOZANO"
@@ -3774,12 +3766,10 @@
 2026-07-27 * "Transfer" "Transfer between own accounts"
   time: "18:07"
   location: "Colombia, Antioquia, Medellín"
-  note: "Transferring money from Bancolombia to Nu. This is my first deposit in the account"
   Assets:Bank:Nu                                    100000 COP
   Assets:Bank:Bancolombia                           -100000 COP
 
-2026-07-27 * "Unknown" "Transaction not recognised. I don’t remember it"
-  note: "I found this deduction on my bank statement but I do not remember what it was"
+2026-07-27 * "Unknown" "Unrecognized transaction"
   Expenses:Unknown                                  17500 COP
   Assets:Bank:Bancolombia                           -17500 COP
 
@@ -3794,26 +3784,25 @@
   Expenses:Taxes                                    23.12 COP
   Assets:Bank:Nu                                    -5802.13 COP
 
-2026-07-27 * "Preply" "Language lessons (English)"
+2026-07-27 * "Preply" "Language lessons (English)"
   time: "19:35"
   location: "Colombia, Antioquia, Medellín"
   Expenses:Education                                13805.41 COP
   Expenses:Taxes                                    55.22 COP
   Assets:Bank:Nu                                    -13860.63 COP
 
-2026-07-27 * "Luisa Fernanda Lozano Eljach" "Money for groceries"
+2026-07-27 * "Luisa Fernanda Lozano Eljach" "Grocery funds"
   source_statement: "Nequi 2026-07"
   statement_row: 3
   bank_description: "De LUISA FERNANDA LOZANO"
   time: "19:49"
   location: "Colombia, Antioquia, Medellín"
-  note: "Luisa gave me money for grocery shopping"
   Assets:Bank:Nequi                                 16000 COP
   Liabilities:Payables:LuisaFernandaLozanoEljach    -16000 COP
-2026-07-27 * "Luisa Fernanda Lozano Eljach" "THC vape for Luisa"
+2026-07-27 * "Luisa Fernanda Lozano Eljach" "THC vaporizer"
   time: "19:50"
   location: "Colombia, Antioquia, Medellín"
-  Expenses:Gifts                                    35000 COP
+  Expenses:Vices:THC                                35000 COP
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Bancolombia                           -35000 COP
 
@@ -3838,35 +3827,32 @@
   Expenses:Unknown                            16400.00 COP
   Assets:Bank:Nequi                           -16400.00 COP
 
-2026-07-28 * "Los Cuñados" "Home delivery of groceries from the shop"
+2026-07-28 * "Los Cuñados" "Grocery delivery"
   time: "10:48"
   location: "Colombia, Antioquia, Medellín"
   Expenses:Food:Essential                           14000 COP
   Assets:Bank:Bancolombia                           -14000 COP
 
-2026-07-28 * "Felipe Arbeláez Rodríguez" "Groceries from D1 and Los Cuñados, plus gift"
+2026-07-28 * "Felipe Arbeláez Rodríguez" "Groceries and gift"
   time: "13:00"
   location: "Colombia, Antioquia, Medellín"
-  note: "D1 receipt: 19,900 COP. Los Cuñados receipt: 46,584 COP. The remaining change of 13,516 COP was left as a gift for Felipe"
   Expenses:Food:Essential                           62434 COP
   Expenses:Shopping:Essential                       4050 COP
   Expenses:Gifts                                    13516 COP
     beneficiary: "Felipe Arbeláez Rodríguez"
   Assets:Bank:Bancolombia                           -80000 COP
 
-2026-07-28 * "Unknown" "Lunch: Two soups"
+2026-07-28 * "Unknown" "Soup lunch"
   time: "12:27"
   location: "Colombia, Antioquia, Medellín"
-  note: "Two soups, one for me and one for Luisa. Exact restaurant name forgotten"
   Expenses:Food:Delivery                            7750 COP
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Expenses:Food:Delivery                            7750 COP
   Assets:Bank:Bancolombia                           -15500 COP
 
-2026-07-28 * "Brasas La 80 / Unknown" "Dinner delivery for two"
+2026-07-28 * "Brasas La 80 / Unknown" "Chicken and hot dogs"
   time: "20:52"
   location: "Colombia, Antioquia, Medellín"
-  note: "I transferred 50000 COP to Luisa to pay for dinner. 25000 COP for chicken from Brasas La 80 for me, 25000 COP for hot dogs for Luisa from an unknown place"
   Expenses:Food:Delivery                            25000 COP
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Expenses:Food:Delivery                            25000 COP
@@ -3886,14 +3872,14 @@
   Assets:Bank:Bancolombia                              1.64 COP
   Income:Interest                                      -1.64 COP
 
-2026-07-30 * "Luisa Fernanda Lozano Eljach" "Financial help to pay a loan"
+2026-07-30 * "Luisa Fernanda Lozano Eljach" "Debt payment"
   time: "07:10"
   location: "Colombia, Antioquia, Medellín"
   Expenses:Gifts                                    29000 COP
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Bancolombia                           -29000 COP
 
-2026-07-30 * "Luisa Fernanda Lozano Eljach" "Financial help"
+2026-07-30 * "Luisa Fernanda Lozano Eljach" "Gift"
   time: "07:11"
   location: "Colombia, Antioquia, Medellín"
   Expenses:Gifts                                    30000 COP
@@ -3903,7 +3889,7 @@
 2026-07-30 * "Luisa Fernanda Lozano Eljach" "Ride"
   time: "08:45"
   location: "Colombia, Antioquia, Medellín"
-  Expenses:Gifts                                    15000 COP
+  Expenses:Transport:Essential                      15000 COP
     beneficiary: "Luisa Fernanda Lozano Eljach"
     transport_mode: "motorbike"
     transport_origin: "Unidad Jardines"
@@ -3916,7 +3902,7 @@
   Assets:Bank:Nu                                    200000 COP
   Assets:Bank:Bancolombia                           -200000 COP
 
-2026-07-30 * "Preply" "Language lessons (English)"
+2026-07-30 * "Preply" "Language lessons (English)"
   time: "21:02"
   location: "Colombia, Antioquia, Medellín"
   Expenses:Education                                161591.47 COP
@@ -3933,10 +3919,10 @@
   Expenses:Food:Essential                           22000 COP
   Assets:Bank:Bancolombia                           -22000 COP
 
-2026-07-31 * "Luisa Fernanda Lozano Eljach" "Transport allowance for master degree at EAFIT"
+2026-07-31 * "Luisa Fernanda Lozano Eljach" "University transport"
   time: "17:31"
   location: "Colombia, Antioquia, Medellín"
-  Expenses:Gifts                                    30000 COP
+  Expenses:Transport:Essential                      30000 COP
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Bancolombia                           -30000 COP
 
@@ -4315,6 +4301,43 @@
   bank_description: "CAR*** DAV*** GON*** CAS***"
   Expenses:Unknown                            8200.00 COP
   Assets:Bank:Nequi                           -8200.00 COP
+
+2026-12-09 * "DiDi" "Ride"
+  time: "05:25"
+  Expenses:Transport:Essential                      12900 COP
+    transport_mode: "motorbike"
+    transport_platform: "didi"
+    transport_origin: "Tierra Grata Cumbres"
+    transport_destination: "Unidad Jardines"
+  Assets:Bank:Nequi                                 -12900 COP
+    bank_reference: "43453059"
+
+2026-12-09 * "Uber" "Ride"
+  time: "08:36"
+  Expenses:Transport:Essential                       5751 COP
+    transport_mode: "motorbike"
+    transport_platform: "uber"
+    transport_origin: "Unidad Jardines"
+    transport_destination: "Q10 RAM BPO"
+  Assets:Bank:Nequi                                  -5751 COP
+    bank_reference: "44039292"
+
+2026-12-09 * "Luisa Fernanda Lozano Eljach" "Makeup"
+  time: "19:08"
+  Expenses:Gifts                                   140351 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+  Assets:Bank:Nequi                                -140351 COP
+    bank_reference: "50503304"
+
+2026-12-09 * "Luisa Fernanda Lozano Eljach" "Ride"
+  time: "19:20"
+  Expenses:Transport:Essential                       8000 COP
+    beneficiary: "Luisa Fernanda Lozano Eljach"
+    transport_mode: "motorbike"
+    transport_origin: "Parque Envigado"
+    transport_destination: "Tierra Grata Cumbres"
+  Assets:Bank:Nequi                                  -8000 COP
+    bank_reference: "50625580"
 
 2026-12-10 * "DiDi" "Ride"
   time: "08:39"

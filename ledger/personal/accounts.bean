@@ -131,6 +131,8 @@
 ; --- Other ---
 2001-03-20 open Expenses:Gifts
   budget_category: "nonessential"
+2026-07-24 open Expenses:Vices:THC
+  budget_category: "nonessential"
 
 
 ; ============================================================
