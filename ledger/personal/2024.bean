@@ -62,18 +62,20 @@
   Assets:Bank:Nequi                           610000.00 COP
   Assets:Cash:Wallet                          -610000.00 COP
 
-2024-01-09 * "Pyu Didi" "Nequi statement transaction"
+2024-01-09 * "DiDi" "Ride"
   source_statement: "Nequi 2024-01"
   statement_row: 27
   bank_description: "COMPRA EN PYU DIDI"
   Expenses:Transport:Nonessential             6580.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -6580.00 COP
 
-2024-01-09 * "Pyu Didi" "Nequi statement transaction"
+2024-01-09 * "DiDi" "Ride"
   source_statement: "Nequi 2024-01"
   statement_row: 28
   bank_description: "COMPRA EN PYU DIDI"
   Expenses:Transport:Nonessential             6650.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -6650.00 COP
 
 2024-01-10 * "Riot Games" "Nequi statement transaction"
@@ -104,11 +106,12 @@
   Expenses:Food:Delivery                      45600.00 COP
   Assets:Bank:Nequi                           -45600.00 COP
 
-2024-01-12 * "Pyu Didi" "Nequi statement transaction"
+2024-01-12 * "DiDi" "Ride"
   source_statement: "Nequi 2024-01"
   statement_row: 21
   bank_description: "COMPRA EN PYU DIDI"
   Expenses:Transport:Nonessential             9000.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -9000.00 COP
 
 2024-01-12 * "Nequi" "Nequi statement transaction"
@@ -139,11 +142,12 @@
   Expenses:Unknown                            9900.00 COP
   Assets:Bank:Nequi                           -9900.00 COP
 
-2024-01-13 * "Pyu Didi" "Nequi statement transaction"
+2024-01-13 * "DiDi" "Ride"
   source_statement: "Nequi 2024-01"
   statement_row: 18
   bank_description: "COMPRA EN PYU DIDI"
   Expenses:Transport:Nonessential             8800.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -8800.00 COP
 
 2024-01-14 * "Nequi" "Nequi statement transaction"
@@ -153,11 +157,12 @@
   Expenses:Food:Essential                     16900.00 COP
   Assets:Bank:Nequi                           -16900.00 COP
 
-2024-01-15 * "Pyu Didi" "Nequi statement transaction"
+2024-01-15 * "DiDi" "Ride"
   source_statement: "Nequi 2024-01"
   statement_row: 13
   bank_description: "COMPRA EN PYU DIDI"
   Expenses:Transport:Nonessential             7900.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -7900.00 COP
 
 2024-01-15 * "Nequi" "Nequi statement transaction"
@@ -309,11 +314,12 @@
   Expenses:Unknown                            27483.00 COP
   Assets:Bank:Nequi                           -27483.00 COP
 
-2024-02-07 * "Pyu Didi" "Nequi statement transaction"
+2024-02-07 * "DiDi" "Ride"
   source_statement: "Nequi 2024-02"
   statement_row: 28
   bank_description: "COMPRA EN PYU DIDI"
   Expenses:Transport:Nonessential             2500.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -2500.00 COP
 
 2024-02-09 * "Nequi" "Nequi statement transaction"
@@ -373,11 +379,12 @@
   Expenses:Unknown                            30000.00 COP
   Assets:Bank:Nequi                           -30000.00 COP
 
-2024-02-14 * "Pyu Didi" "Nequi statement transaction"
+2024-02-14 * "DiDi" "Ride"
   source_statement: "Nequi 2024-02"
   statement_row: 20
   bank_description: "COMPRA EN PYU DIDI"
   Expenses:Transport:Nonessential             7700.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -7700.00 COP
 
 2024-02-15 * "Aliexpress" "Nequi statement transaction"
@@ -429,11 +436,12 @@
   Assets:Bank:Nequi                           -610000.00 COP
   Assets:Cash:Wallet                          610000.00 COP
 
-2024-02-22 * "Pyu Didi" "Nequi statement transaction"
+2024-02-22 * "DiDi" "Ride"
   source_statement: "Nequi 2024-02"
   statement_row: 9
   bank_description: "COMPRA EN PYU DIDI"
   Expenses:Transport:Nonessential             5500.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -5500.00 COP
 
 2024-02-22 * "Nequi" "Nequi statement transaction"
@@ -465,11 +473,12 @@
   Expenses:Unknown                            39961.00 COP
   Assets:Bank:Nequi                           -39961.00 COP
 
-2024-02-26 * "Pyu Didi" "Nequi statement transaction"
+2024-02-26 * "DiDi" "Ride"
   source_statement: "Nequi 2024-02"
   statement_row: 4
   bank_description: "COMPRA EN PYU DIDI"
   Expenses:Transport:Nonessential             17800.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -17800.00 COP
 
 2024-02-26 * "Nequi" "Nequi statement transaction"
@@ -528,11 +537,12 @@
   Assets:Bank:Nequi                           50000.00 COP
   Assets:Cash:Wallet                          -50000.00 COP
 
-2024-03-05 * "Pyu Didi" "Nequi statement transaction"
+2024-03-05 * "DiDi" "Ride"
   source_statement: "Nequi 2024-03"
   statement_row: 34
   bank_description: "COMPRA EN PYU DIDI"
   Expenses:Transport:Nonessential             7500.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -7500.00 COP
 
 2024-03-05 * "Nequi" "Nequi statement transaction"
@@ -635,11 +645,12 @@
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Nequi                           -30000.00 COP
 
-2024-03-16 * "Pyu Didi" "Nequi statement transaction"
+2024-03-16 * "DiDi" "Ride"
   source_statement: "Nequi 2024-03"
   statement_row: 19
   bank_description: "COMPRA EN PYU DIDI"
   Expenses:Transport:Nonessential             5500.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -5500.00 COP
 
 2024-03-16 * "Ksk Pagseguro" "Nequi statement transaction"
@@ -713,11 +724,12 @@
   Expenses:Unknown                            15000.00 COP
   Assets:Bank:Nequi                           -15000.00 COP
 
-2024-03-20 * "Pyu Didi" "Nequi statement transaction"
+2024-03-20 * "DiDi" "Ride"
   source_statement: "Nequi 2024-03"
   statement_row: 10
   bank_description: "COMPRA EN PYU DIDI"
   Expenses:Transport:Nonessential             7600.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -7600.00 COP
 
 2024-03-20 * "Nequi" "Nequi statement transaction"
@@ -812,11 +824,12 @@
   Assets:Bank:Nequi                           170000.00 COP
   Income:Unclassified                         -170000.00 COP
 
-2024-04-03 * "Didi Dl" "Nequi statement transaction"
+2024-04-03 * "DiDi" "Ride"
   source_statement: "Nequi 2024-04"
   statement_row: 60
   bank_description: "COMPRA EN DIDI DL"
   Expenses:Transport:Nonessential             7500.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -7500.00 COP
 
 2024-04-04 * "Ksk Pagseguro" "Nequi statement transaction"
@@ -854,11 +867,12 @@
   Assets:Bank:Nequi                           40000.00 COP
   Income:Unclassified                         -40000.00 COP
 
-2024-04-05 * "Didi Dl" "Nequi statement transaction"
+2024-04-05 * "DiDi" "Ride"
   source_statement: "Nequi 2024-04"
   statement_row: 52
   bank_description: "COMPRA EN DIDI DL"
   Expenses:Transport:Nonessential             4400.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -4400.00 COP
 
 2024-04-06 * "Nequi" "Nequi statement transaction"
@@ -889,11 +903,12 @@
   Expenses:Unknown                            14500.00 COP
   Assets:Bank:Nequi                           -14500.00 COP
 
-2024-04-08 * "Didi Dl" "Nequi statement transaction"
+2024-04-08 * "DiDi" "Ride"
   source_statement: "Nequi 2024-04"
   statement_row: 47
   bank_description: "COMPRA EN DIDI DL"
   Expenses:Transport:Nonessential             4400.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -4400.00 COP
 
 2024-04-10 * "Nequi" "Nequi statement transaction"
@@ -910,11 +925,12 @@
   Expenses:Food:Essential                     7250.00 COP
   Assets:Bank:Nequi                           -7250.00 COP
 
-2024-04-11 * "Didi Dl" "Nequi statement transaction"
+2024-04-11 * "DiDi" "Ride"
   source_statement: "Nequi 2024-04"
   statement_row: 41
   bank_description: "COMPRA EN DIDI DL"
   Expenses:Transport:Nonessential             7500.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -7500.00 COP
 
 2024-04-11 * "Luisa Fernanda Lozano" "Nequi statement transaction"
@@ -1108,11 +1124,12 @@
   Expenses:Unknown                            12000.00 COP
   Assets:Bank:Nequi                           -12000.00 COP
 
-2024-04-24 * "Dlo Didi" "Nequi statement transaction"
+2024-04-24 * "DiDi" "Ride"
   source_statement: "Nequi 2024-04"
   statement_row: 17
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             7300.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -7300.00 COP
 
 2024-04-24 * "Nequi" "Nequi statement transaction"
@@ -1209,11 +1226,12 @@
   Expenses:Unknown                            55000.00 COP
   Assets:Bank:Nequi                           -55000.00 COP
 
-2024-04-30 * "Didi Dl" "Nequi statement transaction"
+2024-04-30 * "DiDi" "Ride"
   source_statement: "Nequi 2024-04"
   statement_row: 3
   bank_description: "COMPRA EN DIDI DL"
   Expenses:Transport:Nonessential             6080.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -6080.00 COP
 
 2024-04-30 * "Nequi" "Nequi statement transaction"
@@ -1315,11 +1333,12 @@
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Nequi                           -38000.00 COP
 
-2024-05-08 * "Dlo Didi" "Nequi statement transaction"
+2024-05-08 * "DiDi" "Ride"
   source_statement: "Nequi 2024-05"
   statement_row: 38
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             9000.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -9000.00 COP
 
 2024-05-11 * "Nequi" "Nequi statement transaction"
@@ -1336,14 +1355,15 @@
   Expenses:Unknown                            5999.00 COP
   Assets:Bank:Nequi                           -5999.00 COP
 
-2024-05-12 * "Dlo Didi" "Nequi statement transaction"
+2024-05-12 * "DiDi" "Ride"
   source_statement: "Nequi 2024-05"
   statement_row: 33
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             24100.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -24100.00 COP
 
-2024-05-12 * "Nequi" "Nequi statement transaction"
+2024-05-12 * "Taxi" "Ride"
   source_statement: "Nequi 2024-05"
   statement_row: 34
   bank_description: "TAXI"
@@ -1378,11 +1398,12 @@
   Expenses:Housing:Internet                   38610.00 COP
   Assets:Bank:Nequi                           -38610.00 COP
 
-2024-05-14 * "Didi Dl" "Nequi statement transaction"
+2024-05-14 * "DiDi" "Ride"
   source_statement: "Nequi 2024-05"
   statement_row: 26
   bank_description: "COMPRA EN DIDI DL"
   Expenses:Transport:Nonessential             9700.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -9700.00 COP
 
 2024-05-14 * "Luis Amado Torres" "Nequi statement transaction"
@@ -1529,11 +1550,12 @@
   Expenses:Unknown                            17400.00 COP
   Assets:Bank:Nequi                           -17400.00 COP
 
-2024-05-27 * "Dlo Didi" "Nequi statement transaction"
+2024-05-27 * "DiDi" "Ride"
   source_statement: "Nequi 2024-05"
   statement_row: 6
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             7900.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -7900.00 COP
 
 2024-05-28 * "Nequi" "Nequi statement transaction"
@@ -1601,11 +1623,12 @@
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Nequi                           -8000.00 COP
 
-2024-06-04 * "Didi Dl" "Nequi statement transaction"
+2024-06-04 * "DiDi" "Ride"
   source_statement: "Nequi 2024-06"
   statement_row: 24
   bank_description: "COMPRA EN DIDI DL"
   Expenses:Transport:Nonessential             22100.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -22100.00 COP
 
 2024-06-05 * "Supertiendas Y" "Nequi statement transaction"
@@ -1792,11 +1815,12 @@
   Assets:Bank:Nequi                           30001.00 COP
   Income:Unclassified                         -30001.00 COP
 
-2024-07-04 * "Dlo Didi" "Nequi statement transaction"
+2024-07-04 * "DiDi" "Ride"
   source_statement: "Nequi 2024-07"
   statement_row: 29
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             6200.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -6200.00 COP
 
 2024-07-05 * "Nequi" "Nequi statement transaction"
@@ -1912,11 +1936,12 @@
   Expenses:Food:Essential                     27700.00 COP
   Assets:Bank:Nequi                           -27700.00 COP
 
-2024-07-18 * "Dlo Didi" "Nequi statement transaction"
+2024-07-18 * "DiDi" "Ride"
   source_statement: "Nequi 2024-07"
   statement_row: 9
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             13300.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -13300.00 COP
 
 2024-07-19 * "Nequi" "Nequi statement transaction"
@@ -1968,11 +1993,12 @@
   Expenses:Unknown                            20000.00 COP
   Assets:Bank:Nequi                           -20000.00 COP
 
-2024-07-31 * "Dlo Didi" "Nequi statement transaction"
+2024-07-31 * "DiDi" "Ride"
   source_statement: "Nequi 2024-07"
   statement_row: 1
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             16800.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -16800.00 COP
 
 2024-08-01 * "Nequi" "Nequi statement transaction"
@@ -1982,25 +2008,28 @@
   Assets:Bank:Nequi                           200001.00 COP
   Income:Unclassified                         -200001.00 COP
 
-2024-08-02 * "Dlo Didi" "Nequi statement transaction"
+2024-08-02 * "DiDi" "Ride"
   source_statement: "Nequi 2024-08"
   statement_row: 47
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             8500.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -8500.00 COP
 
-2024-08-02 * "Nequi" "Nequi statement transaction"
+2024-08-02 * "DiDi" "Ride refund"
   source_statement: "Nequi 2024-08"
   statement_row: 48
   bank_description: "REVERSO COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             -9300.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           9300.00 COP
 
-2024-08-02 * "Dlo Didi" "Nequi statement transaction"
+2024-08-02 * "DiDi" "Ride"
   source_statement: "Nequi 2024-08"
   statement_row: 49
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             9300.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -9300.00 COP
 
 2024-08-02 * "Nequi" "Nequi statement transaction"
@@ -2017,11 +2046,12 @@
   Assets:Bank:Nequi                           97.60 COP
   Income:Interest                             -97.60 COP
 
-2024-08-03 * "Dlo Didi" "Nequi statement transaction"
+2024-08-03 * "DiDi" "Ride"
   source_statement: "Nequi 2024-08"
   statement_row: 46
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             3135.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -3135.00 COP
 
 2024-08-05 * "Sergio Andres Palacio" "Nequi statement transaction"
@@ -2246,18 +2276,20 @@
   Expenses:Unknown                            11000.00 COP
   Assets:Bank:Nequi                           -11000.00 COP
 
-2024-08-23 * "Dlo Didi" "Nequi statement transaction"
+2024-08-23 * "DiDi" "Ride"
   source_statement: "Nequi 2024-08"
   statement_row: 14
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             7100.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -7100.00 COP
 
-2024-08-23 * "Dlo Didi" "Nequi statement transaction"
+2024-08-23 * "DiDi" "Ride"
   source_statement: "Nequi 2024-08"
   statement_row: 15
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             3080.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -3080.00 COP
 
 2024-08-24 * "John Andres Cardona" "Nequi statement transaction"
@@ -2317,11 +2349,12 @@
   Assets:Bank:Nequi                           40000.00 COP
   Income:Unclassified                         -40000.00 COP
 
-2024-08-30 * "Dlo Didi" "Nequi statement transaction"
+2024-08-30 * "DiDi" "Ride"
   source_statement: "Nequi 2024-08"
   statement_row: 3
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             9500.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -9500.00 COP
 
 2024-08-30 * "Mercadopago" "Nequi statement transaction"
@@ -2366,11 +2399,12 @@
   Assets:Bank:Nequi                           33000.00 COP
   Income:Unclassified                         -33000.00 COP
 
-2024-09-02 * "Dlo Didi" "Nequi statement transaction"
+2024-09-02 * "DiDi" "Ride"
   source_statement: "Nequi 2024-09"
   statement_row: 71
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             12100.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -12100.00 COP
 
 2024-09-02 * "Nequi" "Nequi statement transaction"
@@ -2401,11 +2435,12 @@
   Assets:Bank:Nequi                           20000.00 COP
   Income:Unclassified                         -20000.00 COP
 
-2024-09-04 * "Dlo Didi" "Nequi statement transaction"
+2024-09-04 * "DiDi" "Ride"
   source_statement: "Nequi 2024-09"
   statement_row: 67
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             4675.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -4675.00 COP
 
 2024-09-04 * "Luisa Fernanda Lozano" "Nequi statement transaction"
@@ -2451,11 +2486,12 @@
   Assets:Bank:Nequi                           426000.00 COP
   Assets:Cash:Wallet                          -426000.00 COP
 
-2024-09-07 * "Dlo Didi" "Nequi statement transaction"
+2024-09-07 * "DiDi" "Ride"
   source_statement: "Nequi 2024-09"
   statement_row: 58
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             8930.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -8930.00 COP
 
 2024-09-07 * "Nequi" "Nequi statement transaction"
@@ -2550,11 +2586,12 @@
   Expenses:Unknown                            30754.00 COP
   Assets:Bank:Nequi                           -30754.00 COP
 
-2024-09-13 * "Dlo Didi" "Nequi statement transaction"
+2024-09-13 * "DiDi" "Ride"
   source_statement: "Nequi 2024-09"
   statement_row: 47
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             5985.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -5985.00 COP
 
 2024-09-14 * "Nequi" "Nequi statement transaction"
@@ -2564,11 +2601,12 @@
   Expenses:Unknown                            50000.00 COP
   Assets:Bank:Nequi                           -50000.00 COP
 
-2024-09-14 * "Dlo Didi" "Nequi statement transaction"
+2024-09-14 * "DiDi" "Ride"
   source_statement: "Nequi 2024-09"
   statement_row: 44
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             5795.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -5795.00 COP
 
 2024-09-14 * "Felipe Arbelaez" "Nequi statement transaction"
@@ -2600,11 +2638,12 @@
   Expenses:Unknown                            34000.00 COP
   Assets:Bank:Nequi                           -34000.00 COP
 
-2024-09-17 * "Dlo Didi" "Nequi statement transaction"
+2024-09-17 * "DiDi" "Ride"
   source_statement: "Nequi 2024-09"
   statement_row: 38
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             4180.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -4180.00 COP
 
 2024-09-17 * "Luisa Fernanda Lozano" "Nequi statement transaction"
@@ -2643,11 +2682,12 @@
   Assets:Bank:Nequi                           40000.00 COP
   Income:Unclassified                         -40000.00 COP
 
-2024-09-18 * "Dlo Didi" "Nequi statement transaction"
+2024-09-18 * "DiDi" "Ride"
   source_statement: "Nequi 2024-09"
   statement_row: 36
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             11875.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -11875.00 COP
 
 2024-09-19 * "Nequi" "Nequi statement transaction"
@@ -2664,18 +2704,20 @@
   Expenses:Unknown                            10000.00 COP
   Assets:Bank:Nequi                           -10000.00 COP
 
-2024-09-19 * "Dlo Didi" "Nequi statement transaction"
+2024-09-19 * "DiDi" "Ride"
   source_statement: "Nequi 2024-09"
   statement_row: 32
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             5900.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -5900.00 COP
 
-2024-09-20 * "Dlo Didi" "Nequi statement transaction"
+2024-09-20 * "DiDi" "Ride"
   source_statement: "Nequi 2024-09"
   statement_row: 29
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             8835.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -8835.00 COP
 
 2024-09-21 * "Didi Co Food" "Nequi statement transaction"
@@ -2797,11 +2839,12 @@
   Assets:Bank:Nequi                           40000.00 COP
   Income:Unclassified                         -40000.00 COP
 
-2024-09-26 * "Dlo Didi" "Nequi statement transaction"
+2024-09-26 * "DiDi" "Ride"
   source_statement: "Nequi 2024-09"
   statement_row: 12
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             4400.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -4400.00 COP
 
 2024-09-27 * "Andres Felipe Rada" "Nequi statement transaction"
@@ -2811,11 +2854,12 @@
   Expenses:Unknown                            6600.00 COP
   Assets:Bank:Nequi                           -6600.00 COP
 
-2024-09-27 * "Dlo Didi" "Nequi statement transaction"
+2024-09-27 * "DiDi" "Ride"
   source_statement: "Nequi 2024-09"
   statement_row: 9
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             3000.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -3000.00 COP
 
 2024-09-27 * "Google  Play" "Nequi statement transaction"
@@ -2928,18 +2972,20 @@
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Nequi                           -26530.00 COP
 
-2024-10-04 * "Dlo Didi" "Nequi statement transaction"
+2024-10-04 * "DiDi" "Ride"
   source_statement: "Nequi 2024-10"
   statement_row: 60
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             12000.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -12000.00 COP
 
-2024-10-04 * "Nequi" "Nequi statement transaction"
+2024-10-04 * "DiDi" "Ride"
   source_statement: "Nequi 2024-10"
   statement_row: 61
   bank_description: "DIDI"
   Expenses:Transport:Nonessential             5500.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -5500.00 COP
 
 2024-10-05 * "Luisa Fernanda Lozano" "Nequi statement transaction"
@@ -2971,11 +3017,12 @@
   Assets:Bank:Nequi                           -30000.00 COP
   Assets:Cash:Wallet                          30000.00 COP
 
-2024-10-05 * "Dlo Didi" "Nequi statement transaction"
+2024-10-05 * "DiDi" "Ride"
   source_statement: "Nequi 2024-10"
   statement_row: 57
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             9000.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -9000.00 COP
 
 2024-10-06 * "Luis Amado Torres" "Nequi statement transaction"
@@ -3050,11 +3097,12 @@
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Nequi                           -20000.00 COP
 
-2024-10-12 * "Dlo Didi" "Nequi statement transaction"
+2024-10-12 * "DiDi" "Ride"
   source_statement: "Nequi 2024-10"
   statement_row: 45
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             8740.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -8740.00 COP
 
 2024-10-13 * "Google  Play" "Nequi statement transaction"
@@ -3246,18 +3294,20 @@
   Expenses:Unknown                            7800.00 COP
   Assets:Bank:Nequi                           -7800.00 COP
 
-2024-10-25 * "Dlo Didi" "Nequi statement transaction"
+2024-10-25 * "DiDi" "Ride"
   source_statement: "Nequi 2024-10"
   statement_row: 15
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             7700.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -7700.00 COP
 
-2024-10-25 * "Dlo Didi" "Nequi statement transaction"
+2024-10-25 * "DiDi" "Ride"
   source_statement: "Nequi 2024-10"
   statement_row: 16
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             4160.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -4160.00 COP
 
 2024-10-26 * "Luis Amado Torres" "Nequi statement transaction"
@@ -3596,11 +3646,12 @@
   Expenses:Food:Essential                     18426.00 COP
   Assets:Bank:Nequi                           -18426.00 COP
 
-2024-11-25 * "Dlo Didi" "Nequi statement transaction"
+2024-11-25 * "DiDi" "Ride"
   source_statement: "Nequi 2024-11"
   statement_row: 1
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             4880.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -4880.00 COP
 
 2024-12-02 * "Nequi" "Nequi statement transaction"
@@ -3617,11 +3668,12 @@
   Assets:Bank:Nequi                           200001.00 COP
   Income:Unclassified                         -200001.00 COP
 
-2024-12-03 * "Dlo Didi" "Nequi statement transaction"
+2024-12-03 * "DiDi" "Ride"
   source_statement: "Nequi 2024-12"
   statement_row: 47
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             3360.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -3360.00 COP
 
 2024-12-08 * "Didi Co Food" "Nequi statement transaction"
@@ -3879,11 +3931,12 @@
   Expenses:Unknown                            100.00 COP
   Assets:Bank:Nequi                           -100.00 COP
 
-2024-12-30 * "Dlo Didi" "Nequi statement transaction"
+2024-12-30 * "DiDi" "Ride"
   source_statement: "Nequi 2024-12"
   statement_row: 10
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             10400.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -10400.00 COP
 
 2024-12-31 * "Didi Co Food" "Nequi statement transaction"
@@ -3893,11 +3946,12 @@
   Expenses:Food:Delivery                      27200.00 COP
   Assets:Bank:Nequi                           -27200.00 COP
 
-2024-12-31 * "Nequi" "Nequi statement transaction"
+2024-12-31 * "DiDi" "Ride refund"
   source_statement: "Nequi 2024-12"
   statement_row: 2
   bank_description: "REVERSO COMPRA EN DiDi CO"
   Expenses:Transport:Nonessential             -25000.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           25000.00 COP
 
 2024-12-31 * "Didi Co Food" "Nequi statement transaction"
@@ -3907,11 +3961,12 @@
   Expenses:Food:Delivery                      21580.00 COP
   Assets:Bank:Nequi                           -21580.00 COP
 
-2024-12-31 * "Nequi" "Nequi statement transaction"
+2024-12-31 * "DiDi" "Ride refund"
   source_statement: "Nequi 2024-12"
   statement_row: 4
   bank_description: "REVERSO COMPRA EN DiDi CO"
   Expenses:Transport:Nonessential             -25500.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           25500.00 COP
 
 2024-12-31 * "Didi Co Food" "Nequi statement transaction"
@@ -3935,9 +3990,10 @@
   Expenses:Food:Delivery                      21300.00 COP
   Assets:Bank:Nequi                           -21300.00 COP
 
-2024-12-31 * "Dl Didi Rides Co" "Nequi statement transaction"
+2024-12-31 * "DiDi" "Ride"
   source_statement: "Nequi 2024-12"
   statement_row: 8
   bank_description: "COMPRA EN DL DIDI RIDES CO"
   Expenses:Transport:Nonessential             10500.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -10500.00 COP

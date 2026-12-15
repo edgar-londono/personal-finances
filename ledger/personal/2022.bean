@@ -741,11 +741,12 @@
   Expenses:Food:Delivery                      25410.00 COP
   Assets:Bank:Nequi                           -25410.00 COP
 
-2022-03-26 * "Payu* Didi" "Nequi statement transaction"
+2022-03-26 * "DiDi" "Ride"
   source_statement: "Nequi 2022-03"
   statement_row: 9
   bank_description: "COMPRA EN PAYU* DIDI"
   Expenses:Transport:Nonessential             300.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -300.00 COP
 
 2022-03-26 * "Nequi" "Nequi statement transaction"
@@ -958,11 +959,12 @@
   Expenses:Food:Delivery                      470.00 COP
   Assets:Bank:Nequi                           -470.00 COP
 
-2022-04-17 * "Nequi" "Nequi statement transaction"
+2022-04-17 * "DiDi" "Ride refund"
   source_statement: "Nequi 2022-04"
   statement_row: 22
   bank_description: "REVERSO COMPRA EN DIDI"
   Expenses:Transport:Nonessential             -300.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           300.00 COP
 
 2022-04-17 * "Didi Food*Dl" "Nequi statement transaction"
@@ -2699,11 +2701,12 @@
   Expenses:Food:Delivery                      14600.00 COP
   Assets:Bank:Nequi                           -14600.00 COP
 
-2022-10-20 * "Payu*Didi." "Nequi statement transaction"
+2022-10-20 * "DiDi" "Ride"
   source_statement: "Nequi 2022-10"
   statement_row: 13
   bank_description: "COMPRA EN PAYU*DIDI."
   Expenses:Transport:Nonessential             300.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -300.00 COP
 
 2022-10-20 * "Nequi" "Nequi statement transaction"
@@ -3049,11 +3052,12 @@
   Expenses:Unknown                            3000.00 COP
   Assets:Bank:Nequi                           -3000.00 COP
 
-2022-12-17 * "Payu* Didi" "Nequi statement transaction"
+2022-12-17 * "DiDi" "Ride"
   source_statement: "Nequi 2022-12"
   statement_row: 18
   bank_description: "COMPRA EN PAYU* DIDI"
   Expenses:Transport:Nonessential             13965.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -13965.00 COP
 
 2022-12-17 * "Felipe Arbelaez" "Nequi statement transaction"

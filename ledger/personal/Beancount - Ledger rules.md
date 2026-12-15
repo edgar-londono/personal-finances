@@ -76,7 +76,7 @@ Applies to every `.bean` file.
     locations).
 
 - **Transport rides**
-  - Use the concise narration `Ride` for a transport transaction. Keep the provider in the payee field.
+  - Use `Ride` for a confirmed ride charge and `Ride refund` for a refund. Use `Transport fare` when the bank description confirms transport but does not identify a ride service. Keep the provider in the payee field.
   - Put known ride details under the related expense posting as `transport_platform`, `transport_mode`, `transport_origin`, and `transport_destination` metadata.
   - Use lowercase standard values for platforms (`didi`, `uber`, `indriver`) and modes (`car`, `motorbike`, `bus`, `metro`, `walking`). Preserve proper names and accents in origin and destination values.
   - Keep `beneficiary` metadata on the specific posting when another person benefited. Leave it off for the ledger owner.

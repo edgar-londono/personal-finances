@@ -17,11 +17,12 @@
     beneficiary: "Luisa Fernanda Lozano Eljach"
   Assets:Bank:Nequi                           -40000.00 COP
 
-2026-01-04 * "Dlo Didi" "Nequi statement transaction"
+2026-01-04 * "DiDi" "Ride"
   source_statement: "Nequi 2026-01"
   statement_row: 34
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             11020.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -11020.00 COP
 
 2026-01-05 * "Nequi" "Nequi statement transaction"
@@ -88,11 +89,12 @@
   Expenses:Food:Delivery                      32830.00 COP
   Assets:Bank:Nequi                           -32830.00 COP
 
-2026-01-12 * "Nequi" "Nequi statement transaction"
+2026-01-12 * "DiDi" "Ride refund"
   source_statement: "Nequi 2026-01"
   statement_row: 21
   bank_description: "REVERSO COMPRA EN DLO DiDi"
   Expenses:Transport:Nonessential             -26040.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           26040.00 COP
 
 2026-01-12 * "Dlo Didi Food Co" "Nequi statement transaction"
@@ -1103,18 +1105,20 @@
   Expenses:Unknown                            5800.00 COP
   Assets:Bank:Nequi                           -5800.00 COP
 
-2026-03-30 * "Nequi" "Nequi statement transaction"
+2026-03-30 * "DiDi" "Ride refund"
   source_statement: "Nequi 2026-03"
   statement_row: 3
   bank_description: "REVERSO COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             -7980.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           7980.00 COP
 
-2026-03-30 * "Dlo Didi" "Nequi statement transaction"
+2026-03-30 * "DiDi" "Ride"
   source_statement: "Nequi 2026-03"
   statement_row: 4
   bank_description: "COMPRA EN DLO Didi"
   Expenses:Transport:Nonessential             7980.00 COP
+    transport_platform: "didi"
   Assets:Bank:Nequi                           -7980.00 COP
 
 2026-03-30 * "Luisa Fernanda Lozano" "Nequi statement transaction"
